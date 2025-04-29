@@ -6,11 +6,11 @@ def main():
 
 
 def dollars_to_float(d):
-    return d.for
+    return float(d)
 
 
 def percent_to_float(p):
-    # TODO
+    return p
 
 
 main()
