@@ -1,2 +1,2 @@
 word = input("Enter a text:")
-print(word.swapcase())
+print(word.lower())
