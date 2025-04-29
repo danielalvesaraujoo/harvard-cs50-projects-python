@@ -1,5 +1,5 @@
 
 word = input("Enter a text:")
-print(word + "...")
+print(word.format("..."))
 
 
