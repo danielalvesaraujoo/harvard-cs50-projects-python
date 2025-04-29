@@ -1,1 +1,2 @@
-print("Hello".swapcase())
+word = input()
+print(word.swapcase())
