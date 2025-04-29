@@ -1,3 +1,1 @@
-input(word)
-word.swapcase()
-print(word)
+print("Hello".swapcase())
