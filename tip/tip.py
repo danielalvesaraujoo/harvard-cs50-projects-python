@@ -6,7 +6,7 @@ def main():
 
 
 def dollars_to_float(d):
-    d.replace("$","")
+    d = d.replace("$","")
     return float(d)
 
 
