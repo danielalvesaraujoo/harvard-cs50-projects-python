@@ -1,11 +1,11 @@
-def convert ():
+def convert():
     print(text.replace(":)","🙂").replace(":(","🙁"))
 
-def main ():
-    word = input("Enter a text:")
+def main():
+    text = input("Enter a text:")
     convert(text)
 
-main ()
+main()
 
 
 
