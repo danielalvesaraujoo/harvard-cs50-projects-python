@@ -1,6 +1,5 @@
 
-def main():
-        print(word + "...")
+word = input("Enter a text:")
+print(word + "...")
 
-main(word = input("Enter a text:"))
 
