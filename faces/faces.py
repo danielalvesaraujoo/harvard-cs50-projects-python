@@ -1,9 +1,10 @@
 def convert():
-    print(text.replace(":)","🙂"))
+    return text.replace(":)","🙂")
 
 def main():
     text = input("Enter a text:")
-    convert(text)
+    textformat = convert(text)
+    print(textformat)
 
 main()
 
