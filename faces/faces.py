@@ -1,4 +1,4 @@
-def convert():
+def convert(text):
     return text.replace(":)","🙂")
 
 def main():
