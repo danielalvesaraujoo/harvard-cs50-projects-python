@@ -1,5 +1,5 @@
 def convert():
-    print(text.replace(":)","🙂").replace(":(","🙁"))
+    print(text.replace(":)","🙂"))
 
 def main():
     text = input("Enter a text:")
