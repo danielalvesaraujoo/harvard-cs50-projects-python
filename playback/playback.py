@@ -1,7 +1,6 @@
 
 def main():
-    for show in SHOWS:
-        print(show.join('...'))
-        
-main(input("Enter a text:"))
+        print(word + "...")
+
+main(word = input("Enter a text:"))
 
