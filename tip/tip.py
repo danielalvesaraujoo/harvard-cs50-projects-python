@@ -6,6 +6,7 @@ def main():
 
 def dollars_to_float(d):
     d = d.replace("$","")
+    print (format(d),"##.##)
     return float(d)
 
 def percent_to_float(p):
