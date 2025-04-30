@@ -3,11 +3,11 @@ def main():
     timeconvertida = convert(time)
 
 
-    if timeconvertida >= 7.0 and timeconvertida <= 8.0:
+    if timeconvertida >= 7.00 and timeconvertida <= 8.00:
         print("breakfast time")
-    elif timeconvertida >= 12.0 and timeconvertida <= 13.0:
+    elif timeconvertida >= 12.00 and timeconvertida <= 13.00:
         print("lunch time")
-    elif timeconvertida >= 18.0 and timeconvertida <= 19.0:
+    elif timeconvertida >= 18.00 and timeconvertida <= 19.00:
         print("dinner time")
 
 def convert(time):
