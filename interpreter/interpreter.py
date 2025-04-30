@@ -6,4 +6,4 @@ print("x: "+x)
 print("y: "+y)
 print("z: "+z)
 
-resultado = 
+print(eval(expression))
