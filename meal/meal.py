@@ -4,6 +4,7 @@ def main():
     convert(time)
 
 def convert(time):
+    hours, minutes = time.split(":")
     print("Entrou convert")
 
 
