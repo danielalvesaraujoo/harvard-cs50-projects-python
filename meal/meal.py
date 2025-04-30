@@ -14,8 +14,7 @@ def main():
 def convert(time):
     hours, minutes = time.split(":")
     minutesformatado = str(int(int(minutes)*100/60))
-
-    return(hours+":"+minutesformatado)
+    return (int(hours)+int(minutesformatado))
 
 
 if __name__ == "__main__":
