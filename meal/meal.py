@@ -1,5 +1,4 @@
 def main():
-    print("Entrou main")
     time = input("What time is it? ")
     timeconvertida = convert(time)
 
