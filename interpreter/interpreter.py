@@ -1,7 +1,7 @@
 expression = input("Digite uma expressão aritmética: ")
 
 resultado = eval(expression)
-print(resultado)
+print(float.resultado)
 '''
 x, y, z = expression.split(" ")
 
