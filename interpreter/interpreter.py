@@ -1,4 +1,4 @@
 expression = input("Digite uma expressão aritmética: ")
 
-resultado = float(eval(expression))
+resultado = round(float(eval(expression)),1)
 print(resultado)
