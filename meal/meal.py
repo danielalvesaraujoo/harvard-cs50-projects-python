@@ -6,7 +6,7 @@ def main():
 def convert(time):
     hours, minutes = time.split(":")
 
-    minutesformatado = int((int(minutes)*100)/60)
+    minutesformatado = str((int(minutes)*100)/60)
     print(hours+":"+minutesformatado)
 
 
