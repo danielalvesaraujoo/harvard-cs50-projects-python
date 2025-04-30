@@ -1,5 +1,3 @@
-entrada = input("Digite uma expressão aritmética: ")
+expression = input("Digite uma expressão aritmética: ")
 
-x
-y
-z
+x, y, z = expression.split(" ")
