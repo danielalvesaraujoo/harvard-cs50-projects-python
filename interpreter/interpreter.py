@@ -1,2 +1,5 @@
-nomearquivo = input("Digite o nome do arquivo: ")
+entrada = input("Digite uma expressão aritmética: ")
 
+x
+y
+z
