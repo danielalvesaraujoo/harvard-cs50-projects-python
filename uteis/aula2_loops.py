@@ -33,8 +33,15 @@ for _ in range(n):
     """
 #---------------------------------------------
 
-
+"""
 students = ["Hermione","Harry","Ron"]
 #print (students[0])
 for student in students:
     print(student)
+
+"""
+#---------------------------------------------
+#Utilizado "len" pois o "range" deve ser usado com números e não com string
+students = ["Hermione","Harry","Ron"]
+for i in range(len(students)):
+    print(i+1, students[i])
