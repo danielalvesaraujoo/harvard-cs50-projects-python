@@ -30,8 +30,11 @@ for i in range(6):
         break
 for _ in range(n):
     print("meow")
+    """
 #---------------------------------------------
 
 
 students = ["Hermione","Harry","Ron"]
-print (students[0])
+#print (students[0])
+for student in students:
+    print(student)
