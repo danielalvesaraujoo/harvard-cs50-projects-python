@@ -23,10 +23,15 @@ for i in range(6):
 #---------------------------------------------
 #print("meow\n"*3, end="")
 #---------------------------------------------
-while True:
+
+"""while True:
     n = int(input("What's n? "))
     if n > 0:
         break
 for _ in range(n):
     print("meow")
 #---------------------------------------------
+
+
+students = ["Hermione","Harry","Ron"]
+print (students[0])
