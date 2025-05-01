@@ -58,9 +58,9 @@ print(f"{z:.2f}") #Arredonda para duas casas decimais
 
 
 #-----CRIANDO FUNÇOES----#
-def hello():
-    print("Hello")
+def hello(to):
+    print("Hello,", to)
 
 name = input("Qual seu nome? ")
-hello()
-print(name)
+hello(name)
+
