@@ -10,6 +10,9 @@ print("PRINT2: Hello,",name,sep=" ")
 
 #PRINT 3
 print("PRINT3: Hello, \"Friend\"")
+print("PRINT3: Hello, \"",name,"\"",)
 
 #PRINT 4
 print(f"PRINT4: Hello, {name}")
+
+name = name.strip()
