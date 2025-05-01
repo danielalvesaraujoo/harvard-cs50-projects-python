@@ -54,5 +54,9 @@ students = {
     "Ron": "Gryffindor",
     "Draco": "Slytherin",
 }
-print(students["Hermione"])
-print(students["Harry"])
+
+for student in students:
+    print(student,students[student])
+
+#print(students["Hermione"])
+#print(students["Harry"])
