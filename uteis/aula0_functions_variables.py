@@ -1,5 +1,5 @@
-#VARIÁVEIS
-
+#VARIÁVEIS STRING
+"""
 #name = input("Qual seu nome? ")
 name = "Daniel"
 
@@ -19,7 +19,7 @@ print(f"PRINT4: Hello, {name}")
 
 #FUNÇOES#
 name = input("Qual seu nome? ").strip().capitalize().title()
-"""
+
 #Remove Espaços da String
 name = name.strip()
 
@@ -28,7 +28,9 @@ name = name.capitalize()
 
 #Coloca a primeira letra de todas palavras Maiúsculo
 name = name.title()
-"""
 
 #PRINT 5
 print(f"PRINT5: Hello, {name}")
+"""
+
+#----VARIÁVEIS INT------
