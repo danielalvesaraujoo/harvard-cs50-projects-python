@@ -67,6 +67,7 @@ name = input("Qual seu nome? ")
 hello(name)
 """
 
+"""
 def main():
     name = input("Qual seu nome? ")
     hello(name)
@@ -75,4 +76,15 @@ def hello(to="World"):
     print("Hello,", to)
 
 main() #main = principal
+"""
 
+def main():
+    x = int(input("Valor de X? "))
+    print("x ao quadrado é", square(x))
+
+def square(n):
+    #return n*n
+    #return n ** 2
+    #return pow(n,2)
+
+main() #main = principal
