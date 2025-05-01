@@ -45,11 +45,12 @@ print(x+y)
 x = float(input("Digite o valor de x: "))
 y = float(input("Digite o valor de y: "))
 z = round(x+y)
-print(f"{z:,}")
-"""
+print(f"{z:,}") #Arredonda (inteiro)
+
 
 x = float(input("Digite o valor de x: "))
 y = float(input("Digite o valor de y: "))
-#z = round(x / y, 2)
+#z = round(x / y, 2) #Arredonda para duas casas decimais
 z = x / y
-print(f"{z:.2f}")
+print(f"{z:.2f}") #Arredonda para duas casas decimais
+"""
