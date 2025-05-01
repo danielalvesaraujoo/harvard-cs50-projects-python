@@ -12,7 +12,13 @@ while i < 3:
     i += 1
 """
 
+"""
 for i in range(6):
     print("meow")
+"""
 
+# o undereline significa que tem uma variável mas não importa o nome, pois será utilizada uma única vez
+"""for _ in range(6):
+    print("meow")"""
 
+print("meow\n"*3, end="")
