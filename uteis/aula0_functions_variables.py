@@ -33,6 +33,7 @@ name = name.title()
 print(f"PRINT5: Hello, {name}")
 """
 
+
 #----VARIÁVEIS INT------
 """
 x = int(input("Digite o valor de x: "))
