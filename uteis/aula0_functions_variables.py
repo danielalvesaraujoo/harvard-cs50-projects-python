@@ -34,6 +34,13 @@ print(f"PRINT5: Hello, {name}")
 """
 
 #----VARIÁVEIS INT------
+"""
 x = int(input("Digite o valor de x: "))
 y = int(input("Digite o valor de y: "))
+print(x+y)
+"""
+
+#----VARIÁVEIS FLOAT------
+x = float(input("Digite o valor de x: "))
+y = float(input("Digite o valor de y: "))
 print(x+y)
