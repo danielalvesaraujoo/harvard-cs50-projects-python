@@ -23,4 +23,4 @@ for i in range(6):
 
 print("meow\n"*3, end="")
 
-
+while True:
