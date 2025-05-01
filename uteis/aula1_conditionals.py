@@ -8,4 +8,4 @@ if x < y:
 elif x > y:
     print("x é maior que y")
 else:
-    print("x é igual a y")
+    print("x é igual a y") 
