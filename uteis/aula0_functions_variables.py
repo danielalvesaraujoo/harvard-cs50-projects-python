@@ -34,3 +34,7 @@ print(f"PRINT5: Hello, {name}")
 """
 
 #----VARIÁVEIS INT------
+x = input("Digite o valor de x: ")
+y = input("Digite o valor de y: ")
+z = int(x) + int(y)
+print(z)
