@@ -42,10 +42,17 @@ for student in students:
 """
 #---------------------------------------------
 #Utilizado "len" pois o "range" deve ser usado com números e não com string
+"""
 students = ["Hermione","Harry","Ron"]
 for i in range(len(students)):
     print(i+1, students[i])
-
+"""
 #---------------------------------------------
-students = ["Hermione","Harry","Ron"]
-house = ["Gryffindor","Harry","Ron"]
+students = {
+    "Hermione": "Gryffindor",
+    "Harry": "Gryffindor",
+    "Ron": "Gryffindor",
+    "Draco": "Slytherin",
+}
+print(students["Hermione"])
+print(students["Harry"])
