@@ -43,4 +43,5 @@ print(x+y)
 #----VARIÁVEIS FLOAT------
 x = float(input("Digite o valor de x: "))
 y = float(input("Digite o valor de y: "))
-print(x+y)
+z = round(x+y)
+print(z)
