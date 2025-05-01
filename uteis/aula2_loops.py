@@ -12,5 +12,7 @@ while i < 3:
     i += 1
 """
 
-for i in [0, 1, 2]
+for i in range(6):
     print("meow")
+
+
