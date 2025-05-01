@@ -58,11 +58,21 @@ print(f"{z:.2f}") #Arredonda para duas casas decimais
 
 
 #-----CRIANDO FUNÇOES----#
+"""
 def hello(to="World"):
     print("Hello,", to)
 
 hello()
 name = input("Qual seu nome? ")
 hello(name)
+"""
+
+def main():
+    name = input("Qual seu nome? ")
+    hello(name)
+
+def hello(to="World"):
+    print("Hello,", to)
+
 
 
