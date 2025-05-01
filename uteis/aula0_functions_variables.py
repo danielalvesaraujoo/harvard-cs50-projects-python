@@ -1,4 +1,4 @@
-#VARIÁVEIS STRING
+#------------VARIÁVEIS STRING-----------
 """
 #name = input("Qual seu nome? ")
 name = "Daniel"
@@ -55,3 +55,12 @@ y = float(input("Digite o valor de y: "))
 z = x / y
 print(f"{z:.2f}") #Arredonda para duas casas decimais
 """
+
+
+#-----CRIANDO FUNÇOES----#
+def hello():
+    print("Hello")
+
+name = input("Qual seu nome? ")
+hello()
+print(name)
