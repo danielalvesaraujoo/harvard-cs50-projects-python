@@ -1,5 +1,5 @@
-i = 3
+i = 5
 while i != 0:
     print("meow")
-    i--
+    i = i - 1
 
