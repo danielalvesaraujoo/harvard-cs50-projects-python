@@ -48,6 +48,7 @@ for i in range(len(students)):
     print(i+1, students[i])
 """
 #---------------------------------------------
+"""
 students = {
     "Hermione": "Gryffindor",
     "Harry": "Gryffindor",
@@ -57,6 +58,18 @@ students = {
 
 for student in students:
     print(student,students[student])
-
+"""
 #print(students["Hermione"])
 #print(students["Harry"])
+
+#---------------------------------------------
+students = {
+    {"name": "Hermione", "house": "Gryffindor", "patronus": "Otter"},
+    {"name": "Harry", "house": "Gryffindor", "patronus": "Stag"},
+    {"name": "Ron", "house": "Gryffindor", "patronus": "Jack Russel terrier"},
+    {"name": "Draco", "house": "Slytherin", "patronus": ""},
+
+    "name": "Harry": "Gryffindor",
+    "name": "Ron": "Gryffindor",
+    "name": "Draco": "Slytherin",
+}
