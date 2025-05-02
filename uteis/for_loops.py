@@ -1,7 +1,8 @@
 def main():
     names = ["Mario","Luigi","Daisy","Yoshi"]
 
-    for i in range():
+    for i in range(len(names)):
+        print(names[i])
 
 def write_letter(receiver, sender):
     return f"""
