@@ -28,6 +28,6 @@ WORDS = {"PAIR": 4, "HAIR": 4, "CHAIR": 5, "GRAPHIC": 7}
 def main():
     print("Bem vindo ao Caça Palavra!")
     for word, points in WORDS.items():
-        print(f"{word}) valeu a pena {points} pontos.")
+        print(f"{word} valia {points} pontos.")
 
 main()
