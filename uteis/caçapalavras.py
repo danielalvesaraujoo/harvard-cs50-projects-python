@@ -1,4 +1,4 @@
-WORDS = {"PAIR": 4, "HAIR": 4, "CHAIR": 5}
+WORDS = {"PAIR": 4, "HAIR": 4, "CHAIR": 5, "GRAPHIC": 7}
 
 def main():
     print("Bem vindo ao Caça Palavra!")
@@ -8,8 +8,13 @@ def main():
         print(f"{len(WORDS)} palavras restantes!")
         guess = input("Adivinhe uma palavra: ")
 
+        if guess == "GRAPICH":
+            WORDS.clear()
+            print("Você ganhou!")
+
         if guess in WORDS.keys():
-            points = WORDS.pop(guess)
+            points = WORDS.pop(guess) #pop = remove do dicionário
             print(f"Boa jogada! Você marcou {points} pontos.")
+
 
 main()
