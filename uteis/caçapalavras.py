@@ -6,7 +6,7 @@ def main():
 
     while len (WORDS) > 0:
         print(f"{len(WORDS)} palavras restantes!")
-        guess = input("Guess a word: ")
+        guess = input("Adivinhe uma palavra: ")
 
     if guess in WORDS.keys():
         WORDS.pop(guess)
