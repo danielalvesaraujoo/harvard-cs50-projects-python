@@ -9,7 +9,7 @@ def main():
         guess = input("Adivinhe uma palavra: ")
 
     if guess in WORDS.keys():
-        WORDS.pop(guess)
-        print(f"Boa jogada! Você marcou {WORDS[guess]} pontos.")
+        points = WORDS.pop(guess)
+        print(f"Boa jogada! Você marcou {points} pontos.")
 
 main()
