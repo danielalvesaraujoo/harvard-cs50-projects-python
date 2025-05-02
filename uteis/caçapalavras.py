@@ -8,8 +8,8 @@ def main():
         print(f"{len(WORDS)} palavras restantes!")
         guess = input("Adivinhe uma palavra: ")
 
-    if guess in WORDS.keys():
-        points = WORDS.pop(guess)
-        print(f"Boa jogada! Você marcou {points} pontos.")
+        if guess in WORDS.keys():
+            points = WORDS.pop(guess)
+            print(f"Boa jogada! Você marcou {points} pontos.")
 
 main()
