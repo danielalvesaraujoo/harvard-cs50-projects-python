@@ -63,13 +63,11 @@ for student in students:
 #print(students["Harry"])
 
 #---------------------------------------------
-students = {
+students = []
     {"name": "Hermione", "house": "Gryffindor", "patronus": "Otter"},
     {"name": "Harry", "house": "Gryffindor", "patronus": "Stag"},
     {"name": "Ron", "house": "Gryffindor", "patronus": "Jack Russel terrier"},
-    {"name": "Draco", "house": "Slytherin", "patronus": ""},
-
-    "name": "Harry": "Gryffindor",
-    "name": "Ron": "Gryffindor",
-    "name": "Draco": "Slytherin",
-}
+    {"name": "Draco", "house": "Slytherin", "patronus": ""}
+]
+for student in students:
+    print(student["name"])
