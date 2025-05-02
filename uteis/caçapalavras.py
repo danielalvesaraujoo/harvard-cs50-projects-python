@@ -1,3 +1,5 @@
+#-----JOGO CAÇA PALAVRAS-----1
+"""
 WORDS = {"PAIR": 4, "HAIR": 4, "CHAIR": 5, "GRAPHIC": 7}
 
 def main():
@@ -16,5 +18,16 @@ def main():
             points = WORDS.pop(guess) #pop = remove do dicionário
             print(f"Boa jogada! Você marcou {points} pontos.")
 
+main()
+"""
+
+#-----JOGO CAÇA PALAVRAS-----2
+
+WORDS = {"PAIR": 4, "HAIR": 4, "CHAIR": 5, "GRAPHIC": 7}
+
+def main():
+    print("Bem vindo ao Caça Palavra!")
+    for word, points in WORDS.items():
+        print(f"{word}) valeu a pena {points} pontos.")
 
 main()
