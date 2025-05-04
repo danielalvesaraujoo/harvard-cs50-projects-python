@@ -8,7 +8,7 @@ def main():
     while moisture > 20:
         moisture = sample()
         days += 1
-        print(f"Moisture is {moisture}%")
+        print(f"Day {days}: Moisture is {moisture}%")
 
     print("Hora de regar!")
 
