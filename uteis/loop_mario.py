@@ -1,4 +1,4 @@
-results = ["Mario","Luigi"]
+"""results = ["Mario","Luigi"]
 
 results.append("Princess")
 results.append("Yoshi")
@@ -9,4 +9,9 @@ results.append(["Bowser","Donkey Kong"])
 results.remove(["Bowser","Donkey Kong"])
 results.extend(["Bowser","Donkey Kong"])
 
+print(results)
+"""
+
+results = ['Mario', 'Luigi', 'Princess', 'Yoshi', 'Koopa Troopa', 'Toad', 'Bowser', 'Donkey Kong']
+results.remove("Bowser")
 print(results)
