@@ -1,5 +1,4 @@
-from helpers import get_words
-save_counts
+from helpers import get_words, save_counts
 def main():
     counts = {}
     words = get_words("address.txt")
