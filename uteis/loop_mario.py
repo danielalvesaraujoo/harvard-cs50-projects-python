@@ -14,4 +14,6 @@ print(results)
 
 results = ['Mario', 'Luigi', 'Princess', 'Yoshi', 'Koopa Troopa', 'Toad', 'Bowser', 'Donkey Kong']
 results.remove("Bowser")
+results.insert(0,"Bowser")
+results.reverse()
 print(results)
