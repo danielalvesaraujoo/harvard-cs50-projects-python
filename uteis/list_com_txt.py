@@ -9,7 +9,7 @@ def main():
         if word in counts:
             counts[word] += 1
         else:
-            counts[word] == 1
+            counts[word] = 1
 
     save_counts(counts)
 
