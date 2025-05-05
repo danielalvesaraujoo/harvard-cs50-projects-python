@@ -3,8 +3,9 @@ def main ():
     #print(variavel)
 
     for c in variavel:
+        print(c)
         if c.isupper() == True:
             print("Entrou AQUI")
-        print(c)
+        
 
 main()
