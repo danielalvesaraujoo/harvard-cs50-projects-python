@@ -4,7 +4,7 @@ def main ():
 
     for c in variavel:
         if c.isupper() == True:
-            print(c, end="_")
-        print(c, end="")
+            print("Entrou AQUI")
+        print(c)
 
 main()
