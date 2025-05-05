@@ -4,7 +4,7 @@ def main():
 
     while saldo_devedor > 0:
         dinheiro = input("Insira o Dinheiro: ")
-        if(dinheiro == 25 or dinheiro == 10 or dinheiro == 5):
+        if dinheiro == 25 or dinheiro == 10 or dinheiro == 5:
             saldo_devedor = saldo_devedor - dinheiro
         if saldo_devedor > 0:
             print(f"Amount Due: {saldo_devedor}")
