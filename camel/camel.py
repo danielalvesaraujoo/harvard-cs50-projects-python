@@ -3,7 +3,7 @@ def main ():
     print(variavel)
 
     for c in variavel:
-        if
+        #if
         print(c, end="")
 
 main()
