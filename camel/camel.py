@@ -4,7 +4,7 @@ def main ():
     for letra in variavel:
         if letra.isupper() == True:
             variavel_snake = variavel_snake+"_"
-        variavel_snake = variavel_snake+letra.lower
+        variavel_snake = variavel_snake + letra.lower()
 
     print(variavel_snake)
 
