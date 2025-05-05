@@ -4,8 +4,8 @@ def main ():
 
     for c in variavel:
         if c.isupper() == True:
-            print("_")
-        print(c).lower()
+            print("_",end="")
+        print(c.lower(),end="")
 
 
 main()
