@@ -3,9 +3,9 @@ def main ():
     print("Variável: "+variavel)
 
     for c in variavel:
-        print(c)
         if c.isupper() == True:
-            print("Entrou AQUI")
+            print("_")
+        print(c).lower()
 
 
 main()
