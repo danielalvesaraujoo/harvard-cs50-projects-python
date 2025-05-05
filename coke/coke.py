@@ -1,5 +1,5 @@
 def main():
-    saldo=0
+    saldo_devedor=50
 
     while saldo < 50:
         dinheiro = input("Insira o Dinheiro: ")
