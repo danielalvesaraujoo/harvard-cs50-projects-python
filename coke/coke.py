@@ -9,8 +9,10 @@ def main():
         if saldo_devedor > 0:
             print(f"Amount Due: {saldo_devedor}")
 
-    if saldo_devedor <= 0:
-        print(f"Change Owed: {saldo_devedor}")
+    if saldo_devedor < 0:
+        saldo_devedor = saldo_devedor*(-1)
+
+    print(f"Change Owed: {saldo_devedor}")
 
 main()
 
