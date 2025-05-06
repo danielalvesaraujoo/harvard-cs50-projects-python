@@ -1,0 +1,23 @@
+#Código Enviado
+def main():
+    texto = input("Input: ")
+    texto_saida=''
+    for letra in texto:
+        if letra.lower() not in 'aeiou':
+            texto_saida = texto_saida + letra
+
+    print("Output:" + texto_saida)
+
+main()
+
+
+#Outros Testes
+"""
+def main():
+    texto = input("Input: ")
+    for letra in texto:
+        if letra.lower() not in 'aeiou':
+            print(letra, end="")
+    print()
+main()
+"""

@@ -1,3 +1,4 @@
+#CÓDIGO ENVIADO
 def main():
     saldo_devedor=50
     print(f"Amount Due: {saldo_devedor}")
@@ -17,4 +18,20 @@ def main():
 main()
 
 
+#OUTROS TESTES:
+"""
+def main():
+    saldo_devedor=50
 
+    while saldo_devedor > 0:
+        print(f"Amount Due: {saldo_devedor}")
+
+        dinheiro = int(input("Insert Coin: "))
+        if dinheiro in [25,10,5]:
+            saldo_devedor -= dinheiro
+
+    troco = abs(saldo_devedor)
+    print(f"Change Owed: {troco}")
+
+main()
+"""
