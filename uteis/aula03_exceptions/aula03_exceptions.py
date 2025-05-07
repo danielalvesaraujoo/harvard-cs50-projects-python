@@ -19,7 +19,7 @@ while True:
 
 print(f"x is {x}")
 """
-def get_int()
+def get_int():
     while True:
         try:
             x = int(input("Valor de x ? "))
@@ -29,4 +29,5 @@ def get_int()
         else:
             break
      return x
+
 main()
