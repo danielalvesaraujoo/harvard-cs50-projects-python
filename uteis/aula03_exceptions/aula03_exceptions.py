@@ -28,5 +28,5 @@ def get_int()
             print(f"O valor x não é um número inteiro.")
         else:
             break
-        
-            print(f"x is {x}")
+     return x
+main()
