@@ -1,0 +1,19 @@
+"""
+while True:
+    try:
+        x = int(input("Valor de x ? "))
+    except ValueError:
+        print(f"O valor x não é um número inteiro.")
+    else:
+        break
+
+print(f"x is {x}")
+"""
+while True:
+    try:
+        x = int(input("Valor de x ? "))
+        break
+    except ValueError:
+        print(f"O valor x não é um número inteiro.")
+
+print(f"x is {x}")
