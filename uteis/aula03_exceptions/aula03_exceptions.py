@@ -23,7 +23,6 @@ def get_int():
     while True:
         try:
             x = int(input("Valor de x ? "))
-            break
         except ValueError:
             print(f"O valor x não é um número inteiro.")
         else:
