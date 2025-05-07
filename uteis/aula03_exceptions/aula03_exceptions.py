@@ -46,7 +46,7 @@ def get_int():
             print(f"O valor x não é um número inteiro.")
 main()
 """
-
+"""
 def main():
     x = get_int()
     print(f"x is {x}")
@@ -54,6 +54,18 @@ def get_int():
     while True:
         try:
             return int(input("Valor de x ? "))
+        except ValueError:
+            pass
+main()
+"""
+
+def main():
+    x = get_int("Valor de x ? ")
+    print(f"x is {x}")
+def get_int(prompt):
+    while True:
+        try:
+            return int(input(prompt))
         except ValueError:
             pass
 main()
