@@ -21,7 +21,7 @@ print(f"x is {x}")
 
 """
 def main():
-    x = get _int()
+    x = get_int()
     print(f"x is {x}")
 
 def get_int():
@@ -31,6 +31,7 @@ def get_int():
         except ValueError:
             print(f"O valor x não é um número inteiro.")
         else:
-            return x
+            break
+    return x
 
 main()
