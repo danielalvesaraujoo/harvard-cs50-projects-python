@@ -20,6 +20,10 @@ while True:
 print(f"x is {x}")
 
 """
+def main():
+    x = get _int()
+    print(f"x is {x}")
+
 def get_int():
     while True:
         try:
