@@ -31,7 +31,6 @@ def get_int():
         except ValueError:
             print(f"O valor x não é um número inteiro.")
         else:
-            break
-    return x
+            return x
 
 main()
