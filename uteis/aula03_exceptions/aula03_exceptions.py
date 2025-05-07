@@ -9,6 +9,7 @@ while True:
 
 print(f"x is {x}")
 """
+"""
 while True:
     try:
         x = int(input("Valor de x ? "))
@@ -17,3 +18,15 @@ while True:
         print(f"O valor x não é um número inteiro.")
 
 print(f"x is {x}")
+"""
+def get_int()
+    while True:
+        try:
+            x = int(input("Valor de x ? "))
+            break
+        except ValueError:
+            print(f"O valor x não é um número inteiro.")
+        else:
+            break
+        
+            print(f"x is {x}")
