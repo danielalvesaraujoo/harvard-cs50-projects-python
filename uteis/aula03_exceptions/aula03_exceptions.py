@@ -18,6 +18,7 @@ while True:
         print(f"O valor x não é um número inteiro.")
 
 print(f"x is {x}")
+
 """
 def get_int():
     while True:
@@ -26,7 +27,6 @@ def get_int():
         except ValueError:
             print(f"O valor x não é um número inteiro.")
         else:
-            break
-     return x
+            return x
 
 main()
