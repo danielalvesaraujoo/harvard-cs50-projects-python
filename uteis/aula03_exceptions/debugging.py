@@ -1,5 +1,5 @@
 def main ():
-    heigth = int(input("Heigth: "))+1
+    heigth = int(input("Heigth: "))
     pyramid(heigth)
 
 def pyramid(n):
