@@ -35,6 +35,7 @@ def main():
             if len(mes) > 2:
                 if mes in mes_extenso:
                     print(f"{int(ano):04}-{mes_extenso.index(mes)+1:02}-{int(dia):02}")
+                    break
                 else:
                     raise ValueError
             else:
@@ -42,9 +43,7 @@ def main():
                     raise ValueError
                 else:
                     print(f"{int(ano):04}-{int(mes):02}-{int(dia):02}")
-
-
-            break
+                    break
 
         except ValueError:
             pass
