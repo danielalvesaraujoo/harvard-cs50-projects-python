@@ -24,7 +24,7 @@ def main():
             #print("dia: ",dia)
             #print("ano: ",ano)
 
-            if int(dia) = 0 or int(dia) > 31:
+            if int(dia) == 0 or int(dia) > 31:
                 #print("Dia não existe!")
                 raise ValueError
 
@@ -32,8 +32,8 @@ def main():
                 if mes not in mes_extenso:
                     #print("Mês não existe!")
                     raise ValueError
-            else
-                mes = "f{mes:02}"
+            else:
+                mes = f"{mes:02}"
 
 
 
