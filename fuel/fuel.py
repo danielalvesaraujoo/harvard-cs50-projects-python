@@ -1,4 +1,4 @@
-def main():
+"""def main():
 
     entrada()
 
@@ -6,11 +6,8 @@ def result(x,y):
     while True:
         try:
             return int((x/y)*100)
-        except ZeroDivisionError:
+        except (ZeroDivisionError,ValueError):
             entrada()
-        except ValueError:
-            entrada()
-
 
 def entrada():
     fracao = input("Insira a fração: ").strip()
@@ -25,4 +22,34 @@ def entrada():
     else:
         print(resultado,"%",sep="")
 
+main()"""
+
+#-------------
+def main():
+
+    percentual = entrada()
+    print(percentual)
+
+
+
+def entrada():
+    while True:
+        try:
+            fracao = input("Insira a fração: ").strip()
+            x = int(fracao[0:1])
+            y = int(fracao[2:3])
+
+            resultado = int((x/y)*100)
+
+            if resultado == 0:
+                print("E")
+            elif resultado >= 99:
+                print("F")
+            else:
+                print(resultado,"%",sep="")
+
+        except (ZeroDivisionError,ValueError):
+            pass
+
 main()
+
