@@ -33,7 +33,7 @@ def main():
                     #print("Mês não existe!")
                     raise ValueError
             else:
-                mes = f"{mes:02}"
+                mes = f"{int(mes):02}"
 
 
 
