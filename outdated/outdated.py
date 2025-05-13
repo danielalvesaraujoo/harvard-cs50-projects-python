@@ -19,7 +19,7 @@ def main():
         try:
             data = input("Date: ").replace("/"," ").replace(",","").title()
 
-            if not "/" in data and not "," in data:
+            if not "/" in data or not "," in data:
                 raise ValueError
 
             mes, dia, ano = data.split(" ")
