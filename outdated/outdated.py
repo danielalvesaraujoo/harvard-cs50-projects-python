@@ -22,7 +22,7 @@ def main():
             print(f"dia: {int(dia):02}")
             print(f"ano: {int(ano):04}")
 
-            print(f"data:YYYY-MM-DD")
+            print(f"{data}:YYYY-MM-DD")
             break
 
         except ValueError:
