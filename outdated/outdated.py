@@ -38,7 +38,7 @@ def main():
             #print(mes_extenso.index(mes))
 
            # data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
-            print(data)
+            #print(data)
             break
 
         except ValueError:
