@@ -33,11 +33,15 @@ def main():
 def entrada():
     while True:
         try:
-            fracao = input("Insira a fração: ").strip()
-            x = int(fracao[0:1])
-            y = int(fracao[2:3])
+            #fracao = input("Insira a fração: ").strip()
+            #x = int(fracao[0:1])
+            #y = int(fracao[2:3])
 
-            resultado = int((x/y)*100)
+            x, y = input("Insira a fração: ").strip().split("/")
+            x = int(x)
+            y = int(y)
+
+            resultado = round((x/y)*100)
 
             if y==0 or x>y:
                 raise ValueError
