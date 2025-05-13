@@ -31,11 +31,11 @@ def main():
             if len(mes) > 2:
                 if mes in mes_extenso:
                     print("IMPRIMIR DATA CONVERTIDA")
+                    print(f"{dia}-{mes_extenso[mes]:02}-{dia:02}")
                 else:
                     raise ValueError
             else:
-                mes = f"{int(mes):02}"
-                print(f"{int(ano):04}",mes,f"{int(dia):02}",sep="-")
+                print(f"{int(ano):04}-{int(mes):02}-{int(dia):02}")
 
 
             break
