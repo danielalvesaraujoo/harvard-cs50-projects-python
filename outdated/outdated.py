@@ -29,17 +29,15 @@ def main():
                 raise ValueError
 
             if len(mes) > 2:
-                if mes not in mes_extenso:
+                if mes in mes_extenso:
+                    
                     #print("Mês não existe!")
                     raise ValueError
             else:
                 mes = f"{int(mes):02}"
+                print(f"{int(ano):04}",mes,f"{int(dia):02}",sep="-")
 
 
-
-            #print(f"{int(ano):04}"+"-"+"mes"+"-"+f"{int(dia):02}")
-            print(f"{int(ano):04}",mes,f"{int(dia):02}",sep="-")
-            #print(data)
             break
 
         except ValueError:
