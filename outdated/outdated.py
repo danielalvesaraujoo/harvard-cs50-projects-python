@@ -1,5 +1,5 @@
 def main():
-    data_extenso = [
+    mes_extenso = [
         "January",
         "February",
         "March",
@@ -19,7 +19,16 @@ def main():
         try:
             mes, dia, ano = input("Date: ").strip().split("/")
 
-            print(data_extenso.index(mes))
+            if int(dia) > 31
+                pass
+
+            if mes.len() > 2
+                if mes not in mes_extenso:
+                    
+
+
+
+            #print(mes_extenso.index(mes))
 
             data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
             print(data)
