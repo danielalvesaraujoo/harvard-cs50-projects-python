@@ -37,7 +37,8 @@ def main():
 
 
 
-           print(f"{int(ano):04}"+"-"+"mes"+"-"+f"{int(dia):02}")
+           #print(f"{int(ano):04}"+"-"+"mes"+"-"+f"{int(dia):02}")
+            print(f"{int(ano):04}",mes,f"{int(dia):02}",sep="-")
             #print(data)
             break
 
