@@ -32,10 +32,12 @@ def main():
                 if mes not in mes_extenso:
                     #print("Mês não existe!")
                     raise ValueError
+            else
+                mes = "f{mes:02}"
 
 
 
-           # data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
+           print(f"{int(ano):04}"+"-"+"mes"+"-"+f"{int(dia):02}")
             #print(data)
             break
 
