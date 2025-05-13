@@ -43,11 +43,11 @@ def entrada():
                 raise ValueError
 
             if resultado <= 1:
-                print("E")
+                return "E"
             elif resultado >= 99:
-                print("F")
+                return "F"
             else:
-                print(resultado,"%",sep="")
+                return f"{resultado}%"
 
         except (ZeroDivisionError,ValueError):
             pass
