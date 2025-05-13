@@ -18,10 +18,10 @@ def main():
     while True:
         try:
             mes, dia, ano = input("Date:").split("/")
-            print("mes: ",mes)
+            print(f"mes: {mes:02}")
             print("dia: ",dia)
             print("ano: ",ano)
-            
+
             print(f"data:YYYY-MM-DD")
 
         except ValueError:
