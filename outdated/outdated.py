@@ -30,8 +30,8 @@ def main():
 
             if len(mes) > 2:
                 if mes in mes_extenso:
-                    
-                    #print("Mês não existe!")
+                    print("IMPRIMIR DATA CONVERTIDA")
+                else:
                     raise ValueError
             else:
                 mes = f"{int(mes):02}"
