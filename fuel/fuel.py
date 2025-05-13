@@ -53,7 +53,11 @@ def entrada():
             else:
                 return f"{resultado}%"
 
-        except (ZeroDivisionError,ValueError):
+        except (ZeroDivisionError):
+            print("ZeroDivisionError")
+            pass
+        except (ValueError):
+            print("ValueError")
             pass
 
 main()
