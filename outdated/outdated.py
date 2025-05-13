@@ -17,9 +17,8 @@ def main():
     ## MES / DIA / ANO
     while True:
         try:
-            data = input("Date: ").strip()
-            data.replace("/"," ")
-            data.replace(","," ")
+            data = input("Date: ").strip().replace("/"," ").replace(","," ")
+            print(data)
             mes, dia, ano = data.split(" ")
 
             print("mes: ",mes)
