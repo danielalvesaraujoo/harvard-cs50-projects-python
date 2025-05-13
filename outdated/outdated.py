@@ -30,7 +30,7 @@ def main():
                 pass
 
             print("Tamanho mes: ",mes.len())
-            if mes.len() > 2:
+            if int(mes.len()) > 2:
                 if mes not in mes_extenso:
                     print("Mês não existe!")
                     pass
