@@ -41,7 +41,7 @@ def entrada():
 
             resultado = int((x/y)*100)
 
-            if resultado == 0:
+            if resultado <= 1:
                 print("E")
             elif resultado >= 99:
                 print("F")
