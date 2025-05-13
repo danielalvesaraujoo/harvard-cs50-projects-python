@@ -22,7 +22,7 @@ def main():
             print(f"dia: {int(dia):02}")
             print(f"ano: {int(ano):04}")
 
-            data = ano+"-"+mes+"-"+dia
+            data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
             print(data)
             break
 
