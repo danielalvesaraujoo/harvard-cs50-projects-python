@@ -17,10 +17,10 @@ def main():
     ## MES / DIA / ANO
     while True:
         try:
-            mes, dia, ano = input("Date: ").split("/")
-            print(f"mes: {mes:02}")
-            print(f"dia: {dia:02}")
-            print(f"ano: {ano:04}")
+            mes, dia, ano = int(input("Date: ").split("/").strip())
+            print(f"mes: {int(mes):02}")
+            print(f"dia: {int(dia):02}")
+            print(f"ano: {int(ano):04}")
 
             print(f"data:YYYY-MM-DD")
             break
