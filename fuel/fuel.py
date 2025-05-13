@@ -30,8 +30,6 @@ def main():
     percentual = entrada()
     print(percentual)
 
-
-
 def entrada():
     while True:
         try:
@@ -40,6 +38,9 @@ def entrada():
             y = int(fracao[2:3])
 
             resultado = int((x/y)*100)
+
+            if y==0 or x>y:
+                raise ValueError
 
             if resultado <= 1:
                 print("E")
