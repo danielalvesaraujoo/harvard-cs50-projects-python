@@ -17,7 +17,7 @@ def main():
     ## MES / DIA / ANO
     while True:
         try:
-            mes, dia, ano = input("Date: ").strip().split("/")
+            mes, dia, ano = input("Date: ").strip().split("/",",")
 
             print(int(dia))
             if int(dia) > 31:
