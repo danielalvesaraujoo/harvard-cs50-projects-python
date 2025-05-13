@@ -1,5 +1,4 @@
 def main():
-
     data_extenso = [
         "January",
         "February",
@@ -15,9 +14,8 @@ def main():
         "December"
     ]
 
-    data = input("Date: ")
+    ## MES / DIA / ANO
+    data = input("Date:")
+    print(f"data:YYYY-MM-DD")
 
-    print(data)
-
-
-main ()
+main()
