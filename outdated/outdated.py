@@ -34,7 +34,10 @@ def main():
                 else:
                     raise ValueError
             else:
-                print(f"{int(ano):04}-{int(mes):02}-{int(dia):02}")
+                if (int(mes) == 0 or int(mes) > 12):
+                    raise ValueError
+                else:
+                    print(f"{int(ano):04}-{int(mes):02}-{int(dia):02}")
 
 
             break
