@@ -29,8 +29,9 @@ def main():
             if int(dia) > 31:
                 pass
 
-            print("Tamanho mes: ",mes.len())
-            if int(mes.len()) > 2:
+            print("len: ", len(mes))
+
+            if len(mes) > 2:
                 if mes not in mes_extenso:
                     print("Mês não existe!")
                     pass
