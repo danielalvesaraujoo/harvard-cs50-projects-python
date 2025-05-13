@@ -27,14 +27,14 @@ def main():
 
             print(int(dia))
             if int(dia) > 31:
-                pass
+                raise ValueError
 
             print("len: ", len(mes))
 
             if len(mes) > 2:
                 if mes not in mes_extenso:
                     print("Mês não existe!")
-                    pass
+                    raise ValueError
 
             #print(mes_extenso.index(mes))
 
