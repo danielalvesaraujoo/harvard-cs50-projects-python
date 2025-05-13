@@ -1,5 +1,5 @@
 def main():
-    mes_extenso = {
+    mes_extenso = [
         "January",
         "February",
         "March",
@@ -12,7 +12,7 @@ def main():
         "October",
         "November",
         "December"
-    }
+    ]
 
     ## MES / DIA / ANO
     while True:
@@ -30,7 +30,7 @@ def main():
 
             if len(mes) > 2:
                 if mes in mes_extenso:
-                    print(f"{int(ano):04}-{int(mes_extenso[mes]):02}-{int(dia):02}")
+                    print(f"{int(ano):04}-{mes_extenso[mes]:02}-{int(dia):02}")
                 else:
                     raise ValueError
             else:
