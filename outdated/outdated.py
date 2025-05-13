@@ -18,7 +18,9 @@ def main():
     while True:
         try:
             mes, dia, ano = input("Date: ").strip().split("/")
-            if mes.len() > 2
+
+            if data_extenso.index(mes) 
+
             data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
             print(data)
             break
