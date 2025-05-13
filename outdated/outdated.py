@@ -25,7 +25,7 @@ def main():
             print("dia: ",dia)
             print("ano: ",ano)
 
-            """print(int(dia))
+            print(int(dia))
             if int(dia) > 31:
                 pass
 
@@ -34,7 +34,7 @@ def main():
                 if mes not in mes_extenso:
                     print("Mês não existe!")
                     pass
-"""
+
             #print(mes_extenso.index(mes))
 
            # data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
