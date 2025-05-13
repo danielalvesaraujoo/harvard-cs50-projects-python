@@ -18,25 +18,22 @@ def main():
     while True:
         try:
             data = input("Date: ").strip().replace("/"," ").replace(",","")
-            print(data)
             mes, dia, ano = data.split(" ")
 
-            print("mes: ",mes)
-            print("dia: ",dia)
-            print("ano: ",ano)
+            #print("mes: ",mes)
+            #print("dia: ",dia)
+            #print("ano: ",ano)
 
-            print(int(dia))
-            if int(dia) > 31:
+            if int(dia) = 0 or int(dia) > 31:
+                #print("Dia não existe!")
                 raise ValueError
-
-            print("len: ", len(mes))
 
             if len(mes) > 2:
                 if mes not in mes_extenso:
-                    print("Mês não existe!")
+                    #print("Mês não existe!")
                     raise ValueError
 
-            #print(mes_extenso.index(mes))
+
 
            # data = f"{int(ano):04}"+"-"+f"{int(mes):02}"+"-"+f"{int(dia):02}"
             #print(data)
