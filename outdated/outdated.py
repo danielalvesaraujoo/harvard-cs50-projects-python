@@ -18,6 +18,10 @@ def main():
     while True:
         try:
             data = input("Date: ").replace("/"," ").replace(",","").title()
+
+            if not "/" in data and not "," in data:
+                raise ValueError
+
             mes, dia, ano = data.split(" ")
 
             #print("mes: ",mes)
