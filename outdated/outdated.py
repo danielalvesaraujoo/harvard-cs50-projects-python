@@ -15,7 +15,12 @@ def main():
     ]
 
     ## MES / DIA / ANO
-    data = input("Date:")
-    print(f"data:YYYY-MM-DD")
+    while true:
+        data = input("Date:")
+        print(f"data:YYYY-MM-DD")
+
+    exception ValueError
+        pass
+
 
 main()
