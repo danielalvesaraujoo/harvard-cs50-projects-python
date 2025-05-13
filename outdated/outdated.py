@@ -30,7 +30,7 @@ def main():
 
             if len(mes) > 2:
                 if mes in mes_extenso:
-                    print(f"{mes_extenso[mes]}")
+                    print(mes_extenso[mes])
                     #print(f"{int(ano):04}-{mes_extenso[mes]:02}-{int(dia):02}")
                 else:
                     raise ValueError
