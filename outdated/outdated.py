@@ -19,14 +19,13 @@ def main():
         try:
             mes, dia, ano = input("Date: ").strip().split("/")
 
-            if int(dia) > 31
+            if int(dia) > 31:
                 pass
 
-            if mes.len() > 2
+            if mes.len() > 2:
                 if mes not in mes_extenso:
-                    
-
-
+                    print("Mês não existe!")
+                    pass
 
             #print(mes_extenso.index(mes))
 
