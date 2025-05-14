@@ -6,6 +6,9 @@ bichos = ['beavis', 'cheese', 'cow', 'daemon', 'dragon', 'fox', 'ghostbusters', 
 if len(sys.argv) == 2:
     #cowsay.cow("Hello, " + sys.argv[1])
     for bicho in bichos:
-        #print(bicho)
-        teste = bicho
-        cowsay.teste("Hello, " + sys.argv[1])
+        if hasattr(cowsay, bicho):
+            funcao = getattr(cowsay, bicho)
+            funcao("Hello, " + sys.argv[1])
+        
+
+
