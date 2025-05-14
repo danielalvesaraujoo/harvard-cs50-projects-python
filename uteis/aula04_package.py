@@ -8,4 +8,4 @@ if len(sys.argv) == 2:
     for bicho in bichos:
         #print(bicho)
         teste = bicho
-        cowsay.teste("Hello, " + sys.argv[1])
+        cowsay.teste.("Hello, " + sys.argv[1])
