@@ -26,6 +26,7 @@ if len(sys.argv) < 2:
     print("Too few argumentes")
 elif len(sys.argv) >2:
     print("Too many argumentes")
-else:
-    print("hello, my name is", sys.argv[1])
+
+#else:
+print("hello, my name is", sys.argv[1])
 
