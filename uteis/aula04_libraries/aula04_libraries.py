@@ -23,9 +23,9 @@
 import sys
 
 if len(sys.argv) < 2:
-    print("Too few argumentes")
+    sys.exit("Too few argumentes")
 elif len(sys.argv) >2:
-    print("Too many argumentes")
+    sys.exit("Too many argumentes")
 
 #else:
 print("hello, my name is", sys.argv[1])
