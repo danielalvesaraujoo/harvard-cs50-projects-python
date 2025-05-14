@@ -28,6 +28,6 @@ if len(sys.argv) < 2:
 #elif len(sys.argv) >2:
 #    sys.exit("Too many argumentes")
 
-for arg in sys.argv[1:]:
+for arg in sys.argv[1:-1]:
     print("hello, my name is", arg)
 
