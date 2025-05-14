@@ -6,4 +6,6 @@ bichos = ['beavis', 'cheese', 'cow', 'daemon', 'dragon', 'fox', 'ghostbusters', 
 if len(sys.argv) == 2:
     #cowsay.cow("Hello, " + sys.argv[1])
     for bicho in bichos:
-        cowsay.bichos[bicho]("Hello, " + sys.argv[1])
+        #print(bicho)
+        teste = bicho
+        cowsay.teste("Hello, " + sys.argv[1])
