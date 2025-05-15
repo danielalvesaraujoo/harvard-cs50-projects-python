@@ -41,7 +41,7 @@ def main():
             response.raise_for_status()
         except requests.HTTPError:
             print("Não foi possível competar a requisição!")
-            return
+            return []
 
     content = response.json()
     for artwork in content["data"]:
