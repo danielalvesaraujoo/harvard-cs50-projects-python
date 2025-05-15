@@ -44,8 +44,7 @@ def main():
             return []
 
     content = response.json()
-    for artwork in content["data"]:
-        print(f"* {artwork['title']}")
+    return  [artwork['title'] for artwork in content["data"]]
 
 
 main()
