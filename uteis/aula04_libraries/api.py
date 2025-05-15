@@ -36,7 +36,7 @@ def main():
         try:
             response = requests.get(
                 "https://api.artic.edu/api/v1/artworks/search",
-                {"q": query, "artist}
+                {"q": query, "artist"}
             )
             response.raise_for_status()
         except requests.HTTPError:
