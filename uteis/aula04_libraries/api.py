@@ -25,6 +25,8 @@ main()
 
 
 import requests
+from museum.artwork import get_artwork
+from museum.artists import get_artists
 
 def main():
     artwork = input("artwork: ")
