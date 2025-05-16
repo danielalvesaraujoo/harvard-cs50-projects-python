@@ -3,8 +3,6 @@ import sys
 from pyfiglet import Figlet
 import random
 
-
-
 figlet = Figlet()
 
 #SEM PARAMETRO - FONTE ALEATORIA
