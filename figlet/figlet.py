@@ -23,9 +23,10 @@ elif len(sys.argv) == 3:
     figlet = Figlet()
     if fonte not in figlet.getFonts():
         sys.exit("Invalid usage")
-    figlet.setFont(font=fonte)
-    s = input("Input: ")
-    print(figlet.renderText(s))
+
+figlet.setFont(font=fonte)
+s = input("Input: ")
+print(figlet.renderText(s))
 
 
 
