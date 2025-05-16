@@ -7,6 +7,8 @@ if len(sys.argv) == 2 or len(sys.argv) > 3:
 
 if len(sys.argv) == 1:
     figlet = Figlet()
+
+
     s = input("Input: ")
     print(figlet.renderText(s))
 
