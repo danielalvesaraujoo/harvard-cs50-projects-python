@@ -1,6 +1,4 @@
-students = {
-    "Hermione": "Gryffindor",
-    "Harry": "Gryffindor",
+students = {"Hermione": "Gryffindor","Harry": "Gryffindor",
     "Ron": "Gryffindor",
     "Draco": "Slytherin",
 }
