@@ -22,8 +22,8 @@ def main():
 main()
 """
 
-from uteis.aula04_libraries.museum.artwork import get_artworks
-from uteis.aula04_libraries.museum.artists import get_artists
+from museum.artwork import get_artworks
+from museum.artists import get_artists
 
 def main():
     opcao = int(input("1-artists ou 2-artwork: "))
