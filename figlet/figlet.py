@@ -9,6 +9,8 @@ if len(sys.argv) == 2 or len(sys.argv) > 3:
 #SEM PARAMETRO - FONTE ALEATORIA
 if len(sys.argv) == 1:
     figlet = Figlet()
+    teste = random.choice(figlet)
+    print(teste)
     s = input("Input: ")
     print(figlet.renderText(s))
 
