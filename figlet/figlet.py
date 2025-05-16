@@ -20,7 +20,7 @@ elif len(sys.argv) == 3:
         sys.exit("Invalid usage")
     figlet.setFont(font=fonte)
     s = input("Input: ")
-    #print(figlet.renderText(s))
+    print(figlet.renderText(s))
 
 
 
