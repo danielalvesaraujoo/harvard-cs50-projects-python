@@ -3,6 +3,6 @@ import random
 cards = ["jack", "queen", "king"]
 
 def main():
-    print(random.choice(cards))
+    print(random.choices(cards, k=3))
 
 main()
