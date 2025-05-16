@@ -6,6 +6,8 @@ import random
 if len(sys.argv) == 2 or len(sys.argv) > 3:
     sys.exit("Invalid usage")
 
+figlet = Figlet()
+
 #SEM PARAMETRO - FONTE ALEATORIA
 if len(sys.argv) == 1:
     #figlet = Figlet()
