@@ -26,7 +26,7 @@ import requests
 
 def main():
     artwork = input("artwork: ")
-    artworks = get_artwork(query=artwork, limit=3)
+    artworks = get_artworks(query=artwork, limit=3)
     for artwork in artworks:
         print(f"* {artwork}")
 
