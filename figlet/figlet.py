@@ -10,7 +10,7 @@ if len(sys.argv) == 2 or len(sys.argv) > 3:
 if len(sys.argv) == 1:
     figlet = Figlet()
     #teste = random.choice(figlet)
-    print(figlet)
+    print(figlet)6
     s = input("Input: ")
     print(figlet.renderText(s))
 
