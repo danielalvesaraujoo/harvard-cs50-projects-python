@@ -3,8 +3,7 @@ import sys
 from pyfiglet import Figlet
 import random
 
-if len(sys.argv) == 2 or len(sys.argv) > 3:
-    sys.exit("Invalid usage")
+
 
 figlet = Figlet()
 
@@ -18,6 +17,8 @@ elif len(sys.argv) == 3:
         sys.exit("Invalid usage")
     fonte = sys.argv[2]
 
+else:
+    sys.exit("Invalid usage")
 
 if fonte not in figlet.getFonts():
     sys.exit("Invalid usage")
