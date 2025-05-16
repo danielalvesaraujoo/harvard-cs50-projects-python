@@ -23,12 +23,21 @@ main()
 """
 
 from artwork import get_artworks
+from artists import get_artists
 
 def main():
-    artwork = input("artwork: ")
-    artworks = get_artworks(query=artwork, limit=3)
-    for artwork in artworks:
-        print(f"* {artwork}")
+    opcao = input("1-artists ou 2-artwork: ")
+
+    se opcao == 1
+        artist = input("artists: ")
+        artists = get_artists(query=artist, limit=3)
+        for artist in artists:
+            print(f"* {artist}")
+    else
+        artwork = input("artwork: ")
+        artworks = get_artworks(query=artwork, limit=3)
+        for artwork in artworks:
+            print(f"* {artwork}")
 
 main()
 
