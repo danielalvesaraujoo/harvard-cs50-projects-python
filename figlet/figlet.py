@@ -1,14 +1,13 @@
 #Problem Set 4
-from pyfiglet import Figlet
+import Figlet
 
 
 if len(sys.argv) == 0:
+    print(pyfiglet())
 
 elif len(sys.argv) == 2:
-    goodbye(sys.argv[1])
+    print(pyfiglet(sys.argv[1],sys.argv[2]))
 
 
-f = Figlet(font='slant')
 
-print(f.renderText('text to render'))
 
