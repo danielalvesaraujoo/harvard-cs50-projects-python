@@ -5,16 +5,12 @@ from pyfiglet import Figlet
 s = "Teste"
 
 if len(sys.argv) == 1:
-    #figlet = Figlet()
-    #figlet.getFonts()
-    #f = Figlet(font=sys.argv[1])
-    f = Figlet(font='slant')
-    print(f.renderText('text to render'))
+    figlet = Figlet()
+    print(figlet.renderText(s))
 
 elif len(sys.argv) == 3:
     figlet = Figlet()
-    f = sys.argv[2]
-    figlet.setFont(font=f)
+    figlet.setFont(font=sys.argv[2])
     print(figlet.renderText(s))
 
 
