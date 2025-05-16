@@ -2,7 +2,7 @@
 import sys
 from pyfiglet import Figlet
 
-if len(sys.argv) == 2 or len(sys.argv) > 3:
+if len(sys.argv) == 2 or len(sys.argv) > 3 or sys.argv[1] != '-f':
     sys.exit("Invalid usage")
 
 s = input("Input: ")
