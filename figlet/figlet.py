@@ -2,6 +2,9 @@
 import sys
 from pyfiglet import Figlet
 
+if len(sys.argv) == 2 or len(sys.argv) > 3:
+    sys.exit("")
+
 s = input("Input: ")
 
 if len(sys.argv) == 1:
