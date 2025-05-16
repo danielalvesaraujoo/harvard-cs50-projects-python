@@ -2,7 +2,7 @@
 import sys
 from pyfiglet import Figlet
 
-s = "Teste"
+s = input("Input: ")
 
 if len(sys.argv) == 1:
     figlet = Figlet()
