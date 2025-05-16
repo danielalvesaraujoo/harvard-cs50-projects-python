@@ -7,3 +7,6 @@ students = {
 
 for student in students:
     print(student)
+
+#Como executar black:
+#black style.py
