@@ -6,6 +6,7 @@ s = "Teste"
 
 figlet = Figlet()
 figlet.getFonts()
+f=
 figlet.setFont(font=f)
 print(figlet.renderText(s))
 
