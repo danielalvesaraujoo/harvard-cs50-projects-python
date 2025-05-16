@@ -26,14 +26,14 @@ from artwork import get_artworks
 from artists import get_artists
 
 def main():
-    opcao = input("1-artists ou 2-artwork: ")
+    opcao = int(input("1-artists ou 2-artwork: "))
 
-    se opcao == 1
+    if opcao == 1:
         artist = input("artists: ")
         artists = get_artists(query=artist, limit=3)
         for artist in artists:
             print(f"* {artist}")
-    else
+    else:
         artwork = input("artwork: ")
         artworks = get_artworks(query=artwork, limit=3)
         for artwork in artworks:
