@@ -10,11 +10,7 @@ figlet = Figlet()
 
 #SEM PARAMETRO - FONTE ALEATORIA
 if len(sys.argv) == 1:
-    #figlet = Figlet()
     fonte=random.choice(figlet.getFonts())
-    #figlet.setFont(font=fonte)
-    #s = input("Input: ")
-    #print(figlet.renderText(s))
 
 #COM PARAMETRO
 elif len(sys.argv) == 3:
