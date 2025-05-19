@@ -13,7 +13,7 @@ def main():
         except ValueError:
             pass
 
-    print(nivel)
+    """print(nivel)
 
     pontos = 0
     for exercicio in range(10):
@@ -44,7 +44,7 @@ def main():
                 else:
                     pass
 
-    print("score: ",pontos)
+    print("score: ",pontos)"""
 
 
 
