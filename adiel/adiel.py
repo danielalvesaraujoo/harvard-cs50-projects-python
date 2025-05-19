@@ -17,7 +17,7 @@ def main():
                     texto += ", " +n
                 elif contador == 1:
                     texto += " and " +n
-                else:
+                elif contador > 1:
                     texto += n
 
 
