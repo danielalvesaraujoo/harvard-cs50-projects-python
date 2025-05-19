@@ -2,11 +2,13 @@ import random
 
 
 def main():
-    
+
+    n = 0
 
     while True:
         try:
-            n = int(input("Level: "))
+            n = get_level()
+
             if n < 1 or n > 3:
                 raise ValueError
             else:
@@ -18,8 +20,8 @@ def main():
             pass
 
 
-def get_level():
-    ...
+def get_level(n):
+    return int(input("Level: "))
 
 
 def generate_integer(level):
