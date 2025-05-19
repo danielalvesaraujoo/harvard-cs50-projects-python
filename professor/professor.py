@@ -6,6 +6,8 @@ while True:
             raise ValueError
         else:
             print("Aqui")
+            while i=0, i<10, i++
+            
             break
     except ValueError:
         pass
