@@ -6,6 +6,8 @@ def main():
     while True:
         try:
             nivel = get_level()
+        except ValueError:
+            pass
 
             if nivel >= 1 or nivel <= 3:
                 pontos = 0
@@ -41,8 +43,7 @@ def main():
                 break
             else:
                 raise ValueError
-        except ValueError:
-            pass
+
 
 def get_level():
     return int(input("Level: "))
