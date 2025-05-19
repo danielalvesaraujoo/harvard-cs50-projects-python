@@ -31,7 +31,7 @@ def main():
                             if (resposta == resultado):
                                 contador = 0
                                 pontos += 1
-                                print("Acerto miseravi")
+                                #print("Acerto miseravi")
                                 break
                             else:
                                 contador += 1
