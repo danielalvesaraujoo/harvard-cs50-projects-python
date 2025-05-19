@@ -8,16 +8,17 @@ def main():
             nomes.append(name)
 
         except EOFError:
+            print()
             texto = "Adiel, adiel, a "
             contador = len(nomes)
             for n in nomes:
                 contador -= 1
                 if contador == 0:
-                    texto += n
+                    texto += ", " +n
                 elif contador == 1:
                     texto += " and " +n
                 else:
-                    texto += ", " +n
+                    texto += n
 
 
                 print(texto)
