@@ -4,7 +4,8 @@ import random
 while True:
     try:
         level = int(input("Level: "))
-        numero_aleatorio = random()
+        numero_aleatorio = int(random.random())
+        print(numero_aleatorio)
 
         break
 
