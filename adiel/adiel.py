@@ -4,7 +4,9 @@ def main():
         try
             name = input("name: ")
 
-        except
+        except EOFError:
+            print("")
+            break
 
 
 main():
