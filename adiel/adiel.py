@@ -4,7 +4,7 @@ def main():
 
     while True:
         try:
-            name = input("name: ")
+            name = input("Name: ")
             nomes.append(name)
 
         except EOFError:
