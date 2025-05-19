@@ -33,7 +33,6 @@ def main():
                                 break
                             else:
                                 contador += 1
-                                print("EEE")
                                 if contador == 3:
                                     print(f"{x} + {y} = {resultado}")
                                     break
