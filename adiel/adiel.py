@@ -22,11 +22,10 @@ def main():
                     texto = texto.replace(" and ",", ")
                     texto += " and " +n
 
-                print(texto)
                 contador += 1
                 quantidade_falta -= 1
 
-
+            print(texto)
             break
 
 
