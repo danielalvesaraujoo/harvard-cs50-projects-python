@@ -15,16 +15,22 @@ def main():
                     y = generate_integer(nivel)
                     resultado = x + y
                     contador = 0
+                    pontos = 0
                     while True:
                         try:
                             if contador == 3:
                                 print("resultado: ",resultado)
                                 break
 
+                            if pontos == 10:
+                                print("pontos: ",pontos)
+                                break
+
                             resposta = int(input(f"resposta {x} + {y}:"))
 
                             if (resposta == resultado):
                                 contador = 0
+                                pontos += 1
                                 print("Acerto miseravi")
                                 break
                             else:
