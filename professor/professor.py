@@ -2,17 +2,18 @@ import random
 
 def main():
     nivel = 0
+
     while True:
         try:
             nivel = get_level()
-            if nivel >= 1 or nivel <= 3:
 
+            if nivel >= 1 or nivel <= 3:
+                pontos = 0
                 for exercicio in range(10):
                     x = generate_integer(nivel)
                     y = generate_integer(nivel)
                     resultado = x + y
                     contador = 0
-                    pontos = 0
                     while True:
                         try:
                             resposta = int(input(f"resposta {x} + {y} = "))
