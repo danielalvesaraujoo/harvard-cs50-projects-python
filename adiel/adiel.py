@@ -13,8 +13,8 @@ def main():
             quantidade_falta = len(nomes)
             contador = 0
             for n in nomes:
-                print("Contador: ", contador)
-                print("quantidade_falta: ", quantidade_falta)
+                #print("Contador: ", contador)
+                #print("quantidade_falta: ", quantidade_falta)
 
                 if contador == 0:
                     texto += n
