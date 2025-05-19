@@ -20,7 +20,7 @@ def main():
                         try:
 
 
-                            if pontos == 10:
+                            if contador == 10:
                                 print("score: ",pontos)
                                 break
 
