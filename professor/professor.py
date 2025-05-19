@@ -18,21 +18,24 @@ def main():
                         try:
                             resposta = int(input(f"resposta {x} + {y} = "))
 
+                            #acerto
                             if (resposta == resultado):
                                 contador = 0
                                 pontos += 1
-                                #print("Acerto miseravi")
                                 break
+
+                            #erro
                             else:
                                 contador += 1
-                                if contador == 3:
-                                    print(f"{x} + {y} = {resultado}")
-                                    break
                                 raise ValueError
 
                         except ValueError:
                             print("EEE")
-                            pass
+                            if contador == 3:
+                                    print(f"{x} + {y} = {resultado}")
+                                    break
+                            else:
+                                pass
 
                 print("score: ",pontos)
                 break
