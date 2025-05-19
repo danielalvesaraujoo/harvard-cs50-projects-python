@@ -1,12 +1,18 @@
 def main():
 
+    nomes = []
+
     while True:
-        try
+        try:
             name = input("name: ")
+            nomes.append(name)
 
         except EOFError:
-            print("")
+            print(nomes)
+            if len(nomes)
+            for n in nome:
+
             break
 
 
-main():
+main()
