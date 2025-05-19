@@ -47,7 +47,12 @@ def get_level():
     return int(input("Level: "))
 
 def generate_integer(level):
-    return random.randint(1,level)
+    if level == 1:
+        return random.randint(1,9)
+    elif level == 2:
+        return random.randint(10,99)
+    else:
+        return random.randint(100,999)
 
 if __name__ == "__main__":
     main()
