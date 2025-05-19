@@ -13,14 +13,15 @@ def main():
             quantidade_falta = len(nomes)
             contador = 0
             for n in nomes:
-                #print("Contador: ", contador)
-                #print("quantidade_falta: ", quantidade_falta)
 
                 if contador == 0:
                     texto += n
                 else:
-                    texto = texto.replace(" and ",", ")
-                    texto += " and " +n
+                    if quantidade_falta == 0:
+                        texto += " and " +n
+                    else:
+                        texto += " , " +n
+
 
                 contador += 1
                 quantidade_falta -= 1
