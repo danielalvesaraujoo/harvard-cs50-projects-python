@@ -10,9 +10,10 @@ def main():
         except EOFError:
             print()
             texto = "Adiel, adiel, a "
-            contador = len(nomes)
+            quantidade = len(nomes)
+            contador = 0
             for n in nomes:
-                contador -= 1
+                contador += 1
                 print("Contador: ", contador)
                 if contador == 0:
                     texto += ", " +n
