@@ -1,7 +1,5 @@
 def main():
-
     nomes = []
-
     while True:
         try:
             name = input("Name: ")
@@ -23,12 +21,10 @@ def main():
                     else:
                         texto += " , " +n
 
-
                 contador += 1
                 quantidade_falta -= 1
 
             print(texto)
             break
-
 
 main()
