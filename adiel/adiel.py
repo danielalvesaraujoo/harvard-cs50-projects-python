@@ -11,13 +11,14 @@ def main():
             print()
             texto = "Adiel, adiel, a "
             quantidade_falta = len(nomes)
+            #print("quantidade_falta: ",quantidade_falta)
             contador = 0
             for n in nomes:
 
                 if contador == 0:
                     texto += n
                 else:
-                    if quantidade_falta == 0:
+                    if quantidade_falta == 1:
                         texto += " and " +n
                     else:
                         texto += " , " +n
