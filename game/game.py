@@ -6,7 +6,7 @@ while True:
         n = int(input("Level: "))
 
         numero_aleatorio = random.randint(1,n)
-        print(numero_aleatorio)
+        #print(numero_aleatorio)
 
         while True:
             try:
