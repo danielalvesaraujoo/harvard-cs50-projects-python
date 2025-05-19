@@ -14,37 +14,37 @@ def main():
             pass
 
 
-        pontos = 0
-        for exercicio in range(10):
-            x = generate_integer(nivel)
-            y = generate_integer(nivel)
-            resultado = x + y
-            contador = 0
-            while True:
-                try:
-                    resposta = int(input(f"resposta {x} + {y} = "))
+    pontos = 0
+    for exercicio in range(10):
+        x = generate_integer(nivel)
+        y = generate_integer(nivel)
+        resultado = x + y
+        contador = 0
+        while True:
+            try:
+                resposta = int(input(f"resposta {x} + {y} = "))
 
-                    #acerto
-                    if (resposta == resultado):
-                        contador = 0
-                        pontos += 1
+                #acerto
+                if (resposta == resultado):
+                    contador = 0
+                    pontos += 1
+                    break
+
+                #erro
+                else:
+                    contador += 1
+                    raise ValueError
+
+            except ValueError:
+                print("EEE")
+                if contador == 3:
+                        print(f"{x} + {y} = {resultado}")
                         break
+                else:
+                    pass
 
-                    #erro
-                    else:
-                        contador += 1
-                        raise ValueError
-
-                except ValueError:
-                    print("EEE")
-                    if contador == 3:
-                            print(f"{x} + {y} = {resultado}")
-                            break
-                    else:
-                        pass
-
-        print("score: ",pontos)
-        break
+    print("score: ",pontos)
+    
 
 
 
