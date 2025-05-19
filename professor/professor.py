@@ -1,11 +1,11 @@
 import random
 
 def main():
-    n = 0
+    nivel = 0
     while True:
         try:
-            n = get_level()
-            if n >= 1 or n <= 3:
+            nivel = get_level()
+            if nivel >= 1 or nivel <= 3:
 
                 numero_aleatorio = generate_integer(n)
                 if numero_aleatorio >= 1 or numero_aleatorio <= 3:
