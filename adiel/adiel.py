@@ -19,8 +19,8 @@ def main():
                 if contador == 0:
                     texto += n
                 else:
+                    texto = texto.replace("and",",")
                     if quantidade_falta == 1:
-                        texto = texto.replace("and",",")
                         texto += " and " +n
                     elif quantidade_falta > 1:
                         texto += ", " +n
