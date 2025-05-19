@@ -50,10 +50,10 @@ def get_level():
 def generate_integer(level):
     #if level == 1:
         return int(random.randint(1,9))
-    """elif level == 2:
-        return int(random.randint(10,99))
-    else:
-        return int(random.randint(100,999))"""
+    #elif level == 2:
+    #    return int(random.randint(10,99))
+    #else:
+    #    return int(random.randint(100,999))
 
 if __name__ == "__main__":
     main()
