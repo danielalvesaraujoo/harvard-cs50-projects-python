@@ -18,12 +18,13 @@ def main():
                     while True:
                         try:
                             if contador == 3:
-                                print("resultdo: ",resultdo)
+                                print("resultado: ",resultado)
                                 break
 
-                            resposta = input("resposta: ")
+                            resposta = int(input(f"resposta {x} + {y}:"))
 
                             if (resposta == resultado):
+                                contador = 0
                                 print("Acerto miseravi")
                                 break
                             else:
