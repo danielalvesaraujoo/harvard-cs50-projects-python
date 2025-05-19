@@ -40,6 +40,7 @@ def main():
                                 raise ValueError
 
                         except ValueError:
+                            print("EEE")
                             pass
 
                 break
