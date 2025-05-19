@@ -13,6 +13,7 @@ def main():
             contador = len(nomes)
             for n in nomes:
                 contador -= 1
+                print("Contador: ", contador)
                 if contador == 0:
                     texto += ", " +n
                 elif contador == 1:
