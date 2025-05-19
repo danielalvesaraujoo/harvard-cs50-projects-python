@@ -21,7 +21,7 @@ def main():
 
 
                             if pontos == 10:
-                                print("pontos: ",pontos)
+                                print("score: ",pontos)
                                 break
 
                             resposta = int(input(f"resposta {x} + {y} = "))
