@@ -8,14 +8,18 @@ def main():
     while True:
         try:
             n = get_level()
-            numero_aleatorio = generate_integer(n)
-            if n < 1 or n > 3:
-                raise ValueError
-            else:
-                print("Aqui")
-                while i=0, i<10, i++
+            if n >= 1 or n <= 3:
 
-                break
+                numero_aleatorio = generate_integer(n)
+                if numero_aleatorio >= 1 or numero_aleatorio <= 3:
+                    print("Aqui")
+                    problemas = random.()
+                    #while i=0, i<10, i++
+                    break
+                else
+                    raise ValueError
+            else:
+                raise ValueError
         except ValueError:
             pass
 
