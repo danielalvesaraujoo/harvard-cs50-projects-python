@@ -7,9 +7,6 @@ def main():
             nivel = get_level()
             if nivel >= 1 or nivel <= 3:
 
-                #numero_aleatorio = generate_integer(nivel)
-                #if numero_aleatorio >= 1 or numero_aleatorio <= 3:
-
                 for exercicio in range(10):
                     x = generate_integer(nivel)
                     y = generate_integer(nivel)
@@ -18,12 +15,6 @@ def main():
                     pontos = 0
                     while True:
                         try:
-
-
-                            if contador == 10:
-                                print("score: ",pontos)
-                                break
-
                             resposta = int(input(f"resposta {x} + {y} = "))
 
                             if (resposta == resultado):
@@ -42,14 +33,12 @@ def main():
                             print("EEE")
                             pass
 
+                print("score: ",pontos)
                 break
-                #else:
-                    #raise ValueError
             else:
                 raise ValueError
         except ValueError:
             pass
-
 
 def get_level():
     return int(input("Level: "))
