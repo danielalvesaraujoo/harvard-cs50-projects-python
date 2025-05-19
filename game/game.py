@@ -11,15 +11,19 @@ while True:
         while True:
             try:
                 palpite = int(input("Guess: "))
-                if palpite < numero_aleatorio:
-                    print("Too small!")
+
+                if 1 < palpite < n
+                    if palpite < numero_aleatorio:
+                        print("Too small!")
+                        pass
+                    elif palpite > numero_aleatorio:
+                        print("Too large!")
+                        pass
+                    else:
+                        print("Just right!")
+                        break
+                else
                     pass
-                elif palpite > numero_aleatorio:
-                    print("Too large!")
-                    pass
-                else:
-                    print("Just right!")
-                    break
             except ValueError:
                 pass
 
