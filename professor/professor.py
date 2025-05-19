@@ -6,14 +6,12 @@ def main():
     while True:
         try:
             nivel = get_level()
-            if nivel >= 1 or nivel <= 3:
+            if nivel >= 1 and nivel <= 3:
                 break
             else:
                 raise ValueError
         except ValueError:
             pass
-
-    """print(nivel)
 
     pontos = 0
     for exercicio in range(10):
@@ -44,10 +42,7 @@ def main():
                 else:
                     pass
 
-    print("score: ",pontos)"""
-
-
-
+    print("score: ",pontos)
 
 def get_level():
     return int(input("Level: "))
