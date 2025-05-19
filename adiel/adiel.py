@@ -15,10 +15,12 @@ def main():
             for n in nomes:
                 print("Contador: ", contador)
                 print("quantidade_falta: ", quantidade_falta)
+
                 if contador == 0:
                     texto += n
                 else:
                     if quantidade_falta == 1:
+                        texto = texto.replace("and",",")
                         texto += " and " +n
                     elif quantidade_falta > 1:
                         texto += ", " +n
