@@ -35,6 +35,7 @@ def main():
                                 break
                             else:
                                 contador += 1
+                                print("EEE")
                                 raise ValueError
 
                         except ValueError:
