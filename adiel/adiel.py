@@ -13,17 +13,16 @@ def main():
             quantidade = len(nomes)
             contador = 0
             for n in nomes:
-                contador += 1
                 print("Contador: ", contador)
                 if contador == 0:
-                    texto += ", " +n
+                    texto += n
                 elif contador == 1:
                     texto += " and " +n
                 elif contador > 1:
                     texto += n
 
-
                 print(texto)
+                contador += 1
 
 
             break
