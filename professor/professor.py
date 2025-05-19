@@ -18,9 +18,7 @@ def main():
                     pontos = 0
                     while True:
                         try:
-                            if contador == 3:
-                                print("resultado: ",resultado)
-                                break
+
 
                             if pontos == 10:
                                 print("pontos: ",pontos)
@@ -36,6 +34,9 @@ def main():
                             else:
                                 contador += 1
                                 print("EEE")
+                                if contador == 3:
+                                    print(f"{x} + {y} = {resultado}")
+                                    break
                                 raise ValueError
 
                         except ValueError:
