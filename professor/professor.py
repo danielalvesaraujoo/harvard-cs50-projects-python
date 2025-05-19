@@ -13,8 +13,9 @@ def main():
                 numero_aleatorio = generate_integer(n)
                 if numero_aleatorio >= 1 or numero_aleatorio <= 3:
                     print("Aqui")
-                    problemas = random.()
-                    #while i=0, i<10, i++
+                    for exercicio in range(10)
+                        = random.()
+
                     break
                 else
                     raise ValueError
