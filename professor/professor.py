@@ -26,7 +26,7 @@ def main():
                                 print("pontos: ",pontos)
                                 break
 
-                            resposta = int(input(f"resposta {x} + {y}:"))
+                            resposta = int(input(f"resposta {x} + {y} = "))
 
                             if (resposta == resultado):
                                 contador = 0
