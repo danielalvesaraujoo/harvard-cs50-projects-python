@@ -32,7 +32,7 @@ def main():
                 else:
                     pass
 
-    print("score: ",pontos)
+    print("Score:",pontos)
 
 def get_level():
     while True:
