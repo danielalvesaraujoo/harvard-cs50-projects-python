@@ -15,5 +15,5 @@ except requests.RequestException:
 
 o = response.json()
 for result in o ["data"]:
-    print(result["priceUsd"])
+    print(result["id"])
 
