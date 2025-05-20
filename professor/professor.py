@@ -7,7 +7,6 @@ def main():
     for exercicio in range(10):
         x = generate_integer(nivel)
         y = generate_integer(nivel)
-        print("x: ",x,", y: ",y)
         resultado = x + y
         contador = 0
         while True:
@@ -40,7 +39,7 @@ def get_level():
         try:
             nivel = int(input("Level: "))
             if nivel >= 1 and nivel <= 3:
-                break
+                return nivel
             else:
                 raise ValueError
         except ValueError:
