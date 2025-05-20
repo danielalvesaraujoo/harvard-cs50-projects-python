@@ -1,17 +1,7 @@
 import random
 
 def main():
-    nivel = 0
-
-    while True:
-        try:
-            nivel = int(get_level())
-            if nivel >= 1 and nivel <= 3:
-                break
-            else:
-                raise ValueError
-        except ValueError:
-            pass
+    nivel = get_level()
 
     pontos = 0
     for exercicio in range(10):
@@ -45,7 +35,15 @@ def main():
     print("score: ",pontos)
 
 def get_level():
-    return input("Level: ")
+    while True:
+        try:
+            nivel = int(input("Level: "))
+            if nivel >= 1 and nivel <= 3:
+                break
+            else:
+                raise ValueError
+        except ValueError:
+            pass
 
 def generate_integer(level):
     if level == 1:
