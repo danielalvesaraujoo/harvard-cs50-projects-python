@@ -14,6 +14,6 @@ except requests.RequestException:
     print("Erro API")
 
 o = response.json()
-for resultado in o ["data"]:
-    print(data["priceUsd"])
+for result in o ["results"]:
+    print(result["priceUsd"])
 

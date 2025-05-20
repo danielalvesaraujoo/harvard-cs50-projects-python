@@ -9,7 +9,7 @@ response = requests.get("http://itunes.apple.com/search?entity=song&limit=50&ter
 print(json.dumps(response.json(), indent=2))
 
 o = response.json()
-#for result in o ["results"]:
-    #print(result["trackName"])
+for result in o ["results"]:
+    print(result["trackName"])
 
 
