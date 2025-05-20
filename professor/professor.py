@@ -2,11 +2,12 @@ import random
 
 def main():
     nivel = get_level()
-
+    print("nivel :",nivel)
     pontos = 0
     for exercicio in range(10):
         x = generate_integer(nivel)
         y = generate_integer(nivel)
+        print("x: ",x,", y: ",y)
         resultado = x + y
         contador = 0
         while True:
