@@ -12,7 +12,7 @@ try:
     print(json.dumps(response.json(), indent=2))
     o = response.json()
     for result in o ["data"]:
-        print(result["name"])
+        print(result["priceUsd"])
 
 except requests.RequestException:
     print("Erro API")
