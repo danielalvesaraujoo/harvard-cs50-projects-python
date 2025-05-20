@@ -13,4 +13,7 @@ try:
 except requests.RequestException:
     print("Erro API")
 
+o = response.json()
+for resultado in o ["data"]:
+    print(data["priceUsd"])
 
