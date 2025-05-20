@@ -5,7 +5,7 @@ def main():
 
     while True:
         try:
-            nivel = get_level()
+            nivel = int(get_level())
             if nivel >= 1 and nivel <= 3:
                 break
             else:
