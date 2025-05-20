@@ -11,7 +11,7 @@ def main():
         contador = 0
         while True:
             try:
-                resposta = int(input(f"resposta {x} + {y} = "))
+                resposta = int(input(f"{x} + {y} = "))
 
                 #acerto
                 if (resposta == resultado):
