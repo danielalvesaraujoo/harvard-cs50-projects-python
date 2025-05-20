@@ -7,10 +7,10 @@ try:
 except ValueError:
     sys.exit("Error")
 
-try:
-    response = requests.get("rest.coincap.io/v3/assets/bitcoin?apiKey=7d9360f66f08942cd78235f2f0dd69d8d37ae8cc20a3538b3e68f409cd1f6365" + sys.argv[1])
-    print(json.dumps(response.json(), indent=2))
-except requests.RequestException:
-    print("Erro API")
+#try:
+response = requests.get("rest.coincap.io/v3/assets/bitcoin?apiKey=7d9360f66f08942cd78235f2f0dd69d8d37ae8cc20a3538b3e68f409cd1f6365")
+    #print(json.dumps(response.json(), indent=2))
+#except requests.RequestException:
+#   print("Erro API")
 
 print(quantidade)
