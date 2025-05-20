@@ -13,8 +13,9 @@ try:
     dados = response.json()
     #for result in o ["data"]:
         #print(result["priceUsd"])
-    print("Valor: ",float(dados["data"]["priceUsd"]))
-    print()
+    usd_price = float(dados["data"]["priceUsd"])
+    print("Valor: ",usd_price)
+    print(f"{quantidade*usd_price:,.2f}")
 
 except requests.RequestException:
     print("Erro API")
