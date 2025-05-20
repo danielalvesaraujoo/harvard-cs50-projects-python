@@ -4,9 +4,13 @@ import requests
 
 try:
     quantidade = float(sys.argv[1])
-except ValueError:
+
     if len(sys.argv) == 1:
         sys.exit("Missing command-line argument")
+
+except ValueError:
+    sys.exit("Command-line argument is not a number")
+
 
 
 try:
