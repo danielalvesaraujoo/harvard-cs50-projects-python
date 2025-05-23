@@ -1,6 +1,5 @@
 from import pytest
-from twttr import shorten
+from test_twttr.twttr import shorten
 
 def test_shorten():
-    assert sh
-    shorten("daniel") == "dnl"
+    assert shorten("daniel") == "dnl"
