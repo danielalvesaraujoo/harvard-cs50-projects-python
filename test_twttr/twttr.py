@@ -5,7 +5,7 @@ def main():
     print("Output:" + texto_saida)
 
 
-def shorten(word):
+def (word):
     texto_saida=''
     for letra in word:
         if letra.lower() not in 'aeiou':
