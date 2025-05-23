@@ -7,6 +7,10 @@ def main():
 
 
 def shorten(word):
+    texto_saida=''
+    for letra in word:
+        if letra.lower() not in 'aeiou':
+            texto_saida = texto_saida + letra
 
 
 
