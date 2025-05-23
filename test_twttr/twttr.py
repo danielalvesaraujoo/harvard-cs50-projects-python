@@ -1,11 +1,10 @@
-#Código Enviado
 def main():
     texto = input("Input: ")
     texto_saida = shorten(texto)
     print("Output:" + texto_saida)
 
 
-def (word):
+def shorten(word):
     texto_saida=''
     for letra in word:
         if letra.lower() not in 'aeiou':
