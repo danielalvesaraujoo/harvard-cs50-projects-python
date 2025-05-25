@@ -10,8 +10,9 @@ for name in sorted(names):
 
 
 def main():
-    ordenar()
+    #ordenar()
     #ordenar_simples()
+    ordenar_decrescente()
 
 def escrever():
     name = input("What's your name? ")
@@ -43,5 +44,14 @@ def ordenar_simples():
     with open("names.txt") as file:
         for line in sorted(file):
             print(f"hello,", line.rstrip())
+
+def ordenar_decrescente():
+    names = []
+    with open("names.txt") as file:
+        for line in file:
+            names.append(line.rstrip())
+
+    for name in sorted(names, reverse=True):
+        print(f"hello, {name}")
 
 main()
