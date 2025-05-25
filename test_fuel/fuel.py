@@ -12,12 +12,11 @@ def convert(fraction):
             x = int(x)
             y = int(y)
 
-            percentual = round((x/y)*100)
+            return round((x/y)*100)
+
             if y==0 or x>y:
                 raise ValueError
-            else:
-                return percentual
-                break
+
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
