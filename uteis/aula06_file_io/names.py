@@ -21,7 +21,7 @@ def escrever():
 
 def ler():
     with open("names.txt", "r") as file:
-        for line in lines:
+        for line in file:
             print("hello,",line.rstrip())
 
 """        lines = file.readlines()
