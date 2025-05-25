@@ -7,9 +7,7 @@ def main():
 def entrada():
     while True:
         try:
-            x, y = input("Insira a fração: ").strip().split("/")
-            x = int(x)
-            y = int(y)
+            entrada = convert(input("Insira a fração: "))
 
             resultado = round((x/y)*100)
 
@@ -29,6 +27,14 @@ def entrada():
         except (ValueError):
             #print("ValueError")
             pass
+
+def convert(fraction):
+            x, y = fraction.strip().split("/")
+            x = int(x)
+            y = int(y)
+
+            return
+
 
 if __name__ == "__main__":
     main()
