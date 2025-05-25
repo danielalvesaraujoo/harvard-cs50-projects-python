@@ -14,9 +14,8 @@ def convert(fraction):
 
             return round((x/y)*100)
 
-            if y==0 or x>y:
-                raise ValueError
-
+            #if y==0 or x>y:
+            #    raise ValueError
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
