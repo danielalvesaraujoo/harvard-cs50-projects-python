@@ -24,6 +24,8 @@ def test_gauge():
     assert gauge(50) == "50%"
     assert gauge(75) == "75%"
     assert gauge(400) == "F"
+    assert gauge(1) == "E"
+    assert gauge(99) == "F"
 
 def test_convert_str():
     with pytest.raises(ValueError):
