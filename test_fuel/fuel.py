@@ -15,8 +15,8 @@ def convert(fraction):
             percentual = round((x/y)*100)
             if y==0 or x>y:
                 raise ValueError
-
-            return percentual
+            else:
+                return percentual
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
