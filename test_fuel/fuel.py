@@ -1,26 +1,22 @@
 #Exercicio Fuel Gauge
 def main():
 
-    percentual = entrada()
-    gauge(percentual)
-    print(percentual)
+    percentual = convert(input("Insira a fração: "))
+    medidor = gauge(percentual)
+    print(medidor)
 
-def entrada():
+def convert(fraction):
     while True:
         try:
-            entrada = convert(input("Insira a fração: "))
+            x, y = fraction.strip().split("/")
+            x = int(x)
+            y = int(y)
 
-            resultado = round((x/y)*100)
-
+            percentual = round((x/y)*100)
             if y==0 or x>y:
                 raise ValueError
 
-            if resultado <= 1:
-                return "E"
-            elif resultado >= 99:
-                return "F"
-            else:
-                return f"{resultado}%"
+            return percentual
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
@@ -29,14 +25,14 @@ def entrada():
             #print("ValueError")
             pass
 
-def convert(fraction):
-            x, y = fraction.strip().split("/")
-            x = int(x)
-            y = int(y)
-
-            return
 
 def gauge(percentage):
+    if resultado <= 1:
+        return "E"
+    elif resultado >= 99:
+        return "F"
+    else:
+        return f"{resultado}%"
 
 if __name__ == "__main__":
     main()
