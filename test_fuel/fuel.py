@@ -27,12 +27,12 @@ def convert(fraction):
 
 
 def gauge(percentage):
-    if resultado <= 1:
+    if percentage <= 1:
         return "E"
-    elif resultado >= 99:
+    elif percentage >= 99:
         return "F"
     else:
-        return f"{resultado}%"
+        return f"{percentage}%"
 
 if __name__ == "__main__":
     main()
