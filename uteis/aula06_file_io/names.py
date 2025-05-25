@@ -6,9 +6,12 @@ for _ in range(3):
 for name in sorted(names):
     print(f"hello, {name}")
 """
+# w - Recria o arquivo
+# a - abre e anexa ao arquivo
+#
 
 name = input("What's your name? ")
-file = open("names.txt", "w")
-file.write(name)
+file = open("names.txt", "a")
+file.write(f"{name}\n")
 file.close()
 
