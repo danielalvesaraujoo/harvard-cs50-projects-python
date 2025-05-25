@@ -1,7 +1,5 @@
 
 with open("students.csv") as file:
-    for line in file:
-        names.append(line.rstrip()).split(",")
-
-for name in sorted(names, reverse=True):
-    print(f"hello, {name}")
+    for line in sorted(file):
+        name, house = line.rstrip().split(",")
+        print(f"hello,", name, house)
