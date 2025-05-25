@@ -2,6 +2,7 @@
 def main():
 
     percentual = entrada()
+    gauge(percentual)
     print(percentual)
 
 def entrada():
@@ -35,6 +36,7 @@ def convert(fraction):
 
             return
 
+def gauge(percentage):
 
 if __name__ == "__main__":
     main()
