@@ -10,7 +10,8 @@ for name in sorted(names):
 
 
 def main():
-    ler()
+    ordenar()
+    #ordenar_simples()
 
 def escrever():
     name = input("What's your name? ")
@@ -28,5 +29,19 @@ def ler():
     for line in lines:
         print("hello,",line.rstrip())
 """
+
+def ordenar():
+    names = []
+    with open("names.txt") as file:
+        for line in file:
+            names.append(line.rstrip())
+
+    for name in sorted(names):
+        print(f"hello, {name}")
+
+def ordenar_simples():
+    with open("names.txt") as file:
+        for line in sorted(file):
+            print(f"hello,", line.rstrip())
 
 main()
