@@ -3,6 +3,7 @@ from fuel import convert, gauge
 def main():
     test_convert()
     test_gauge()
+    test_convert_str()
 
 def test_convert():
     assert convert("0/4") == 0
@@ -19,4 +20,4 @@ def test_gauge():
     assert gauge(400) == "F"
 
 def test_convert_str():
-    assert convert("cat") == 0
+    assert convert("cat") == ValueError
