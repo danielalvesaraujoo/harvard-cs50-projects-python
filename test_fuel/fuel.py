@@ -1,9 +1,16 @@
 #Exercicio Fuel Gauge
 def main():
+    while True:
+        try:
+            percentual = convert(input("Insira a fração: "))
+            medidor = gauge(percentual)
+            print(medidor)
+            break
+        except (ZeroDivisionError):
+            pass
+        except (ValueError):
+            pass
 
-    percentual = convert(input("Insira a fração: "))
-    medidor = gauge(percentual)
-    print(medidor)
 
 def convert(fraction):
     while True:
@@ -16,8 +23,6 @@ def convert(fraction):
                 raise ValueError
 
             return round((x/y)*100)
-
-
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
