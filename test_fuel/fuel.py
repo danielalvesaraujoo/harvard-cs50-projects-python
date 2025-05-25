@@ -11,7 +11,6 @@ def main():
         except (ValueError):
             pass
 
-
 def convert(fraction):
     while True:
         try:
