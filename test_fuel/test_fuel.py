@@ -1,5 +1,5 @@
 from fuel import convert, gauge
-from import pytest
+import pytest
 
 def main():
     test_convert()
@@ -21,7 +21,7 @@ def test_gauge():
     assert gauge(400) == "F"
 
 def test_convert_str():
-    with pytest.raises(TypeError):
+    with pytest.raises(ValueError):
         convert("cat")
 
 
