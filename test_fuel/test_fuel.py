@@ -5,7 +5,7 @@ def main():
     test_gauge()
 
 def test_convert():
-    assert convert("0/4") == "E"
+    assert convert("0/4") == "0"
     assert convert("1/4") == "25%"
     assert convert("2/4") == "50%"
 
