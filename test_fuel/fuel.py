@@ -25,11 +25,9 @@ def convert(fraction):
             return round((x/y)*100)
 
         except (ZeroDivisionError):
-            #print("ZeroDivisionError")
-            pass
+            raise ZeroDivisionError
         except (ValueError):
-            #print("ValueError")
-            pass
+            raise ValueError
 
 
 def gauge(percentage):
