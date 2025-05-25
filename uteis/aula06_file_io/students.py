@@ -14,8 +14,9 @@ def duas_colunas():
             #print(f"{row[0]} is in {row[1]}")
 
 def ordenar():
+    students = []
     with open("students.csv") as file:
-        for line in sorted(file):
+        for line in file:
             name, house = line.rstrip().split(",")
             students.append(f"{name} is in {house}")
 
