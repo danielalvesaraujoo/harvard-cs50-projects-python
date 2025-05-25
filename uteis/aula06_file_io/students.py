@@ -1,7 +1,8 @@
 
 def main():
     #duas_colunas()
-    ordenar()
+    #ordenar()
+    ordenar_dicionario()
 
 def duas_colunas():
     #Duas Colunas
@@ -28,10 +29,15 @@ def ordenar_dicionario():
     with open("students.csv") as file:
         for line in file:
             name, house = line.rstrip().split(",")
-            students.append(f"{name} is in {house}")
+            student = {}
+            student["name"] = name
+            student["house"] = house
+            students.append(student)
 
-    for student in sorted(students):
-        print(student)
+    for student in students:
+        print(f"{student['name']} is in {student['house']}")
+
+
 
 
 
