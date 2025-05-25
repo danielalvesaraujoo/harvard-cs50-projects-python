@@ -12,7 +12,7 @@ def test_convert():
     assert convert("2/4") == 50
     assert convert("3/4") == 75
     assert convert("4/4") == 100
-    with pytest.raises(ValueError):
+    with pytest.raises(ZeroDivisionError):
         convert("4/0")
 
 
