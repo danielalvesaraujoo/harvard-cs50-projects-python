@@ -3,9 +3,9 @@ def main():
     while True:
         try:
             percentual = convert(input("Insira a fração: "))
-            print("Convert: ",percentual)
+            #print("Convert: ",percentual)
             medidor = gauge(percentual)
-            print("Gauge: ",medidor)
+            #print("Gauge: ",medidor)
             print(medidor)
             break
         except (ZeroDivisionError):
