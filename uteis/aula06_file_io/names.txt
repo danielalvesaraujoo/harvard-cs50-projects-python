@@ -1,6 +1,4 @@
-Hermione
-Harry
-Daniel
-Dan
-Teste
-José
+Hermione,Gryffindor
+Harry,Gryffindor
+Ron,Gryffindor
+Draco,Slytherin
