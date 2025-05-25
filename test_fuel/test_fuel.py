@@ -14,6 +14,8 @@ def test_convert():
     assert convert("4/4") == 100
     with pytest.raises(ZeroDivisionError):
         convert("4/0")
+    with pytest.raises(ValueError):
+        convert("4/1")
 
 
 def test_gauge():
