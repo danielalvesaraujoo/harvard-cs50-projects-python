@@ -34,11 +34,13 @@ def ordenar_dicionario():
             #student["house"] = house
             students.append(student)
 
+    def get_name(student):
+        return student["name"]
+
     for student in sorted(students, key=get_name):
         print(f"{student['name']} is in {student['house']}")
 
-def get_name(student):
-    return student["name"]
+
 
 
 
