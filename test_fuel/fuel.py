@@ -17,6 +17,7 @@ def convert(fraction):
                 raise ValueError
             else:
                 return percentual
+                break
 
         except (ZeroDivisionError):
             #print("ZeroDivisionError")
