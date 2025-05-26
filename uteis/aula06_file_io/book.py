@@ -1,5 +1,5 @@
 def main():
-    with open("alice.txt") as f:
+    with open("alice.txt", "r") as f:
         
 
 main()
