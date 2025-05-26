@@ -3,8 +3,10 @@ import numpy as np
 from PIL import Image
 
 def main():
-    with open("views.csv","r") as view, open("analysis.csv","w") as analysis:
-        reader = csv.DictReader(view)
+    with open("views.csv","r") as views, open("analysis.csv","w") as analysis:
+        reader = csv.DictReader(views)
+        writer = csv.DictWriter(analysis)
+        
         for row in reader:
             brightness = calculate_brightness(f"{row['id']}.jpeg")
             print(brightness)
