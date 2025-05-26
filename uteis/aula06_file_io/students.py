@@ -5,7 +5,8 @@ def main():
     #ordenar()
     #ordenar_dicionario()
     #ordernar_lambda()
-    tres_colunas()
+    #leitor_csv()
+    leitor_dicionario()
 
 def duas_colunas():
     #Duas Colunas
@@ -58,7 +59,7 @@ def ordernar_lambda():
     for student in sorted(students, key=lambda student: student["name"]):
         print(f"{student['name']} is in {student['house']}")
 
-def tres_colunas():
+def leitor_csv():
     students = []
     with open("students.csv") as file:
         reader = csv.reader(file)
@@ -69,6 +70,15 @@ def tres_colunas():
         print(f"{student['name']} is in {student['home']}")
 
 
+def leitor_dicionario():
+    students = []
+    with open("students.csv") as file:
+        reader = csv.DictReader(file)
+        for row in reader:
+            students.append({"name": row["name"], "home": row["home"})
+
+    for student in sorted(students, key=lambda student: student["name"]):
+        print(f"{student['name']} is in {student['home']}")
 
 
 
