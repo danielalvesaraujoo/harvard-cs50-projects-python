@@ -3,7 +3,8 @@ def main():
     #duas_colunas()
     #ordenar()
     #ordenar_dicionario()
-    ordernar_lambda()
+    #ordernar_lambda()
+    tres_colunas()
 
 def duas_colunas():
     #Duas Colunas
@@ -46,6 +47,17 @@ def ordenar_dicionario():
 
 
 def ordernar_lambda():
+    students = []
+    with open("students.csv") as file:
+        for line in file:
+            name, house = line.rstrip().split(",")
+            student = {"name":name, "house":house}
+            students.append(student)
+
+    for student in sorted(students, key=lambda student: student["name"]):
+        print(f"{student['name']} is in {student['house']}")
+
+def tres_colunas():
     students = []
     with open("students.csv") as file:
         for line in file:
