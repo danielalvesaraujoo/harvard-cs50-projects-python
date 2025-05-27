@@ -20,7 +20,8 @@ def main():
                 if contador_comentario > 0 and line.endswith('"""')
                     contador_comentario = 0
                 else
-
+                    contador_comentario +=1
+                    
 
                 if line.startswith('#')
                     continue
