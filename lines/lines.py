@@ -21,8 +21,6 @@ def main():
                 print("contador: ",contador)
                 if contador_comentario > 0 and line.endswith('"""'):
                     contador_comentario = 0
-                else:
-                    contador_comentario +=1
 
                 if contador_comentario == 0:
                     print("Entrou 2 - contador_comentario: ",contador_comentario)
