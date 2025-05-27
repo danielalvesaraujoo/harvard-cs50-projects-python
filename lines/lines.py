@@ -17,8 +17,8 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                print("Entrou 1 - contador_comentario: ",contador_comentario)
                 print("contador: ",contador)
+                print("Entrou 1 - contador_comentario: ",contador_comentario)
                 if contador_comentario > 0 and line.endswith('"""'):
                     contador_comentario = 0
 
