@@ -7,11 +7,12 @@ def main():
         sys.exit("Too many command-line arguments")
 
     caminho = sys.argv[1:]
+    print(caminho)
 
     if not ".py" in caminho:
         sys.exit("Not a Python file")
 
-    print(caminho)
+
 
 
 
