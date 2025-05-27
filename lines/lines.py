@@ -8,11 +8,13 @@ def main():
 
 
     caminho = sys.argv[1]
-    print(caminho)
 
-    if caminho.endswith(".py"):
+    if not caminho.endswith(".py"):
         sys.exit("Not a Python file")
 
+    
+
+    print(caminho)
 
 
 
