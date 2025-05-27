@@ -26,11 +26,9 @@ def main():
                     contador_comentario = 0
 
                 if contador_comentario == 0:
-                    if line.startswith('#'):
+                    if line.lstrip().startswith('#'):
                         continue
-                    elif line.startswith('"""') or line.endswith('"""'):
-                        continue
-                    elif line.strip() == "":
+                    elif line.isspace():
                         continue
                     else:
                         contador += 1
