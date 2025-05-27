@@ -14,12 +14,12 @@ def main():
 
     contador=0
 
-    with open(caminho) as file:
+    with open(caminho,"r") as file:
         for line in file:
-            #if line.
-            #   ignora
-            #elif é linha em branco
-            #    ignora
+            if line.startswith('#'):
+               continue
+            elif line.swith
+            #    continue
             #else:
             #    contador += 1
 
