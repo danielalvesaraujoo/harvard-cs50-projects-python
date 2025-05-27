@@ -18,6 +18,7 @@ def main():
         with open(caminho,"r") as file:
             for line in file:
                 print("Entrou 1 - contador_comentario: ",contador_comentario)
+                print("contador: ",contador)
                 if contador_comentario > 0 and line.endswith('"""'):
                     contador_comentario = 0
                 else:
@@ -37,7 +38,7 @@ def main():
                         continue
                     else:
                         contador += 1
-            print("Quantidade: ",contador)
+            print("contador: ",contador)
 
     except FileNotFoundError:
         sys.exit("File does not exist")
