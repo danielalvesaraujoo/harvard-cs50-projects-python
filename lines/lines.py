@@ -12,16 +12,22 @@ def main():
         sys.exit("Not a Python file")
 
     contador=0
+    contador_comentario=0
 
     try:
         with open(caminho,"r") as file:
             for line in file:
+                if contador_comentario > 0 and line.startswith('"""')
+                    contador_comentario = 0
+                else
+
+
                 if line.startswith('#')
                     continue
                 elif line.startswith('"""'):
                     contador_comentario += 1
                     continue
-                elif line.startswith('"""')
+                elif line.endswith('"""')
                     contador_comentario = 0
                     continue
                 elif line.strip() == "":
