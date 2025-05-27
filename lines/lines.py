@@ -17,7 +17,7 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                if contador_comentario > 0 and line.startswith('"""')
+                if contador_comentario > 0 and line.endswith('"""')
                     contador_comentario = 0
                 else
 
