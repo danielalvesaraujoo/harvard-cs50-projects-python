@@ -18,7 +18,7 @@ def main():
             for line in file:
                 if line.startswith('#'):
                     continue
-                elif line.strip() == "":
+                elif line.lstrip() == "":
                     continue
                 else:
                     contador += 1
