@@ -2,9 +2,15 @@ import sys
 
 def main():
     if len(sys.argv) < 2:
-        sys.exit("Too few argumentes")
+        sys.exit("Too few command-line arguments")
+    elif len(sys.argv) > 2:
+        sys.exit("Too maby command-line arguments")
 
     caminho = sys.argv[1:]
+
+    if not ".py" in caminho
+        sys.exit("Not a Python file")
+
     print(caminho)
 
 
