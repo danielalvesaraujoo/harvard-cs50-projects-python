@@ -16,7 +16,7 @@ def main():
 
     with open(caminho) as file:
         for line in file:
-            #if é comentário
+            #if line.
             #   ignora
             #elif é linha em branco
             #    ignora
