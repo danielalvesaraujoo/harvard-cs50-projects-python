@@ -34,7 +34,7 @@ def main():
                         continue
                     else:
                         contador += 1
-            print("contador: ",contador)
+            print(contador)
 
     except FileNotFoundError:
         sys.exit("File does not exist")
