@@ -16,7 +16,7 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                if line.startswith('#'):
+                if line.startswith('#') or line.startswith('"""') or line.endswith('"""'):
                     continue
                 elif line.strip() == "":
                     continue
