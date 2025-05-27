@@ -9,7 +9,7 @@ def main():
     caminho = sys.argv[1:]
     print(caminho)
 
-    if not ".py" in caminho:
+    if ".py" not in caminho:
         sys.exit("Not a Python file")
 
 
