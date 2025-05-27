@@ -6,3 +6,4 @@ print(f"hello, {name}")
 """teste de string
 docs ig
 """
+print(name)

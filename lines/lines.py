@@ -17,13 +17,10 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                print("contador: ",contador)
-                print("Entrou 1 - contador_comentario: ",contador_comentario)
                 if contador_comentario > 0 and line.endswith('"""'):
                     contador_comentario = 0
 
                 if contador_comentario == 0:
-                    print("Entrou 2 - contador_comentario: ",contador_comentario)
                     if line.startswith('#'):
                         continue
                     elif line.startswith('"""'):
