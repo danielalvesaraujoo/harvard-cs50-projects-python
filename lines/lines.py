@@ -31,7 +31,7 @@ def main():
                         contador_comentario += 1
                         continue
                     elif line.endswith('"""'):
-                        contador_comentario -= 0
+                        contador_comentario = 0
                         continue
                     elif line.strip() == "":
                         continue
