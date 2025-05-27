@@ -17,25 +17,24 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                print("contador_comentario: ",contador_comentario)
+                #print("contador_comentario: ",contador_comentario)
                 if contador_comentario == 0 and (line.startswith('"""') or line.endswith('"""')):
-                    print("entrou if")
+                    #print("entrou if")
                     contador_comentario = 1
                 elif contador_comentario == 1 and (line.startswith('"""') or line.endswith('"""')):
-                    print("entrou elif")
+                    #print("entrou elif")
                     contador_comentario = 0
 
                 if contador_comentario == 0:
                     if line.startswith('#'):
                         continue
                     elif line.startswith('"""') or line.endswith('"""'):
-                        contador_comentario += 1
                         continue
                     elif line.strip() == "":
                         continue
                     else:
                         contador += 1
-                print("contador: ",contador)
+            print("contador: ",contador)
 
     except FileNotFoundError:
         sys.exit("File does not exist")
