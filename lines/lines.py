@@ -6,7 +6,6 @@ def main():
     elif len(sys.argv) > 2:
         sys.exit("Too many command-line arguments")
 
-
     caminho = sys.argv[1]
 
     if not caminho.endswith(".py"):
@@ -14,18 +13,17 @@ def main():
 
     contador=0
 
-    with open(caminho,"r") as file:
-        for line in file:
-            if line.startswith('#'):
-               continue
-            elif line.swith
-            #    continue
-            #else:
-            #    contador += 1
+    try:
+        with open(caminho,"r") as file:
+            for line in file:
+                if line.startswith('#'):
+                    continue
+                elif line.strip() == "":
+                    continue
+                else:
+                    contador += 1
+            print("Quantidade: ",contador)
 
-    print(caminho)
-
-
-
-
+    except FileNotFoundError:
+        sys.exit("File does not exist")
 main()
