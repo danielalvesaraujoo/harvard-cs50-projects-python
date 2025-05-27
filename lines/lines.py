@@ -16,7 +16,13 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                if line.startswith('#') or line.startswith('"""') or line.endswith('"""'):
+                if line.startswith('#')
+                    continue
+                elif line.startswith('"""'):
+                    contador_comentario += 1
+                    continue
+                elif line.startswith('"""')
+                    contador_comentario = 0
                     continue
                 elif line.strip() == "":
                     continue
