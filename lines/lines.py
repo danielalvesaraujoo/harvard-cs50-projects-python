@@ -12,7 +12,16 @@ def main():
     if not caminho.endswith(".py"):
         sys.exit("Not a Python file")
 
-    
+    contador=0
+
+    with open(caminho) as file:
+        for line in file:
+            #if é comentário
+            #   ignora
+            #elif é linha em branco
+            #    ignora
+            #else:
+            #    contador += 1
 
     print(caminho)
 
