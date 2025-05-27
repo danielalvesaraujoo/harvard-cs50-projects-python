@@ -13,7 +13,7 @@ def main():
             for line in file:
                 if line.lstrip().startswith('#'):
                     continue
-                elif line.isspace():
+                elif line.lstrip() =="":
                     continue
                 else:
                     contador += 1
