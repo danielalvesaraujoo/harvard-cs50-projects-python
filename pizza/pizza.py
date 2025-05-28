@@ -16,7 +16,7 @@ def main():
             for line in file:
                 tabela.append(line.rstrip())
 
-        print(tabulate(tabela))
+        print(tabulate(tabela,tablefmt="psql"))
 
     except FileNotFoundError:
         sys.exit("File does not exist")
