@@ -10,7 +10,7 @@ def main():
     if not caminho.endswith(".py"):
         sys.exit("Not a Python file")
 
-    ca
+    cabecalhos = []
     tabela = []
 
     try:
