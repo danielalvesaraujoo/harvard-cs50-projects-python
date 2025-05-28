@@ -1,5 +1,5 @@
 import sys
-from tabular import tabular
+from tabulate import tabulate
 
 def main():
     if len(sys.argv) < 2:
@@ -15,8 +15,8 @@ def main():
 
     try:
         with open(caminho,"r") as file:
-
-            tabela.append(file)
+            for line in file:
+                tabela.append(line.rstrip())
 
         print(tabulate(tabela))
 
