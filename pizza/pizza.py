@@ -17,7 +17,6 @@ def main():
     try:
         with open(caminho,"r") as file:
             for pizza, small, large in csv.reader(file):
-                #tabela.append(line.rstrip())
                 tabela.append({"pizza": pizza, "small":small, "large":large})
         #print(tabela)
         print(tabulate(tabela,tablefmt="grid"))
