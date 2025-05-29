@@ -16,7 +16,7 @@ def main():
         with open(caminho,"r") as file:
             for line in csv.reader(file):
                 dados.append({"name": line[0], "house":line[1]})
-                print(f"{dados[name]}")
+                print(dados)
 
 
     except FileNotFoundError:
