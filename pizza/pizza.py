@@ -18,8 +18,7 @@ def main():
         with open(caminho,"r") as file:
             for line in csv.reader(file):
                 tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
-        cabecalho=["pizza","small","large"]
-        print(tabulate(tabela,cabecalho,tablefmt="grid"))
+        print(tabulate(tabela[1:],cabecalho=tabela[0],tablefmt="grid"))
 
     except FileNotFoundError:
         sys.exit("File does not exist")
