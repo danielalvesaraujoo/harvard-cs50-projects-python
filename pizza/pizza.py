@@ -14,9 +14,10 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in file:
-                tabela.append(line.rstrip())
+                #tabela.append(line.rstrip())
+                tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
 
-        print(tabulate(tabela,cabecalhos,colalign=("right",)))
+        print(tabulate(tabela))
 
     except FileNotFoundError:
         sys.exit("File does not exist")
