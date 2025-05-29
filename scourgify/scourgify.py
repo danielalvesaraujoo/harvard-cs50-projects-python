@@ -17,7 +17,7 @@ def main():
             for line in csv.DictReader(file):
                 first, last = map(str.strip, line['name'].split(',', 1))
 
-                dados.append({"first": first, "last": last, "house": {line['house']}})
+                dados.append({"first": first, "last": last, "house": line['house']})
 
         #saida =
         print(line)
