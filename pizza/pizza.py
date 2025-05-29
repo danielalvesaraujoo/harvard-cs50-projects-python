@@ -14,9 +14,9 @@ def main():
 
     try:
         with open(caminho,"r") as file:
-            for line in file:
-                #tabela.append(line.rstrip())
-                tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
+            for line in csv.reader(file):
+                tabela.append(line.rstrip())
+                #tabela.append({"pizza": pizza, "small":small, "large":large})
         print(tabela)
         print(tabulate(tabela))
 
