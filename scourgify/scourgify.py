@@ -15,8 +15,9 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in csv.reader(file):
-                dados.append({"name": line[0], "house":line[1]})
                 first, last = line[0].split(",")
+                #dados.append({"name": line[0], "house":line[1]})
+
             print(f"Firts: {first} | Last: {last}")
 
 
