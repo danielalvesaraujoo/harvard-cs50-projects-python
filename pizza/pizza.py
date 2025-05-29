@@ -15,7 +15,7 @@ def main():
 
     try:
         with open(caminho,"r") as file:
-            for line in csv.reader(file):
+            for line in csv.DictReader(file):
                 tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
         print(tabulate(tabela,tablefmt="grid"))
 
