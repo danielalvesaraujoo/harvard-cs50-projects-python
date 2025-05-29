@@ -18,7 +18,7 @@ def main():
         with open(caminho,"r") as file:
             for line in csv.reader(file):
                 tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
-                cabecalho=[]
+            cabecalho=["pizza","small","large"]
         print(tabulate(tabela,cabecalho,tablefmt="grid"))
 
     except FileNotFoundError:
