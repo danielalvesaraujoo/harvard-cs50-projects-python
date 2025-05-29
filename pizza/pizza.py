@@ -16,7 +16,7 @@ def main():
             for line in file:
                 tabela.append(line.rstrip())
 
-        print(tabulate(tabela,cabecalhos,tablefmt="plain"))
+        print(tabulate(tabela,cabecalhos,colalign=("right",)))
 
     except FileNotFoundError:
         sys.exit("File does not exist")
