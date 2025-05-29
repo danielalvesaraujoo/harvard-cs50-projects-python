@@ -16,11 +16,12 @@ def main():
         with open(caminho,"r") as file:
             for line in csv.reader(file):
                 name = line[0].split(",")
-            print(name)
-                #first, last = name.split(",")
-                #dados.append({"name": line[0], "house":line[1]})
+                first, last = name.split(",")
+                dados.append({"first": first, "last": last, "house":line[1]})
 
-            #print(f"Firts: {first} | Last: {last}")
+
+
+            print(f"Firts: {first} | Last: {last} | House: {house}")
 
 
     except FileNotFoundError:
