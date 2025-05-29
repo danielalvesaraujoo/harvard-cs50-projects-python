@@ -1,5 +1,6 @@
 import sys
 from tabulate import tabulate
+import csv
 
 def main():
     if len(sys.argv) < 2:
