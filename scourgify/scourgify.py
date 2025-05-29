@@ -19,12 +19,11 @@ def main():
                 first, last = line[0].split(",")
                 dados.append({"first": first, "last": last, "house":line[1]})
 
-
-
-            print(f"Firts: {first} | Last: {last} | House: {house}")
+        #saida =
+        print(f"Firts: {first} | Last: {last} | House: {house}")
 
         with open("saida.txt","w") as f:
-            f.writelines(chapter1)
+            f.writelines(saida)
 
 
     except FileNotFoundError:
