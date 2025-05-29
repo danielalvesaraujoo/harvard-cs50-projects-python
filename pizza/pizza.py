@@ -17,7 +17,7 @@ def main():
             for line in file:
                 #tabela.append(line.rstrip())
                 tabela.append({"pizza": line[0], "small":line[1], "large":line[2]})
-
+        print(tabela)
         print(tabulate(tabela))
 
     except FileNotFoundError:
