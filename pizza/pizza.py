@@ -8,6 +8,8 @@ def main():
     elif len(sys.argv) > 2:
         sys.exit("Too many command-line arguments")
     caminho = sys.argv[1]
+    if not caminho.endswith(".csv"):
+        sys.exit("Not a CSV file")
 
     cabecalhos = ["Sicilian Pizza","Small","Large"]
     tabela = []
