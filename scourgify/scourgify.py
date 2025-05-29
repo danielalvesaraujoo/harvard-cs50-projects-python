@@ -15,13 +15,12 @@ def main():
     try:
         with open(caminho,"r") as file:
             for line in csv.DictReader(file):
-                print(line[name])
-                #name = line[0].split(",")
-                #first, last = line[0].split(",")
-                #dados.append({"first": first, "last": last, "house":line[1]})
+                first, last = map(str.strip, line['name].split(',', 1))
+
+                dados.append({"first": first, "last": last, "house":line[1]})
 
         #saida =
-        #print(f"Firts: {first} | Last: {last} | House: {house}")
+        print(f"Firts: {first} | Last: {last} | House: {house}")
 
         #with open("saida.txt","w") as f:
             #f.writelines(saida)
