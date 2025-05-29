@@ -23,6 +23,9 @@ def main():
 
             print(f"Firts: {first} | Last: {last} | House: {house}")
 
+        with open("saida.txt","w") as f:
+            f.writelines(chapter1)
+
 
     except FileNotFoundError:
         sys.exit("File does not exist")
