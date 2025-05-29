@@ -14,11 +14,16 @@ def main():
 
     try:
         with open(caminho,"r") as file:
+
+            with open("saida.csv","w") as f:
+                f.writelines(f"{first},{last},{line['house']}")
+
+
+
             for line in csv.DictReader(file):
                 first, last = map(str.strip, line['name'].split(',', 1))
 
-        with open("saida.csv","w") as f:
-            f.writelines(f"{first},{last},{line['house']}")
+
 
     except FileNotFoundError:
         sys.exit("File does not exist")
