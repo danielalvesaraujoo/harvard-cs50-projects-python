@@ -11,7 +11,6 @@ def main():
     if not caminho.endswith(".csv"):
         sys.exit("Not a CSV file")
 
-    cabecalhos = ["Sicilian Pizza","Small","Large"]
     tabela = []
 
     try:
