@@ -17,15 +17,8 @@ def main():
             for line in csv.DictReader(file):
                 first, last = map(str.strip, line['name'].split(',', 1))
 
-                dados.append({"first": first, "last": last, "house": line['house']})
-
-        #saida =
-        print(line)
-        print(f"Firts: {first} | Last: {last} | House: {house} ")
-
-        #with open("saida.txt","w") as f:
-            #f.writelines(saida)
-
+                with open("saida.csv","w") as f:
+                    f.writelines(f"{first},{last},{line['house']}")
 
     except FileNotFoundError:
         sys.exit("File does not exist")
