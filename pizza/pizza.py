@@ -8,7 +8,7 @@ def main():
         sys.exit("Too many command-line arguments")
     caminho = sys.argv[1]
 
-    cabecalhos = []
+    cabecalhos = ["Sicilian Pizza","Small","Large"]
     tabela = []
 
     try:
@@ -16,7 +16,7 @@ def main():
             for line in file:
                 tabela.append(line.rstrip())
 
-        print(tabulate(tabela,tablefmt="psql"))
+        print(tabulate(tabela,cabecalhos,tablefmt="plain"))
 
     except FileNotFoundError:
         sys.exit("File does not exist")
