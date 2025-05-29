@@ -16,7 +16,7 @@ def main():
         with open(caminho,"r") as file:
 
             with open("saida.csv","w") as f:
-                f.writelines(f"{first},{last},{line['house']}")
+                f.DictWrite(f"{first},{last},{line['house']}")
 
 
 
