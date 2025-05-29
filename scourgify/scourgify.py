@@ -16,7 +16,11 @@ def main():
         with open(caminho,"r") as file:
 
             with open("saida.csv","w") as f:
-                f.DictWrite(f"{first},{last},{line['house']}")
+                fieldnames = ['first','last','house']
+                write = csv.DictWriter(f,fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerow({})
+                #(f"{first},{last},{line['house']}")
 
 
 
