@@ -21,7 +21,7 @@ def main():
                 writer.writeheader()
 
                 for line in csv.DictReader(file):
-                    first, last = map(str.strip, line['name'].split(',', 1))
+                    last, first = map(str.strip, line['name'].split(',', 1))
                     writer.writerow({'first':first, 'last':last, 'house':line['house']})
 
 
