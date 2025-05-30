@@ -9,8 +9,6 @@ def main():
     if not sys.argv[1].endswith(".csv"):
         sys.exit("Not a CSV file")
 
-    dados = []
-
     try:
         with open(sys.argv[1],"r") as file:
 
