@@ -17,13 +17,8 @@ def main():
 
     try:
         with Image.open(sys.argv[1]) as img_entrada:
-            tamanho_entrada = img_entrada.size
-            print(tamanho_entrada)
-
             img_shirt = Image.open("shirt.png")
             tamanho_shirt = img_shirt.size
-            print(tamanho_shirt)
-
             img_saida = ImageOps.fit(img_entrada,tamanho_shirt)
             img_saida.paste(img_shirt,img_shirt)
             img_saida.save(sys.argv[2])
