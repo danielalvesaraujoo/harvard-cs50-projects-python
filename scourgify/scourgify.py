@@ -28,5 +28,5 @@ def main():
                 #(f"{first},{last},{line['house']}")
 
     except FileNotFoundError:
-        sys.exit("File does not exist")
+        sys.exit(f"Could not reader {caminho}")
 main()
