@@ -20,9 +20,9 @@ def main():
             tamanho_entrada = img_entrada.size
             print(tamanho_entrada)
 
-            with Image.open(sys.argv[2]) as img_saida:
-                tamanho_saida = img_saida.size
-                print(tamanho_saida)
+            with Image.open(shirt.png) as img_shirt:
+                tamanho_shirt = img_shirt.size
+                print(tamanho_shirt)
 
                 img_saida = img_saida.fit(img_saida,tamanho)
                 #img_saida = img_saida.paste(img,)
