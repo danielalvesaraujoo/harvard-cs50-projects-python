@@ -16,7 +16,7 @@ def main():
 
     try:
        with Image.open(sys.argv[1]) as imgE:
-           imgE.fit
+           imgE = imgE.fit(image: Image, size: tuple[int, int], method: int = Resampling.BICUBIC, bleed: float = 0.0, centering: tuple[float, float] = (0.5, 0.5))
 
            with Image.open(sys.argv[2]) as imgS:
 
