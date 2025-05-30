@@ -16,6 +16,7 @@ def main():
 
     try:
        with Image.open(sys.argv[1]) as imgE:
+           imgE.fit
 
            with Image.open(sys.argv[2]) as imgS:
 
