@@ -5,8 +5,8 @@ def main():
         sys.exit("Too few command-line arguments")
     elif len(sys.argv) > 3:
         sys.exit("Too many command-line arguments")
-    if not sys.argv[1].endswith(".jpeg"):
-        sys.exit("Not a CSV file")
+    if not sys.argv[1].lower().endswith((".jpeg", ".jpg")):
+        sys.exit("Not a JPEG file")
 
     try:
         with open(sys.argv[1],"r") as file:
