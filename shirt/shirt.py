@@ -16,12 +16,18 @@ def main():
         sys.exit("Input and output have different extensions")
 
     try:
-       with Image.open(sys.argv[1]) as img:
-           img = img.fit(300,300)
-           img = img.paste(img,)
-           img.save(sys.argv[2])
+        with Image.open(sys.argv[1]) as img_entrada:
+            tamanho_entrada = img_entrada.size
+            print(tamanho_entrada)
 
-           #with Image.open(sys.argv[2]) as imgS:
+            with Image.open(sys.argv[1]) as img_fundo:
+                tamanho = img_fundo.size
+                print(tamanho)
+                #img_fundo = img_fundo.fit(img_fundo,tamanho)
+                #img_fundo = img_fundo.paste(img,)
+                #img_fundo.save(sys.argv[2])
+
+            #with Image.open(sys.argv[2]) as imgS:
 
     except FileNotFoundError:
         sys.exit(f"Could not reader {caminho}")
