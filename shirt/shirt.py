@@ -20,12 +20,13 @@ def main():
             tamanho_entrada = img_entrada.size
             print(tamanho_entrada)
 
-            with Image.open(sys.argv[1]) as img_fundo:
-                tamanho = img_fundo.size
-                print(tamanho)
-                #img_fundo = img_fundo.fit(img_fundo,tamanho)
-                #img_fundo = img_fundo.paste(img,)
-                #img_fundo.save(sys.argv[2])
+            with Image.open(sys.argv[2]) as img_saida:
+                tamanho_saida = img_saida.size
+                print(tamanho_saida)
+
+                img_saida = img_saida.fit(img_saida,tamanho)
+                #img_saida = img_saida.paste(img,)
+                #img_saida.save(sys.argv[2])
 
             #with Image.open(sys.argv[2]) as imgS:
 
