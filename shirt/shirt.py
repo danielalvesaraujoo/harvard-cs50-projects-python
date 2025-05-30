@@ -15,7 +15,9 @@ def main():
         sys.exit("Input and output have different extensions")
 
     try:
-       with Image.open("in.jpeg") as img:
+       with Image.open(sys.argv[1]) as imgE:
+
+           with Image.open(sys.argv[2]) as imgS:
 
 
 
