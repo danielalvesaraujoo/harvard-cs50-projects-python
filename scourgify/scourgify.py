@@ -6,18 +6,16 @@ def main():
         sys.exit("Too few command-line arguments")
     elif len(sys.argv) > 3:
         sys.exit("Too many command-line arguments")
-    caminho = sys.argv[1]
-    if not caminho.endswith(".csv"):
+    if not sys.argv[1].endswith(".csv"):
         sys.exit("Not a CSV file")
 
     dados = []
 
     try:
-        with open(caminho,"r") as file:
+        with open(sys.argv[1],"r") as file:
 
-            with open("after.csv","w") as f:
-                fieldnames = ['first','last','house']
-                writer = csv.DictWriter(f,fieldnames=fieldnames)
+            with open(sys.argv[2],"w") as f:
+                writer = csv.DictWriter(f,fieldnames=['first','last','house'])
                 writer.writeheader()
 
                 for line in csv.DictReader(file):
