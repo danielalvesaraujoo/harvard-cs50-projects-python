@@ -15,7 +15,7 @@ def main():
     try:
         with open(caminho,"r") as file:
 
-            with open("saida.csv","w") as f:
+            with open("after.csv","w") as f:
                 fieldnames = ['first','last','house']
                 writer = csv.DictWriter(f,fieldnames=fieldnames)
                 writer.writeheader()
