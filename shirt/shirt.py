@@ -6,16 +6,16 @@ def main():
     elif len(sys.argv) > 3:
         sys.exit("Too many command-line arguments")
 
-    extensao1 = sys.argv[0].lower().rsplit('.', 1)[-1]
-    extensao2 = sys.argv[1].lower().rsplit('.', 1)[-1]
+    extensao1 = sys.argv[1].lower().rsplit('.', 1)[-1]
+    extensao2 = sys.argv[2].lower().rsplit('.', 1)[-1]
 
     print(extensao1)
     print(extensao2)
-    sys.exit()
-    if (not sys.argv[1].lower().endswith((".jpeg", ".jpg", ".png"))) or (not sys.argv[2].lower().endswith((".jpeg", ".jpg", ".png"))):
+    #sys.exit()
+    if extensao1 not in("jpeg", "jpg", "png"):
         sys.exit("Invalid Input")
-    if extensao1 <> extensao2:
-        sys.exit("Input and output hava different extendions")
+    if extensao1 != extensao2:
+        sys.exit("Input and output have different extensions")
 
     try:
         with open(sys.argv[1],"r") as file:
