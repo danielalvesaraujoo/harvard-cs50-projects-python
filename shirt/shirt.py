@@ -15,11 +15,7 @@ def main():
         sys.exit("Input and output have different extensions")
 
     try:
-        with open(sys.argv[1],"r") as file:
-
-            with open(sys.argv[2],"w") as f:
-                writer = csv.DictWriter(f,fieldnames=['first','last','house'])
-                writer.writeheader()
+       with Image.open("in.jpeg") as img:
 
 
 
