@@ -17,7 +17,7 @@ def main():
 
             with open("saida.csv","w") as f:
                 fieldnames = ['first','last','house']
-                write = csv.DictWriter(f,fieldnames=fieldnames)
+                writer = csv.DictWriter(f,fieldnames=fieldnames)
                 writer.writeheader()
 
                 for line in csv.DictReader(file):
