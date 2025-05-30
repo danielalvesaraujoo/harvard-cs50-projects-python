@@ -19,7 +19,9 @@ def main():
                 writer.writeheader()
 
                 for line in csv.DictReader(file):
-                    last, first = map(str.strip, line['name'].split(',', 1))
+                    nome = line['name'].split(',')
+                    last = nome[0].strip()
+                    first = nome[1].strip()
                     writer.writerow({'first':first, 'last':last, 'house':line['house']})
 
     except FileNotFoundError:
