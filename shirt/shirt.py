@@ -1,5 +1,5 @@
 import sys
-from PIL import Image
+from PIL import Image, ImageOps
 
 def main():
     if len(sys.argv) < 3:
@@ -20,13 +20,13 @@ def main():
             tamanho_entrada = img_entrada.size
             print(tamanho_entrada)
 
-            with Image.open(shirt.png) as img_shirt:
-                tamanho_shirt = img_shirt.size
-                print(tamanho_shirt)
+            img_shirt = Image.open("shirt.png")
+            tamanho_shirt = img_shirt.size
+            print(tamanho_shirt)
 
-                img_saida = ImageOps.fit(img_entrada,tamanho_shirt)
-                img_saida = img_saida.paste(img_shirt,img_shirt)
-                img_saida.save(sys.argv[2])
+            img_saida = ImageOps.fit(img_entrada,tamanho_shirt)
+            img_saida = img_saida.paste(img_shirt,img_shirt)
+            img_saida.save(sys.argv[2])
 
     except FileNotFoundError:
         sys.exit(f"Could not reader {sys.argv[1]}")
