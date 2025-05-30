@@ -24,9 +24,6 @@ def main():
                     last, first = map(str.strip, line['name'].split(',', 1))
                     writer.writerow({'first':first, 'last':last, 'house':line['house']})
 
-
-                #(f"{first},{last},{line['house']}")
-
     except FileNotFoundError:
         sys.exit(f"Could not reader {caminho}")
 main()
