@@ -31,5 +31,5 @@ def main():
             #with Image.open(sys.argv[2]) as imgS:
 
     except FileNotFoundError:
-        sys.exit(f"Could not reader {caminho}")
+        sys.exit(f"Could not reader {sys.argv[1]}")
 main()
