@@ -16,10 +16,10 @@ def main():
         sys.exit("Input and output have different extensions")
 
     try:
-       with Image.open(sys.argv[1]) as img_entrada:
-           img_entrada = img_entrada.fit(300,300)
-           img_entrada = img_entrada.paste(sys.argv[1])
-           img_entrada.save(sys.argv[2])
+       with Image.open(sys.argv[1]) as img:
+           img = img.fit(300,300)
+           img = img.paste(sys.argv[1])
+           img.save(sys.argv[2])
 
            #with Image.open(sys.argv[2]) as imgS:
 
