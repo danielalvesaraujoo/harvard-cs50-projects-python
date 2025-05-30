@@ -15,10 +15,12 @@ def main():
         sys.exit("Input and output have different extensions")
 
     try:
-       with Image.open(sys.argv[1]) as imgE:
-           imgE = imgE.fit(image: Image, size: tuple[int, int], method: int = Resampling.BICUBIC, bleed: float = 0.0, centering: tuple[float, float] = (0.5, 0.5))
+       with Image.open(sys.argv[1]) as img_entrada:
+           img_entrada = img_entrada.fit(method, bleed, centering)
+           img_entrada = img_entrada.paste()
+           img_entrada.save(sys.argv[2])
 
-           with Image.open(sys.argv[2]) as imgS:
+           #with Image.open(sys.argv[2]) as imgS:
 
 
 
