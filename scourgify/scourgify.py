@@ -19,15 +19,13 @@ def main():
                 fieldnames = ['first','last','house']
                 write = csv.DictWriter(f,fieldnames=fieldnames)
                 writer.writeheader()
-                writer.writerow({})
+
+                for line in csv.DictReader(file):
+                    first, last = map(str.strip, line['name'].split(',', 1))
+                    writer.writerow({'first':first, 'last':last, 'house':line['house']})
+
+
                 #(f"{first},{last},{line['house']}")
-
-
-
-            for line in csv.DictReader(file):
-                first, last = map(str.strip, line['name'].split(',', 1))
-
-
 
     except FileNotFoundError:
         sys.exit("File does not exist")
