@@ -24,11 +24,9 @@ def main():
                 tamanho_shirt = img_shirt.size
                 print(tamanho_shirt)
 
-                img_saida = ImageOps.fit(img_saida,tamanho)
-                #img_saida = img_saida.paste(img,)
-                #img_saida.save(sys.argv[2])
-
-            #with Image.open(sys.argv[2]) as imgS:
+                img_saida = ImageOps.fit(img_entrada,tamanho_shirt)
+                img_saida = img_saida.paste(img_shirt,img_shirt)
+                img_saida.save(sys.argv[2])
 
     except FileNotFoundError:
         sys.exit(f"Could not reader {sys.argv[1]}")
