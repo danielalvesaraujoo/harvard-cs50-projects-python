@@ -12,7 +12,7 @@ def main():
     print(extensao1)
     print(extensao2)
     #sys.exit()
-    if extensao1 not in("jpeg", "jpg", "png"):
+    if extensao1 not in ("jpeg", "jpg", "png"):
         sys.exit("Invalid Input")
     if extensao1 != extensao2:
         sys.exit("Input and output have different extensions")
