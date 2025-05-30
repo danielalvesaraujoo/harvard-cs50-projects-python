@@ -25,7 +25,7 @@ def main():
             print(tamanho_shirt)
 
             img_saida = ImageOps.fit(img_entrada,tamanho_shirt)
-            img_saida = img_saida.paste(img_shirt,img_shirt)
+            img_saida.paste(img_shirt,img_shirt)
             img_saida.save(sys.argv[2])
 
     except FileNotFoundError:
