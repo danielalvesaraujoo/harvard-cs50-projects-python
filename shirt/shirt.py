@@ -1,4 +1,5 @@
 import sys
+from PIL import Image
 
 def main():
     if len(sys.argv) < 3:
