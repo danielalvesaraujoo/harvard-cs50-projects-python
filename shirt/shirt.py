@@ -17,7 +17,7 @@ def main():
 
     try:
        with Image.open(sys.argv[1]) as img_entrada:
-           img_entrada = img_entrada.fit()
+           img_entrada = img_entrada.fit(300,300)
            img_entrada = img_entrada.paste()
            img_entrada.save(sys.argv[2])
 
