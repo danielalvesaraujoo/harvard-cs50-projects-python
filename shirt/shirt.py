@@ -24,7 +24,7 @@ def main():
                 tamanho_shirt = img_shirt.size
                 print(tamanho_shirt)
 
-                img_saida = img_saida.fit(img_saida,tamanho)
+                img_saida = ImageOps.fit(img_saida,tamanho)
                 #img_saida = img_saida.paste(img,)
                 #img_saida.save(sys.argv[2])
 
