@@ -9,9 +9,6 @@ def main():
     extensao1 = sys.argv[1].lower().rsplit('.', 1)[-1]
     extensao2 = sys.argv[2].lower().rsplit('.', 1)[-1]
 
-    print(extensao1)
-    print(extensao2)
-    #sys.exit()
     if extensao1 not in ("jpeg", "jpg", "png") or extensao2 not in ("jpeg", "jpg", "png"):
         sys.exit("Invalid Input")
     if extensao1 != extensao2:
