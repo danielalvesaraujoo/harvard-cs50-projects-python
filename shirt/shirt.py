@@ -5,8 +5,10 @@ def main():
         sys.exit("Too few command-line arguments")
     elif len(sys.argv) > 3:
         sys.exit("Too many command-line arguments")
-    if not sys.argv[1].lower().endswith((".jpeg", ".jpg")):
-        sys.exit("Not a JPEG file")
+    if (not sys.argv[1].lower().endswith((".jpeg", ".jpg"))) or (not sys.argv[2].lower().endswith((".jpeg", ".jpg"))):
+        sys.exit("Invalid Input")
+    if sys.argv[1].lower().endswith() <> sys.argv[2].lower().endswith():
+        sys.exit("Input and output hava different extendions")
 
     try:
         with open(sys.argv[1],"r") as file:
