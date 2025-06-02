@@ -10,7 +10,7 @@ def main():
     match = re.search(pattern, number)
     if match:
         country_code = match.group(1)
-        print(f"Valid.")
+        print(locations[country_code])
     else:
         print("Invalid.")
 
