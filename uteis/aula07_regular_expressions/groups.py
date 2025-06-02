@@ -9,7 +9,7 @@ def main():
 
     match = re.search(pattern, number)
     if match:
-        match.group(1)
+        country_code = match.group(1)
         print(f"Valid.")
     else:
         print("Invalid.")
