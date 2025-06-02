@@ -1,9 +1,12 @@
+import re
 
 def main():
+    print(validate(input("IPv4 Address: ")))
 
-    ip = input("IP: ")
 
 def validate(ip):
 
 
-main()
+
+if __name__ == "__main__":
+    main()
