@@ -4,7 +4,7 @@ def main():
     code = input("Hexadecimal color code: ")
 
     pattern = r"#"
-    match = re.seratch(pattern, code)
+    match = re.search(pattern, code)
     if match:
         print(f"Valid. Match with {match.group()}")
     else:
