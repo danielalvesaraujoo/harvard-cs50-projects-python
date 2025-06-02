@@ -4,11 +4,12 @@ locations = {"+1": "United States and Canada", "+62": "Indonesia", "+505": "Nica
 
 def main():
 
-    pattern = r"\+\d{1,3} \d{3}-\d{3}-\d{4}"
+    pattern = r"(\+\d{1,3}) \d{3}-\d{3}-\d{4}"
     number = input("Numero: ")
 
     match = re.search(pattern, number)
     if match:
+        match.group(1)
         print(f"Valid.")
     else:
         print("Invalid.")
