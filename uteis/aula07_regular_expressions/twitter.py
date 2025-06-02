@@ -1,5 +1,10 @@
+import re
+
 url = input("URL: ").strip()
-username = url.removeprefix("https://twitter.com/")
+
+re.sub()
+#username = url.removeprefix("https://twitter.com/")
+
 print(username)
 
 
