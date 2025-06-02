@@ -1,9 +1,8 @@
 import re
 
 url = input("URL: ").strip()
-
-re.sub()
 #username = url.removeprefix("https://twitter.com/")
+username = re.sub(r"https://twitter.com/","",url)
 
 print(username)
 
