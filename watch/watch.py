@@ -9,8 +9,7 @@ def parse(s):
 
 
     if re.search(r"<iframe(.)*><\/iframe>",s):
-        url_pattern = re.search(r"(http(s)*:\/\/(www\.)*youtube\.com\/embed\/)([a-zA-Z0-9]+)",s)
-        if url_pattern:
+        if match := re.search(r"(http(s)*:\/\/(www\.)*youtube\.com\/embed\/)([a-zA-Z0-9]+)",s)
             split_url = url_pattern.groups()
             return "https://youtu.be/"+ split_url[3]
 
