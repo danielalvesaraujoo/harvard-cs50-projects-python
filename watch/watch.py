@@ -7,7 +7,7 @@ def main():
 
 def parse(s):
 
-    if matches := re.search(r"^https?://(?:www\.)?youtube\.com/([a-z0-9]+)",s, re.IGNORECASE):
+    if matches := re.search(r"https?://(?:www\.)?youtube\.com/([a-z0-9]+)",s, re.IGNORECASE):
         print(f"Username is: {matches.group(1)}")
 
 
