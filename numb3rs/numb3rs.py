@@ -13,10 +13,9 @@ def validate(ip):
         for number in numero_ip:
             if int(number) < 0 or int(number) > 255:
                 return False
-            return True
+        return True
     else:
         return False
-
 
 
 if __name__ == "__main__":
