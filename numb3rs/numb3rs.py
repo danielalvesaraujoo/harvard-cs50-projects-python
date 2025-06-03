@@ -8,6 +8,11 @@ def validate(ip):
     pattern = r"^[0-9]{1,3}.[0-9]{1,3}.[0-9]{1,3}.[0-9]{1,3}$"
 
     match = re.search(pattern, ip)
+    range = ip.split(".")
+    for number in range:
+        if int(number) < 0 or in(number) > 255:
+            return False
+
     if match:
         print("Valid.")
     else:
