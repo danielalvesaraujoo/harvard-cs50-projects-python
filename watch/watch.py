@@ -8,8 +8,7 @@ def main():
 def parse(s):
 
     if matches := re.search(r"https://www.youtube.com/embed/([a-z0-9]+)",s, re.IGNORECASE):
-        print(f"{matches.group(1)}")
-
+        return matches
 
 if __name__ == "__main__":
     main()
