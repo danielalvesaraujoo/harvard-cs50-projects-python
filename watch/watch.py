@@ -7,7 +7,7 @@ def main():
 
 def parse(s):
 
-    if matches := re.search(r"https?://www.youtube.com/embed/([a-z0-9]+)",s, re.IGNORECASE):
+    if matches := re.search(r"<iframe(.)*><\/iframe>",s):
         return matches.group()
 
 if __name__ == "__main__":
