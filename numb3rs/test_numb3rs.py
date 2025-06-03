@@ -1,5 +1,5 @@
 import pytest
-import numb3rs
+from numb3rs import validate
 
 def main():
     test_1()
