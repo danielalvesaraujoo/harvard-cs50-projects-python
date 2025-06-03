@@ -5,7 +5,7 @@ def main():
 
 
 def validate(ip):
-    pattern = r"^[0-9].[0-9].[0-9].[0-9]$"
+    pattern = r"^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$"
 
     match = re.search(pattern, ip)
     if match:
