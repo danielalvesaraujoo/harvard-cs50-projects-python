@@ -1,12 +1,11 @@
 import re
 
 def main():
-    ip = input("IPv4 Address: ")
-    print(validate(ip))
+    print(validate(input("IPv4 Address: ")))
 
 
 def validate(ip):
-    pattern = r"^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$"
+    pattern = r"^[0-9]{1,3}.[0-9]{1,3}.[0-9]{1,3}.[0-9]{1,3}$"
 
     match = re.search(pattern, ip)
     if match:
