@@ -1,10 +1,10 @@
 from numb3rs import validate
 
 def main():
-    test_1()
+    test_formato()
 
 
-def  test_1():
+def  test_formato():
     assert validate(r"1.1.1.1") == True
 
 
