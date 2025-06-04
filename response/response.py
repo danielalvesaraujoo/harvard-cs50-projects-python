@@ -1,4 +1,4 @@
-from validator-collection import 
+from validator_collection import validators, checkers, errors
 
 email = input("What's your email address? ").strip()
 print(email_validator_address(email))
