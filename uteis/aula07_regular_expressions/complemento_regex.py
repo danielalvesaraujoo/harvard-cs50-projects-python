@@ -2,8 +2,8 @@
 
 import re
 
-string = "caio marcos joao paulo"
-padrao = re.compile("^[\w]")
+string = "0.21m2"
+padrao = re.compile("[\w]")
 
 x = re.findall(padrao,string)
 #search - trás só a primeira vez
