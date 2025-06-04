@@ -1,13 +1,18 @@
 from validator_collection import validators, checkers, errors
 
-email = input("What's your email address? ").strip()
-print(email_validator_address(email))
+def main():
+    email = input("What's your email address? ").strip()
+    print(email_validator_address())
 
 def email_validator_address(email):
     try:
         email_address = validators.email(email)
-        # Will raise an EmptyValueError
+        return "Valid"
     except errors.EmptyValueError:
-        # Handling logic goes here
+        return "Invalid"
     except errors.InvalidEmailError:
-        # More handlign logic goes here
+        return "Invalid"
+
+if __name__ == "__main__":
+    main()
+
