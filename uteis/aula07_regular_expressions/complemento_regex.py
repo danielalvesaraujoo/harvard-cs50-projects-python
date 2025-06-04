@@ -22,3 +22,9 @@ print(x)
 
 # \w is alfanum: é um alfanumérico
 # \W not is alfanum: não é um alfanumérico
+
+# \s caracter vazio
+# \S caracter não vazio
+
+# \d números de 0 a 9
+# \D números not in 0 a 9
