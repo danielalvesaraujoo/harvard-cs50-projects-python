@@ -20,5 +20,5 @@ print(x)
 # $ representa final da string
 # [^] diferente de caractere, Ex: [^b], vai trazer só o que não começar com "b"
 
-# \w is alfanum
-# \W not is alfanum
+# \w is alfanum: é um alfanumérico
+# \W not is alfanum: não é um alfanumérico
