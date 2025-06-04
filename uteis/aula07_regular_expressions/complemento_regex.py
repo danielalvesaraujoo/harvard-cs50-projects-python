@@ -2,10 +2,10 @@
 
 import re
 
-string = "0.21m2 "
-padrao = re.compile("[\w\s]")
+string = "Caio Sampaio "
+padrao = re.compile("[a-zA-Z0-9]+")
 
-x = re.findall(padrao,string)
+x = re.fullmatch(padrao,string)
 #search - tráz só a primeira vez
 #findall - tráz todas vezes que se repete
 #fullmatch - tráz ??
