@@ -5,7 +5,7 @@ print(email_validator_address(email))
 
 def email_validator_address(email):
     try:
-        email_address = validators.email(None)
+        email_address = validators.email(email)
         # Will raise an EmptyValueError
     except errors.EmptyValueError:
         # Handling logic goes here
