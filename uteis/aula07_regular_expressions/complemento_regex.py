@@ -2,10 +2,10 @@
 
 import re
 
-string = "Olá meu nome é caio caio"
-padrao = re.compile("caio")
+string = "caio"
+padrao = re.compile("[a]")
 
-x = re.findall(padrao,string)
+x = re.search(padrao,string)
 #search - trás só a primeira vez
 #findall - trás todas vezes que se repete
 #fullmatch - trás ??
@@ -13,4 +13,8 @@ x = re.findall(padrao,string)
 print(x)
 
 
-# . representa qualquer caractere menos \n
+# . representa qualquer caractere, menos \n, exemplo: pattern = "ca.." string="cabo" ou "caio"
+# \. representa um ponto final
+# [] conjunto de operações
+# ^ representa início da string
+# $ representa final da string
