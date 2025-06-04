@@ -2,8 +2,8 @@
 
 import re
 
-string = "Caio Sampaio6"
-padrao = re.compile("[a-zA-Z0-1\s]+")
+string = "C A"
+padrao = re.compile("[a-zA-Z0-9]+")
 
 x = re.fullmatch(padrao,string)
 #search - tráz só a primeira vez
@@ -28,3 +28,9 @@ print(x)
 
 # \d números de 0 a 9
 # \D não é caracter de 0 a 9
+
+# + uma ou mais vezes
+# * zero ou mais vezes
+# ? zero ou uma vez
+# {#} x vezes
+# {z, y} z = minimo, y = máximo
