@@ -6,8 +6,8 @@ def main():
 
 
 def count(s):
-
-    if match := re.search(r"\bum|Um|UM\b",re.IGNORECASE):
+    #contador = 0
+    if match := re.findall(r"\bum\b",s,re.IGNORECASE):
         contador = len(match)
         return contador
 
