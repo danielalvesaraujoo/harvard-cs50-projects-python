@@ -2,8 +2,8 @@
 
 import re
 
-string = "caio"
-padrao = re.compile("[a]")
+string = "d"
+padrao = re.compile("[^b]")
 
 x = re.search(padrao,string)
 #search - trás só a primeira vez
@@ -18,3 +18,7 @@ print(x)
 # [] conjunto de operações
 # ^ representa início da string
 # $ representa final da string
+# [^] diferente de caractere, Ex: [^b], vai trazer só o que não começar com "b"
+
+# \w is alfanum
+# \W not is alfanum 
