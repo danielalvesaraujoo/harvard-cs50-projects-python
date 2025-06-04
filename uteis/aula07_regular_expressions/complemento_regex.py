@@ -2,9 +2,9 @@
 
 import re
 
-string = "caio"
+string = "Olá meu nome é caio"
 padrao = re.compile("caio")
 
-x = re.fullmatch(padrao,string)
+x = re.search(padrao,string)
 
 print(x)
