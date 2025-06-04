@@ -34,3 +34,6 @@ print(x)
 # ? zero ou uma vez
 # {x} x = quantidade de vezes, Ex: {5} tem que trazer cinco vezes
 # {z,y} z = minimo, y = máximo, Ex: {2,5} tem que trazer no mínimo duas vezes e no máximo cinco vezes
+
+# CPF = ^[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}$
+
