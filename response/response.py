@@ -5,7 +5,9 @@ print(email_validator_address(email))
 
 def email_validator_address(email):
     try:
-        valid = email_validator_address(email)
-        return True, valid.email
-    except EmailNotValidError as e:
-        return False, str(e)
+        email_address = validators.email(None)
+        # Will raise an EmptyValueError
+    except errors.EmptyValueError:
+        # Handling logic goes here
+    except errors.InvalidEmailError:
+        # More handlign logic goes here
