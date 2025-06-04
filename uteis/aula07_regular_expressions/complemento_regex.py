@@ -33,4 +33,4 @@ print(x)
 # * zero ou mais vezes
 # ? zero ou uma vez
 # {x} x = quantidade de vezes, Ex: {5} tem que trazer cinco vezes
-# {z, y} z = minimo, y = máximo
+# {z,y} z = minimo, y = máximo, Ex: {2,5} tem que trazer no mínimo duas vezes e no máximo cinco vezes
