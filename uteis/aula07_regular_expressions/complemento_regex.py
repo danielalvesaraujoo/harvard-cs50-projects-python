@@ -15,7 +15,7 @@ print(x)
 
 # . representa qualquer caractere, menos \n, exemplo: pattern = "ca.." string="cabo" ou "caio"
 # \. representa um ponto final
-# [] conjunto de operações (possibilidades), Ex: [\w\s] - tráz tudo que é alfanumérico ou vazio
+# [] conjunto de operações (possibilidades), Ex: [\w\s] - tráz tudo que é alfanumérico ou vazio. Outro Exemplo: [a-zA-Z0-9]
 # ^ representa início da string
 # $ representa final da string
 # [^] diferente de caractere, Ex: [^b], vai trazer só o que não começar com "b"
