@@ -2,8 +2,8 @@
 
 import re
 
-string = "0.21m2"
-padrao = re.compile("[\w]")
+string = "0.21m2 "
+padrao = re.compile("[\w\s]")
 
 x = re.findall(padrao,string)
 #search - trás só a primeira vez
@@ -15,7 +15,7 @@ print(x)
 
 # . representa qualquer caractere, menos \n, exemplo: pattern = "ca.." string="cabo" ou "caio"
 # \. representa um ponto final
-# [] conjunto de operações
+# [] conjunto de operações (possibilidades), Ex: [\w\s] - trás tudo que é alfanumérico ou vazio
 # ^ representa início da string
 # $ representa final da string
 # [^] diferente de caractere, Ex: [^b], vai trazer só o que não começar com "b"
