@@ -27,4 +27,4 @@ print(x)
 # \S caracter não vazio
 
 # \d números de 0 a 9
-# \D números not in 0 a 9
+# \D não é caracter de 0 a 9
