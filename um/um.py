@@ -7,8 +7,8 @@ def main():
 
 def count(s):
 
-    match = re.search(r"\bum|Um|UM\b",re.IGNORECASE)
-    return len(match)
+    if match := re.search(r"\bum|Um|UM\b",re.IGNORECASE):
+        return len(match)
 
 
 if __name__ == "__main__":
