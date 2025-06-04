@@ -2,10 +2,10 @@
 
 import re
 
-string = "d"
-padrao = re.compile("[^b]")
+string = "caio marcos joao paulo"
+padrao = re.compile("^[\w]")
 
-x = re.search(padrao,string)
+x = re.findall(padrao,string)
 #search - trás só a primeira vez
 #findall - trás todas vezes que se repete
 #fullmatch - trás ??
@@ -21,4 +21,4 @@ print(x)
 # [^] diferente de caractere, Ex: [^b], vai trazer só o que não começar com "b"
 
 # \w is alfanum
-# \W not is alfanum 
+# \W not is alfanum
