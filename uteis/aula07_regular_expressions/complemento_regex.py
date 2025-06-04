@@ -2,8 +2,8 @@
 
 import re
 
-string = "Caio Sampaio "
-padrao = re.compile("[a-zA-Z0-9]+")
+string = "Caio Sampaio6"
+padrao = re.compile("[a-zA-Z0-1\s]+")
 
 x = re.fullmatch(padrao,string)
 #search - tráz só a primeira vez
