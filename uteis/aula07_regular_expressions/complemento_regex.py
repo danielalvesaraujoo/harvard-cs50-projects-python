@@ -36,4 +36,5 @@ print(x)
 # {z,y} z = minimo, y = máximo, Ex: {2,5} tem que trazer no mínimo duas vezes e no máximo cinco vezes
 
 # CPF = ^[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}$
+# e-mail = ^[\w]+@{1}[\w]+\.com(\.[a-zA-Z]{2})?$
 
