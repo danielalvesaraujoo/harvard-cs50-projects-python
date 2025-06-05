@@ -35,7 +35,9 @@ if __name__ == "__main__":
 
 #CLASSES
 class Student:
-    ...
+    def __init__(self, name, house):
+        self.name = name
+        self.house = house
 def main():
     student = get_student()
     print(f"{student.name} from {student.house}")
@@ -48,3 +50,5 @@ def get_student():
 
 if __name__ == "__main__":
     main()
+
+#39:40 minutos do video
