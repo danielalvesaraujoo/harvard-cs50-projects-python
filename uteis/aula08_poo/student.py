@@ -5,4 +5,8 @@ def main():
 
 def get_name():
     name = input("Name: ")
+def get_house():
     house = input("House: ")
+
+
+
