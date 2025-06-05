@@ -42,16 +42,15 @@ class Student:
             raise ValueError("Invalid house")
         self.name = name
         self.house = house
-        
+
 def main():
     student = get_student()
     print(f"{student.name} from {student.house}")
 
 def get_student():
-    student.name = input("Name: ")
-    student.house = input("House: ")
-    student = Student(name, house)
-    return student
+    name = input("Name: ")
+    house = input("House: ")
+    return Student(name, house)
 
 
 if __name__ == "__main__":
