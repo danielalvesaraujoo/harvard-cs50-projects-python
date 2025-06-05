@@ -9,4 +9,5 @@ def get_house():
     house = input("House: ")
 
 
-
+if __name__ == "__main__":
+    main()
