@@ -37,7 +37,7 @@ if __name__ == "__main__":
 class Student:
     def __init__(self, name, house):
         if not name:
-            sys.exit
+            raise ValueError("Missing name")
         self.name = name
         self.house = house
 def main():
@@ -49,6 +49,7 @@ def get_student():
     student.house = input("House: ")
     student = Student(name, house)
     return student
+
 
 if __name__ == "__main__":
     main()
