@@ -1,5 +1,5 @@
 def main():
-    name, house = get_student
+    name, house = get_student()
     printf(f"{name} from {house}")
 
 def get_student():
