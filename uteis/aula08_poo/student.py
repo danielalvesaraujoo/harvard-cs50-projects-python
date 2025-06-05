@@ -1,5 +1,7 @@
 def main():
     student = get_student()
+    if student[1] == "Padma":
+        student[1] = "Ravenclaw"
     print(f"{student[0]} from {student[1]}")
 
 def get_student():
