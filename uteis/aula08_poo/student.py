@@ -3,9 +3,8 @@ def main():
     house = get_house()
     printf(f"{name} from {house}")
 
-def get_name():
+def get_student():
     name = input("Name: ")
-def get_house():
     house = input("House: ")
 
 
