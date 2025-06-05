@@ -36,6 +36,8 @@ if __name__ == "__main__":
 #CLASSES
 class Student:
     def __init__(self, name, house):
+        if not name:
+            sys.exit
         self.name = name
         self.house = house
 def main():
