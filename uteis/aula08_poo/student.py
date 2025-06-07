@@ -66,7 +66,7 @@ class Student:
 
 def main():
     student = get_student()
-    student.house = "Number four, Privet Drive"
+    student._house = "Number four, Privet Drive"
     print(student)
 
 def get_student():
