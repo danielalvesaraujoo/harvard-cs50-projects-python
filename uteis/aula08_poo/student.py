@@ -45,6 +45,17 @@ class Student:
         return f"{self.name} from {self.house}"
 
     @property
+    def name(self):
+        return self._name
+
+    @name.setter
+    def name(self, name):
+        if not name:
+            raise ValueError(MIssing name")
+        self._name = name
+
+
+    @property
     def house(self):
         return self._house
 
