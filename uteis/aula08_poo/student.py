@@ -51,9 +51,8 @@ class Student:
     @name.setter
     def name(self, name):
         if not name:
-            raise ValueError(MIssing name")
+            raise ValueError("Missing name")
         self._name = name
-
 
     @property
     def house(self):
