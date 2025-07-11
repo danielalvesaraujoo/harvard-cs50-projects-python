@@ -6,4 +6,4 @@ print(f"hello, {first}")
 def f(*args, **)
 """
 
-# *args, **kwargs
+#Ver videos em portugues sobre: *args, **kwargs
