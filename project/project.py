@@ -23,7 +23,6 @@ def buscar_receitas_por_ingredientes(ingredientes, numero_receitas=5):
     """
     url = "https://api.spoonacular.com/recipes/findByIngredients"
     params = {
-        "apiKey": API_KEY,
         "ingredients": ",".join(ingredientes),
         "number": numero_receitas,
         "ranking": 1  # 1 = maximiza o uso dos ingredientes fornecidos
