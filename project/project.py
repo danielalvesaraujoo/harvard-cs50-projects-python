@@ -9,10 +9,11 @@ def main():
     letras_digitadas = []
     max_tentativas = 6
 
-    print(palavra_escondida, '[', len(palavra_escondida), ']')
+    #print(palavra_escondida, '[', len(palavra_escondida), ']')
 
     while True:
-        print(palavra_escondida)
+        #print(palavra_escondida)
+        print(palavra_escondida, '[', len(palavra_escondida), ']')
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if len(letra) > 1:
