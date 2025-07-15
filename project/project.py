@@ -14,7 +14,7 @@ def main():
         print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
-        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
+        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)Congratulations, you got it right!
 
         if letra in letras_adivinhadas and tentativa_perdida is False and palavra_escondida.find(letra) == -1:
             print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Tente outra por favor.
