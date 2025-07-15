@@ -16,14 +16,11 @@ def main():
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if letra in letras_digitadas:
-            print('Você já digitou essa letra. Tente outra por favor.')
+            print('You have already typed that letter. Please try another one.')
             continue
         letras_digitadas.append(letra)
 
         palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
-
-        if letra in letras_adivinhadas and tentativa_perdida is False and palavra_escondida.find(letra) == -1:
-            print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Tente outra por favor.
 
         if tentativa_perdida:
             max_tentativas -= 1
