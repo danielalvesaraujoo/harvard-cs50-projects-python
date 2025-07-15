@@ -13,7 +13,7 @@ def main():
 
     while True:
         #print(palavra_escondida)
-        print(palavra_escondida, '[', len(palavra_escondida), ']')
+        print(palavra_escondida, '[Word length: ', len(palavra_escondida), 'letters]')
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if len(letra) > 1:
