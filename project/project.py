@@ -15,12 +15,12 @@ def main():
         print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
-        if letra.len() > 1:
+        if len(letra) > 1:
             print('type only one letter at a time') #Digite apenas uma letra de cada vez
-            break
+            continue
 
         if letra in letras_digitadas:
-            print('You have already typed that letter. Please try another one.')
+            print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Por favor, tente outra.
             continue
         letras_digitadas.append(letra)
 
