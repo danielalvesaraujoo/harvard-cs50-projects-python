@@ -12,7 +12,6 @@ def main():
     print(palavra_escondida, '[', len(palavra_escondida), ']')
 
     while True:
-        print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if len(letra) > 1:
