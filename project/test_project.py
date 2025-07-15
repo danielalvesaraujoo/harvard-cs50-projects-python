@@ -13,8 +13,7 @@ def test_atualizar_palavra_escondida():
     resultado = atualizar_palavra_escondida(palavra, escondida, letra)
     assert resultado == '-o-'
 
-    palavra = 'ron'
-    escondida = '-o-'
+    escondida = resultado
     letra = 'r'
     resultado = atualizar_palavra_escondida(palavra, escondida, letra)
     assert resultado == 'ro-'
