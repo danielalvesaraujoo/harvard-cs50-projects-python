@@ -6,6 +6,7 @@ def main():
     palavra_sorteada = escolher_palavra(palavras)
     palavra_escondida = '-' * len(palavra_sorteada)
     letras_adivinhadas = []
+    letras_digitadas = []
     max_tentativas = 6
 
     print(palavra_escondida, '[', len(palavra_escondida), ']')
