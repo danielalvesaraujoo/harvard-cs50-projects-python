@@ -34,7 +34,7 @@ def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
         return palavra_escondida, letras_adivinhadas, True
 
 def main():
-    palavras = ['python', 'programação', 'computador', 'aula', 'variavel']
+    palavras = ['harry', 'programação', 'computador', 'aula', 'variavel']
     palavra_sorteada = escolher_palavra(palavras)
     palavra_escondida = '-' * len(palavra_sorteada)
     letras_adivinhadas = []
