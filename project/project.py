@@ -25,7 +25,8 @@ def main():
         if letra in letras_digitadas:
             print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Por favor, tente outra.
             continue
-        letras_digitadas.append(letra)
+        else
+            letras_digitadas.append(letra)
 
         palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
