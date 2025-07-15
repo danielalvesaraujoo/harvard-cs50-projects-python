@@ -19,7 +19,7 @@ def main():
             print('Type only one letter at a time.') #Digite apenas uma letra de cada vez
             continue
 
-        if len(letra) = 0:
+        if len(letra) == 0:
             print('Type a letter.') #Digite uma letra
             continue
 
