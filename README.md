@@ -36,4 +36,5 @@ The game is composed of the following main functions:
 1. Run the "project.py" file.  
 2. The game will prompt you to enter a letter — keep typing letters whenever asked until you guess the word.
 
-<img width="357" height="301" alt="image" src="https://github.com/user-attachments/assets/da860408-82ce-4e06-af7f-08dfb30b85a4" />
+<img width="494" height="619" alt="image" src="https://github.com/user-attachments/assets/c2f1bd3b-2dbf-4b44-936c-291765419033" />
+
