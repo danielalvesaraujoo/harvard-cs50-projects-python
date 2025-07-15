@@ -1,7 +1,8 @@
 import random
 
 def main():
-    palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort','draco','patronum','hogwarts','dementor','hippogriff','horcrux','invisibility','wand','broomstick']
+    palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort','draco','patronum','hogwarts','dementor','hippogriff',
+                'horcrux','invisibility','wand','broomstick']
     palavra_sorteada = escolher_palavra(palavras)
     palavra_escondida = '-' * len(palavra_sorteada)
     letras_adivinhadas = []
@@ -46,7 +47,7 @@ def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
 
 def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
     #  Processa a jogada do jogador, Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
-    
+
     if letra in letras_adivinhadas:
         return palavra_escondida, letras_adivinhadas, False  # letra repetida, não perde tentativa
 
