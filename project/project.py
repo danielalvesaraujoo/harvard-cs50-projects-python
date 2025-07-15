@@ -34,7 +34,7 @@ def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
         return palavra_escondida, letras_adivinhadas, True
 
 def main():
-    palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort','draco','patronum','hogwarts','dementor','hippogriff','horcrux','invisibility']
+    palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort','draco','patronum','hogwarts','dementor','hippogriff','horcrux','invisibility','wand','broomstick']
     palavra_sorteada = escolher_palavra(palavras)
     palavra_escondida = '-' * len(palavra_sorteada)
     letras_adivinhadas = []
@@ -56,7 +56,7 @@ def main():
             print(f'Letra não encontrada. Você tem mais {max_tentativas} tentativas')
 
         if palavra_escondida == palavra_sorteada:
-            print('Parabéns, você ganhou!')
+            print('Parabéns, você acertou!')
             break
         elif max_tentativas == 0:
             print(f'Você perdeu. A palavra era {palavra_sorteada}.')
