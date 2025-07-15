@@ -27,7 +27,7 @@ def main():
             print('Congratulations, you got it right!') # Parabéns, você acertou
             break
         elif max_tentativas == 0:
-            print(f'You lost. The word was {palavra_sorteada}.') #Você perdeu. A palavra era
+            print(f'You lost. The word was \"{palavra_sorteada.upper()}\".') #Você perdeu. A palavra era
             break
 
 def escolher_palavra(palavras):
