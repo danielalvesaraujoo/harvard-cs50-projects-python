@@ -15,6 +15,10 @@ def main():
         print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
+        if letra.len() > 1
+            print(f'You lost. The word was \"{palavra_sorteada.upper()}\".') #Você perdeu. A palavra era
+            break
+
         if letra in letras_digitadas:
             print('You have already typed that letter. Please try another one.')
             continue
