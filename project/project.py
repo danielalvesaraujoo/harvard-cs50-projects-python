@@ -44,22 +44,22 @@ def main():
 
     while True:
         print(palavra_escondida)
-        letra = input('Digite uma letra: ').lower()
+        letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
         if letra in letras_adivinhadas and tentativa_perdida is False and palavra_escondida.find(letra) == -1:
-            print('Você já digitou essa letra. Tente outra por favor.')
+            print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Tente outra por favor.
 
         if tentativa_perdida:
             max_tentativas -= 1
-            print(f'Letra não encontrada. Você tem mais {max_tentativas} tentativas')
+            print(f'Letter not found. You have {max_tentativas} more tries') #Letra não encontrada. Você tem mais X tentativas
 
         if palavra_escondida == palavra_sorteada:
             print('Congratulations, you got it right!') # Parabéns, você acertou
             break
         elif max_tentativas == 0:
-            print(f'You lost. The word was {palavra_sorteada}.') #Você perdeu. A palavra era 
+            print(f'You lost. The word was {palavra_sorteada}.') #Você perdeu. A palavra era
             break
 
 if __name__ == "__main__":
