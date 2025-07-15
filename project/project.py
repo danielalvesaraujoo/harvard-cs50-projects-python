@@ -12,8 +12,8 @@ def main():
     print('Welcome to the hangman game of Harry Potter world.') #Bem vindo ao jogo de forca do mundo Harry Potter.
 
     while True:
-        print(palavra_escondida, '[Word length: ', len(palavra_escondida), 'letters]')
-        letra = input('Enter a letter: ').lower() #Digite uma letra:
+        print(palavra_escondida, '[Word length: ', len(palavra_escondida), 'letters]') #Tamanho da Palavra: X Letras
+        letra = input('Guess a letter: ').lower() #Adivinhe uma letra:
 
         if len(letra) > 1:
             print('Type only one letter at a time.') #Digite apenas uma letra de cada vez
