@@ -12,6 +12,7 @@ def main():
     print(palavra_escondida, '[', len(palavra_escondida), ']')
 
     while True:
+        print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if len(letra) > 1:
@@ -25,7 +26,7 @@ def main():
         if letra in letras_digitadas:
             print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Por favor, tente outra.
             continue
-        else
+        else:
             letras_digitadas.append(letra)
 
         palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
