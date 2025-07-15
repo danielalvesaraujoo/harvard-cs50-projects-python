@@ -15,8 +15,8 @@ def main():
         print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
-        if letra.len() > 1
-            print(f'You lost. The word was \"{palavra_sorteada.upper()}\".') #Você perdeu. A palavra era
+        if letra.len() > 1:
+            print('type only one letter at a time') #Digite apenas uma letra de cada vez
             break
 
         if letra in letras_digitadas:
