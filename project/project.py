@@ -14,7 +14,7 @@ def main():
         print(palavra_escondida)
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
-        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)Congratulations, you got it right!
+        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
         if letra in letras_adivinhadas and tentativa_perdida is False and palavra_escondida.find(letra) == -1:
             print('You have already typed that letter. Please try another one.') #Você já digitou essa letra. Tente outra por favor.
@@ -24,7 +24,7 @@ def main():
             print(f'Letter not found. You have {max_tentativas} more tries') #Letra não encontrada. Você tem mais X tentativas
 
         if palavra_escondida == palavra_sorteada:
-            print('Congratulations, you got it right!') # Parabéns, você acertou
+            print(f'Congratulations, you got the word \"{palavra_sorteada.upper()}\" right!') # Parabéns, você acertou
             break
         elif max_tentativas == 0:
             print(f'You lost. The word was \"{palavra_sorteada.upper()}\".') #Você perdeu. A palavra era
