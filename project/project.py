@@ -36,10 +36,10 @@ def main():
             print(f'Letter not found. You have {max_tentativas} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
-            print(f'\n🎉 Congratulations! You guessed the word: "{palavra_sorteada.upper()}"')
+            print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
             break
         elif max_tentativas == 0:
-            print(f'\n💀 You lost. The word was: "{palavra_sorteada.upper()}"')
+            print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
 def escolher_palavra(palavras):
