@@ -1,38 +1,5 @@
 import random
 
-def escolher_palavra(palavras):
-    """Sorteia uma palavra da lista."""
-    return random.choice(palavras)
-
-def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
-    """
-    Atualiza a palavra escondida com a letra revelada,
-    mantendo traços para letras não descobertas.
-    """
-    lista = []
-    for i in range(len(palavra_sorteada)):
-        if palavra_sorteada[i] == letra:
-            lista.append(letra)
-        else:
-            lista.append(palavra_escondida[i])
-    return ''.join(lista)
-
-def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
-    """
-    Processa a jogada do jogador.
-    Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
-    """
-    if letra in letras_adivinhadas:
-        return palavra_escondida, letras_adivinhadas, False  # letra repetida, não perde tentativa
-
-    letras_adivinhadas.append(letra)
-
-    if letra in palavra_sorteada:
-        nova_palavra_escondida = atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra)
-        return nova_palavra_escondida, letras_adivinhadas, False
-    else:
-        return palavra_escondida, letras_adivinhadas, True
-
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort','draco','patronum','hogwarts','dementor','hippogriff','horcrux','invisibility','wand','broomstick']
     palavra_sorteada = escolher_palavra(palavras)
@@ -61,6 +28,37 @@ def main():
         elif max_tentativas == 0:
             print(f'You lost. The word was {palavra_sorteada}.') #Você perdeu. A palavra era
             break
+
+def escolher_palavra(palavras):
+    # Sorteia uma palavra da lista.
+    return random.choice(palavras)
+
+def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
+    # Atualiza a palavra escondida com a letra revelada, mantendo traços para letras não descobertas.
+
+    lista = []
+    for i in range(len(palavra_sorteada)):
+        if palavra_sorteada[i] == letra:
+            lista.append(letra)
+        else:
+            lista.append(palavra_escondida[i])
+    return ''.join(lista)
+
+def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
+    #  Processa a jogada do jogador, Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
+    
+    if letra in letras_adivinhadas:
+        return palavra_escondida, letras_adivinhadas, False  # letra repetida, não perde tentativa
+
+    letras_adivinhadas.append(letra)
+
+    if letra in palavra_sorteada:
+        nova_palavra_escondida = atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra)
+        return nova_palavra_escondida, letras_adivinhadas, False
+    else:
+        return palavra_escondida, letras_adivinhadas, True
+
+
 
 if __name__ == "__main__":
     main()
