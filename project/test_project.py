@@ -20,7 +20,7 @@ def test_atualizar_palavra_escondida():
     resultado = atualizar_palavra_escondida(palavra, resultado, 'n')
     assert resultado == 'ron'
 
-def test_jogada_acerto():
+def test_jogada():
     palavra = 'ron'
     escondida = '---'
     letras_adivinhadas = []
@@ -30,7 +30,6 @@ def test_jogada_acerto():
     assert 'r' in novas_adivinhadas
     assert tentativa_perdida is False
 
-def test_jogada_erro():
     palavra = 'ron'
     escondida = '---'
     letras_adivinhadas = []
