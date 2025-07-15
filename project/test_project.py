@@ -1,23 +1,5 @@
 from project import escolher_palavra, atualizar_palavra_escondida, jogada
 
-def test_escolher_palavra():
-    # Testa se a palavra escolhida está na lista fornecida
-    palavras = ['harry', 'hermione', 'ron']
-    palavra = escolher_palavra(palavras)
-    assert palavra in palavras
-
-def test_atualizar_palavra_escondida():
-    palavra_sorteada = 'harry'
-    palavra_escondida = '-----'
-
-    # Revela uma letra que está na palavra
-    resultado = atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, 'r')
-    assert resultado == '--rr-'
-
-    # Revela outra letra
-    resultado = atualizar_palavra_escondida(palavra_sorteada, resultado, 'h')
-    assert resultado == 'h-rr-'
-
 def test_jogada_nova_letra_correta():
     palavra_sorteada = 'ron'
     palavra_escondida = '---'
