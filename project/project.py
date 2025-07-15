@@ -56,10 +56,10 @@ def main():
             print(f'Letra não encontrada. Você tem mais {max_tentativas} tentativas')
 
         if palavra_escondida == palavra_sorteada:
-            print('Parabéns, você acertou!')
+            print('Congratulations, you got it right!') # Parabéns, você acertou
             break
         elif max_tentativas == 0:
-            print(f'Você perdeu. A palavra era {palavra_sorteada}.')
+            print(f'You lost. The word was {palavra_sorteada}.') #Você perdeu. A palavra era 
             break
 
 if __name__ == "__main__":
