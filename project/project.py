@@ -16,7 +16,11 @@ def main():
         letra = input('Enter a letter: ').lower() #Digite uma letra:
 
         if len(letra) > 1:
-            print('type only one letter at a time') #Digite apenas uma letra de cada vez
+            print('Type only one letter at a time.') #Digite apenas uma letra de cada vez
+            continue
+
+        if len(letra) = 0:
+            print('Type a letter.') #Digite uma letra
             continue
 
         if letra in letras_digitadas:
