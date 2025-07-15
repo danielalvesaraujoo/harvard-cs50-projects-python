@@ -6,14 +6,13 @@ def test_escolher_palavra():
     palavra = escolher_palavra(palavras)
     assert palavra in palavras
 
-def test_atualizar_palavra_escondida_simples():
+def test_atualizar_palavra_escondida():
     palavra = 'ron'
     escondida = '---'
     letra = 'o'
     resultado = atualizar_palavra_escondida(palavra, escondida, letra)
     assert resultado == '-o-'
 
-def test_atualizar_palavra_escondida_completa():
     palavra = 'ron'
     escondida = '-o-'
     letra = 'r'
