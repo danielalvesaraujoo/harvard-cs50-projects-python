@@ -58,7 +58,7 @@ def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
     return ''.join(lista)
 
 def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
-    #  Processa a jogada do jogador, Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
+    #  Processa a jogada, Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
 
     if letra in letras_adivinhadas:
         return palavra_escondida, letras_adivinhadas, False  # letra repetida, não perde tentativa
