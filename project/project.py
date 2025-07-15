@@ -12,7 +12,7 @@ def main():
     print('Welcome to the hangman game of Harry Potter world.') #Bem vindo ao jogo de forca do mundo Harry Potter.
 
     while True:
-        print(palavra_escondida, '[Word length: ', len(palavra_escondida), 'letters]') #Tamanho da Palavra: X Letras
+        print(palavra_escondida, '[Word length:', len(palavra_escondida), 'letters]') #Tamanho da Palavra: X Letras
         letra = input('Guess a letter: ').lower() #Adivinhe uma letra:
 
         if len(letra) > 1:
