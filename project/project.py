@@ -1,48 +1,66 @@
-import requests
+import random
+
+def escolher_palavra(palavras):
+    """Sorteia uma palavra da lista."""
+    return random.choice(palavras)
+
+def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
+    """
+    Atualiza a palavra escondida com a letra revelada,
+    mantendo traços para letras não descobertas.
+    """
+    lista = []
+    for i in range(len(palavra_sorteada)):
+        if palavra_sorteada[i] == letra:
+            lista.append(letra)
+        else:
+            lista.append(palavra_escondida[i])
+    return ''.join(lista)
+
+def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
+    """
+    Processa a jogada do jogador.
+    Retorna: (nova_palavra_escondida, nova_lista_letras_adivinhadas, tentativa_perdida)
+    """
+    if letra in letras_adivinhadas:
+        return palavra_escondida, letras_adivinhadas, False  # letra repetida, não perde tentativa
+
+    letras_adivinhadas.append(letra)
+
+    if letra in palavra_sorteada:
+        nova_palavra_escondida = atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra)
+        return nova_palavra_escondida, letras_adivinhadas, False
+    else:
+        return palavra_escondida, letras_adivinhadas, True
 
 def main():
-    ingredientes = ["tomato", "cheese", "basil"]
-    receitas = buscar_receitas_por_ingredientes(ingredientes, numero_receitas=3)
+    palavras = ['python', 'programação', 'computador', 'aula', 'variavel']
+    palavra_sorteada = escolher_palavra(palavras)
+    palavra_escondida = '-' * len(palavra_sorteada)
+    letras_adivinhadas = []
+    max_tentativas = 6
 
-    for receita in receitas:
-        print(f"Receita: {receita['title']}")
-        print(f"Usa ingredientes encontrados: {receita['usedIngredientCount']}")
-        print(f"Usa ingredientes faltantes: {receita['missedIngredientCount']}")
-        print(f"Link da receita: https://spoonacular.com/recipes/{receita['title'].replace(' ', '-')}-{receita['id']}")
-        print("-" * 40)
+    print(palavra_escondida, '[', len(palavra_escondida), ']')
 
+    while True:
+        print(palavra_escondida)
+        letra = input('Digite uma letra: ').lower()
 
-def buscar_receitas_por_ingredientes(ingredientes, numero_receitas=5):
-    """
-    Busca receitas na Spoonacular usando o endpoint findByIngredients.
+        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
-    ingredientes: lista de strings, ingredientes separados
-    numero_receitas: número máximo de receitas a retornar
+        if letra in letras_adivinhadas and tentativa_perdida is False and palavra_escondida.find(letra) == -1:
+            print('Você já digitou essa letra. Tente outra por favor.')
 
-    Retorna: lista de receitas (dicionários)
-    """
-    url = "https://api.spoonacular.com/recipes/findByIngredients"
-    params = {
-        "ingredients": ",".join(ingredientes),
-        "number": numero_receitas,
-        "ranking": 1  # 1 = maximiza o uso dos ingredientes fornecidos
-    }
+        if tentativa_perdida:
+            max_tentativas -= 1
+            print(f'Letra não encontrada. Você tem mais {max_tentativas} tentativas')
 
-    resposta = requests.get(url, params=params)
-    if resposta.status_code == 200:
-        return resposta.json()
-    else:
-        print(f"Erro na API: {resposta.status_code} - {resposta.text}")
-        return []
-
-
-def function_2():
-    ...
-
-
-def function_n():
-    ...
-
+        if palavra_escondida == palavra_sorteada:
+            print('Parabéns, você ganhou!')
+            break
+        elif max_tentativas == 0:
+            print(f'Você perdeu. A palavra era {palavra_sorteada}.')
+            break
 
 if __name__ == "__main__":
     main()
