@@ -37,7 +37,7 @@ def main():
         if tentativa_perdida:
             erros += 1
             mostrar_harry(erros)
-            print(f'Letter not found. You have {max_tentativas} more {"tries" if max_tentativas > 1 else "try"}.')
+            print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
