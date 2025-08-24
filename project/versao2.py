@@ -66,6 +66,7 @@ def main():
             print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
+
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
             mostrar_harry("acertou.png")  # Atualiza temp.png com a imagem de vitória
             break
