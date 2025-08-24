@@ -1,6 +1,6 @@
 import random
-from PIL import Image, ImageTk
-import tkinter as tk
+from PIL import Image
+import IPython.display as display
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -50,15 +50,7 @@ def main():
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
     img = Image.open(caminho)
-
-    #Janela para mostrar imagem
-    root = tk.Tk()
-    root.title(f"Erro {erros} - Harry Potter")
-    tk_img = ImageTk.PhotoImage(img)
-    label = tk.Label(root, image=tk_img)
-    label.pack()
-    root.after(2000, root.destroy) #fecha a Janela após 2 segundos
-    root.mainloop()
+    display.display(img)
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
