@@ -50,7 +50,7 @@ def main():
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
     img = Image.open(caminho)
-    display.display(img)
+    #display.display(img)
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
