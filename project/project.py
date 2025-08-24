@@ -53,7 +53,7 @@ def mostrar_harry(erros):
     img = mpimg.imread(caminho)
     plt.imshow(img)
     plt.axis("off")  # remove os eixos
-    plt.show()
+    plt.savefig("preview.png")
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
