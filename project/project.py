@@ -42,7 +42,8 @@ def main():
         if palavra_escondida == palavra_sorteada:
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
             break
-        elif max_tentativas == 0:
+        elif erros = max_tentativas:
+            mostrar_harry(erros)
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
