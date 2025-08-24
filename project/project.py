@@ -1,6 +1,4 @@
 import random
-import matplotlib.pyplot as plt
-import matplotlib.image as mpimg
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -50,10 +48,6 @@ def main():
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
-    img = mpimg.imread(caminho)
-    plt.imshow(img)
-    plt.axis("off")  # remove os eixos
-    plt.savefig("preview.png")
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
