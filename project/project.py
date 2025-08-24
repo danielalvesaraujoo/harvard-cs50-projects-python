@@ -1,8 +1,5 @@
 import random
-from PIL import Image
-import IPython.display as display
-from rich.console import Console
-console = Console()
+import matplotlib.pyplot as plt
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
