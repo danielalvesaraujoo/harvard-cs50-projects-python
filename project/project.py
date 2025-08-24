@@ -46,10 +46,26 @@ def main():
             mostrar_harry(erros)
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
+def imagem_para_ascii(caminho, largura=60):
+    img = Image.open(caminho).convert("L")  # escala de cinza
+    largura_original, altura_original = img.size
+    proporcao = altura_original / largura_original
+    nova_altura = int(largura * proporcao * 0.5)
+    img = img.resize((largura, nova_altura))
+
+    caracteres = "@%#*+=-:. "  # do escuro para o claro
+    ascii_art = ""
+    for y in range(nova_altura):
+        for x in range(largura):
+            brilho = img.getpixel((x, y))
+            ascii_art += caracteres[brilho * (len(caracteres) - 1) // 255]
+        ascii_art += "\n"
+    return ascii_art
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
-    img = Image.open(caminho)
+    print(imagem_para_ascii(caminho))
+    #img = Image.open(caminho)
     #display.display(img)
 
 def escolher_palavra(palavras):
