@@ -21,6 +21,8 @@ def main():
 
         letra = input('Guess a letter: ').lower()
 
+        
+
         if not letra.isalpha() or len(letra) != 1:
             print('Please enter a single alphabetical letter.')
             continue
