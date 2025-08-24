@@ -1,5 +1,6 @@
 import random
 from PIL import Image, ImageOps
+import os
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -49,11 +50,10 @@ def main():
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
-    try:
-        img = Image.open(caminho)
-        img = ImageOps.contain(img, (400,400))
-        img.show()
-    except FileNotFoundError:
+    if os.path.exists(caminho):
+        # Abre a imagem usando o VS Code
+        os.system(f'code "{caminho}"')
+    else:
         print(f"Imagem não encontrada: {caminho}")
 
 def escolher_palavra(palavras):
