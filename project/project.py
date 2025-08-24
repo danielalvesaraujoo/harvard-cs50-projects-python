@@ -1,5 +1,6 @@
 import random
 import matplotlib.pyplot as plt
+import matplotlib.image as mpimg
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -46,29 +47,10 @@ def main():
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
-def print_png_rich(path, largura=120):
-    img = Image.open(path).convert("RGB")
-    w, h = img.size
-    proporcao = h / w
-    nova_altura = int(largura * proporcao * 1.1)
-    img = img.resize((largura, nova_altura))
-
-    linhas = []
-    for y in range(nova_altura):
-        linha = ""
-        for x in range(largura):
-            r, g, b = img.getpixel((x, y))
-            linha += f"[rgb({r},{g},{b})]█[/rgb({r},{g},{b})]"
-        linhas.append(linha)
-
-    console.print("\n".join(linhas))
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
-    #img = Image.open(caminho)
-    #display.display(img)
-
-    print_png_rich(caminho)
+    img = mpimg.imread(caminho)
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
