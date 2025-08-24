@@ -1,5 +1,4 @@
 import random
-from PIL import Image, ImageOps
 import os
 
 def main():
