@@ -10,6 +10,7 @@ def main():
     palavra_escondida = '-' * len(palavra_sorteada)
     letras_adivinhadas = []
     letras_digitadas = []
+    erros = 0
     max_tentativas = 6
 
     print('Welcome to the Hangman game - Harry Potter Edition!\n')
@@ -34,7 +35,8 @@ def main():
         palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
         if tentativa_perdida:
-            max_tentativas -= 1
+            erros += 1
+            mostrar_harry(erros)
             print(f'Letter not found. You have {max_tentativas} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
