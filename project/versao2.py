@@ -39,18 +39,19 @@ def main():
 
         letra = input('Guess a letter: ').lower()
 
+        if erros == 0:
+            caminho_forca = "images/forca.png"
+            if os.path.exists(caminho_forca):
+                shutil.copy(caminho_forca, TEMP_IMG)
+                abrir_imagem_temp()
+            else:
+                print(f"Imagem de início não encontrada: {caminho_forca}")
+
         if not letra.isalpha() or len(letra) != 1:
             print('Please enter a single alphabetical letter.')
             continue
 
         if letra in letras_digitadas:
-            if erros == 0:
-                caminho_forca = "images/forca.png"
-                if os.path.exists(caminho_forca):
-                    shutil.copy(caminho_forca, TEMP_IMG)
-                    abrir_imagem_temp()
-                else:
-                    print(f"Imagem de início não encontrada: {caminho_forca}")
             print('You have already typed that letter. Try another one.')
             continue
 
