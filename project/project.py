@@ -47,9 +47,24 @@ def main():
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
+def print_png_terminal(caminho, largura=50):
+    img = Image.open(caminho).convert("RGB")
+    w, h = img.size
+    proporcao = h / w
+    nova_altura = int(largura * proporcao * 0.55)  # ajustar proporção
+    img = img.resize((largura, nova_altura))
+
+    for y in range(nova_altura):
+        linha = ""
+        for x in range(largura):
+            r, g, b = img.getpixel((x, y))
+            linha += f"\033[48;2;{r};{g};{b}m "  # bloco colorido
+        linha += "\033[0m"
+        print(linha)
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
+    print_png_terminal(caminho)
     #img = Image.open(caminho)
     #display.display(img)
 
