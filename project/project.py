@@ -51,6 +51,7 @@ def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
     try:
         img = Image.open(caminho)
+        img = ImageOps.contain(img, (400,400))
         img.show()
     except FileNotFoundError:
         print(f"Imagem não encontrada: {caminho}")
