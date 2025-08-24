@@ -6,6 +6,11 @@ import platform
 TEMP_IMG = "images/temp.png"  # Caminho fixo da imagem principal
 
 def main():
+
+    # Limpa o temp.png ao iniciar o jogo
+    if os.path.exists(TEMP_IMG):
+        os.remove(TEMP_IMG)
+
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
                 'hogwarts', 'dementor', 'hippogriff', 'horcrux', 'invisibility', 'wand', 'broomstick']
 
