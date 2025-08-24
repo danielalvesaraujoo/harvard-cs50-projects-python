@@ -2,6 +2,7 @@ import random
 import os
 import shutil
 import platform
+import time
 
 TEMP_IMG = "images/temp.png"  # Caminho fixo da imagem principal
 
@@ -10,6 +11,14 @@ def main():
     # Limpa o temp.png ao iniciar o jogo
     if os.path.exists(TEMP_IMG):
         os.remove(TEMP_IMG)
+
+    # Copia inicio.png para temp.png e abre a aba antes do jogo
+    caminho_inicio = "images/inicio.png"
+    if os.path.exists(caminho_inicio):
+        shutil.copy(caminho_inicio, TEMP_IMG)
+        abrir_imagem_temp()
+    else:
+        print(f"Imagem de início não encontrada: {caminho_inicio}")
 
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
                 'hogwarts', 'dementor', 'hippogriff', 'horcrux', 'invisibility', 'wand', 'broomstick']
@@ -20,7 +29,6 @@ def main():
     letras_digitadas = []
     erros = 0
     max_tentativas = 6
-    imagem_aberta = False  # Para abrir a aba só na primeira vez
 
     print('Welcome to the Hangman game - Harry Potter Edition!\n')
 
@@ -41,43 +49,47 @@ def main():
 
         letras_digitadas.append(letra)
 
-        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
+        palavra_escondida, letras_adivinhadas, tentativa_perdida = jogada(
+            letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)
 
         if tentativa_perdida:
             erros += 1
-            mostrar_harry(erros, imagem_aberta)
-            if not imagem_aberta:
-                imagem_aberta = True  # Agora a aba já foi aberta
+            mostrar_harry(f"{erros}.png")  # Atualiza temp.png com a imagem do erro
             print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
+            mostrar_harry("acertou.png")  # Atualiza temp.png com a imagem de vitória
             break
         elif erros == max_tentativas:
-            mostrar_harry(erros, imagem_aberta)
+            mostrar_harry(f"{erros}.png")  # Último erro
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
-
-def mostrar_harry(erros, imagem_aberta):
-    caminho_original = f"images/{erros}.png"
-    if os.path.exists(caminho_original):
-        # Copia para o arquivo temporário sempre com o mesmo nome
-        shutil.copy(caminho_original, TEMP_IMG)
-        if not imagem_aberta:
-            # Abre a imagem de forma assíncrona, mantendo o terminal ativo
-            sistema = platform.system()
-            if sistema == "Windows":
-                os.system(f'start "" code "{TEMP_IMG}"')
-            else:  # Linux / macOS
-                os.system(f'code "{TEMP_IMG}" &')
+# Função que atualiza temp.png
+def mostrar_harry(imagem_nome):
+    caminho_origem = f"images/{imagem_nome}"
+    if os.path.exists(caminho_origem):
+        shutil.copy(caminho_origem, TEMP_IMG)
+        abrir_imagem_temp()  # Abre temp.png apenas se ainda não estiver aberto
     else:
-        print(f"Imagem não encontrada: {caminho_original}")
+        print(f"Imagem não encontrada: {caminho_origem}")
 
+# Função para abrir temp.png mantendo apenas uma aba
+imagem_aberta_global = False
+def abrir_imagem_temp():
+    global imagem_aberta_global
+    if not imagem_aberta_global:
+        sistema = platform.system()
+        if sistema == "Windows":
+            os.system(f'start "" code "{TEMP_IMG}"')
+        else:  # Linux / macOS
+            os.system(f'code "{TEMP_IMG}" &')
+        imagem_aberta_global = True
+        time.sleep(0.2)  # Delay para evitar perda de foco do terminal
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
-
 
 def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
     nova_palavra = []
@@ -88,15 +100,14 @@ def atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra):
             nova_palavra.append(palavra_escondida[i])
     return ''.join(nova_palavra)
 
-
 def jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida):
     letras_adivinhadas.append(letra)
     if letra in palavra_sorteada:
-        nova_palavra_escondida = atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra)
+        nova_palavra_escondida = atualizar_palavra_escondida(
+            palavra_sorteada, palavra_escondida, letra)
         return nova_palavra_escondida, letras_adivinhadas, False
     else:
         return palavra_escondida, letras_adivinhadas, True
-
 
 if __name__ == "__main__":
     main()
