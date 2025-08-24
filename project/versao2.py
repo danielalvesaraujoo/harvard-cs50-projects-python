@@ -1,6 +1,7 @@
 import random
 import os
 import shutil
+import platform
 
 TEMP_IMG = "images/temp.png"  # Caminho fixo da imagem principal
 
@@ -59,7 +60,12 @@ def mostrar_harry(erros, imagem_aberta):
         # Copia para o arquivo temporário sempre com o mesmo nome
         shutil.copy(caminho_original, TEMP_IMG)
         if not imagem_aberta:
-            os.system(f'code "{TEMP_IMG}"')  # Abre a imagem apenas na primeira vez
+            # Abre a imagem de forma assíncrona, mantendo o terminal ativo
+            sistema = platform.system()
+            if sistema == "Windows":
+                os.system(f'start "" code "{TEMP_IMG}"')
+            else:  # Linux / macOS
+                os.system(f'code "{TEMP_IMG}" &')
     else:
         print(f"Imagem não encontrada: {caminho_original}")
 
