@@ -49,11 +49,11 @@ def main():
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
-def print_png_rich(path, largura=60):
+def print_png_rich(path, largura=120):
     img = Image.open(path).convert("RGB")
     w, h = img.size
     proporcao = h / w
-    nova_altura = int(largura * proporcao * 0.55)
+    nova_altura = int(largura * proporcao * 1.1)
     img = img.resize((largura, nova_altura))
 
     linhas = []
