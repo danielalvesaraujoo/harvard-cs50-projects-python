@@ -1,4 +1,5 @@
 import random
+from PIL import Image, ImageOps
 
 def main():
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -48,6 +49,11 @@ def main():
 
 def mostrar_harry(erros):
     caminho = f"images/{erros}.png"
+    try:
+        img = Image.open(caminho)
+        img.show()
+    except FileNotFoundError:
+        print(f"Imagem não encontrada: {caminho}")
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
