@@ -14,7 +14,7 @@ def main():
 
     # Copia inicio.png para jogo.png e abre a aba antes do jogo
     atualiza_imagem("inicio.png")
-    
+
 
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
                 'hogwarts', 'dementor', 'hippogriff', 'horcrux', 'invisibility', 'wand', 'broomstick']
@@ -74,6 +74,7 @@ def atualiza_imagem(imagem_nome):
         abrir_imagem_jogo()  # Abre jogo.png apenas se ainda não estiver aberto
     else:
         print(f"Imagem não encontrada: {caminho_origem}")
+    time.sleep(0.2)
 
 # Função para abrir jogo.png mantendo apenas uma aba
 imagem_aberta_global = False
