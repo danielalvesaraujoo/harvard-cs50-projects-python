@@ -62,21 +62,21 @@ def main():
 
         if tentativa_perdida:
             erros += 1
-            mostrar_harry(f"{erros}.png")  # Atualiza temp.png com a imagem do erro
+            atualiza_imagem(f"{erros}.png")  # Atualiza temp.png com a imagem do erro
             print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
 
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
-            mostrar_harry("acertou.png")  # Atualiza temp.png com a imagem de vitória
+            atualiza_imagem("acertou.png")  # Atualiza temp.png com a imagem de vitória
             break
         elif erros == max_tentativas:
-            mostrar_harry(f"{erros}.png")  # Último erro
+            atualiza_imagem(f"{erros}.png")  # Último erro
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
 # Função que atualiza temp.png
-def mostrar_harry(imagem_nome):
+def atualiza_imagem(imagem_nome):
     caminho_origem = f"images/{imagem_nome}"
     if os.path.exists(caminho_origem):
         shutil.copy(caminho_origem, TEMP_IMG)
