@@ -40,12 +40,7 @@ def main():
         letra = input('Guess a letter: ').lower()
 
         if erros == 0:
-            caminho_forca = "images/forca.png"
-            if os.path.exists(caminho_forca):
-                shutil.copy(caminho_forca, TEMP_IMG)
-                abrir_imagem_temp()
-            else:
-                print(f"Imagem de início não encontrada: {caminho_forca}")
+            atualiza_imagem("forca.png")
 
         if not letra.isalpha() or len(letra) != 1:
             print('Please enter a single alphabetical letter.')
@@ -66,7 +61,7 @@ def main():
             print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
-
+            atualiza_imagem("venceu.png")
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
             atualiza_imagem("acertou.png")  # Atualiza temp.png com a imagem de vitória
             break
