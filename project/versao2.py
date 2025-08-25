@@ -13,7 +13,7 @@ def main():
         os.remove(JOGO_IMG)
 
     # Copia inicio.png para jogo.png e abre a aba antes do jogo
-    abrir_imagem_jogo("inicio.png")
+    atualiza_imagem("inicio.png")
 
 
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
