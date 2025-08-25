@@ -13,7 +13,12 @@ def main():
         os.remove(JOGO_IMG)
 
     # Copia inicio.png para jogo.png e abre a aba antes do jogo
-    atualiza_imagem("inicio.png")
+    caminho_inicio = "images/inicio.png"
+    if os.path.exists(caminho_inicio):
+        shutil.copy(caminho_inicio, JOGO_IMG)
+        abrir_imagem_jogo()
+    else:
+        print(f"Imagem de início não encontrada: {caminho_inicio}")
 
 
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
