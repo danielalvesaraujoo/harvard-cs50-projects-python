@@ -4,19 +4,19 @@ import shutil
 import platform
 import time
 
-TEMP_IMG = "images/temp.png"  # Caminho fixo da imagem principal
+JOGO_IMG = "images/jogo.png"  # Caminho fixo da imagem principal
 
 def main():
 
-    # Limpa o temp.png ao iniciar o jogo
-    if os.path.exists(TEMP_IMG):
-        os.remove(TEMP_IMG)
+    # Limpa o jogo.png ao iniciar o jogo
+    if os.path.exists(JOGO_IMG):
+        os.remove(JOGO_IMG)
 
-    # Copia inicio.png para temp.png e abre a aba antes do jogo
+    # Copia inicio.png para jogo.png e abre a aba antes do jogo
     caminho_inicio = "images/inicio.png"
     if os.path.exists(caminho_inicio):
-        shutil.copy(caminho_inicio, TEMP_IMG)
-        abrir_imagem_temp()
+        shutil.copy(caminho_inicio, JOGO_IMG)
+        abrir_imagem_jogo()
     else:
         print(f"Imagem de início não encontrada: {caminho_inicio}")
 
@@ -57,38 +57,38 @@ def main():
 
         if tentativa_perdida:
             erros += 1
-            atualiza_imagem(f"{erros}.png")  # Atualiza temp.png com a imagem do erro
+            atualiza_imagem(f"{erros}.png")  # Atualiza jogo.png com a imagem do erro
             print(f'Letter not found. You have {max_tentativas - erros} more {"tries" if max_tentativas > 1 else "try"}.')
 
         if palavra_escondida == palavra_sorteada:
             atualiza_imagem("venceu.png")
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
-            atualiza_imagem("acertou.png")  # Atualiza temp.png com a imagem de vitória
+            atualiza_imagem("acertou.png")  # Atualiza jogo.png com a imagem de vitória
             break
         elif erros == max_tentativas:
             atualiza_imagem(f"{erros}.png")  # Último erro
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
-# Função que atualiza temp.png
+# Função que atualiza jogo.png
 def atualiza_imagem(imagem_nome):
     caminho_origem = f"images/{imagem_nome}"
     if os.path.exists(caminho_origem):
-        shutil.copy(caminho_origem, TEMP_IMG)
-        abrir_imagem_temp()  # Abre temp.png apenas se ainda não estiver aberto
+        shutil.copy(caminho_origem, JOGO_IMG)
+        abrir_imagem_jogo()  # Abre jogo.png apenas se ainda não estiver aberto
     else:
         print(f"Imagem não encontrada: {caminho_origem}")
 
-# Função para abrir temp.png mantendo apenas uma aba
+# Função para abrir jogo.png mantendo apenas uma aba
 imagem_aberta_global = False
-def abrir_imagem_temp():
+def abrir_imagem_jogo():
     global imagem_aberta_global
     if not imagem_aberta_global:
         sistema = platform.system()
         if sistema == "Windows":
-            os.system(f'start "" code "{TEMP_IMG}"')
+            os.system(f'start "" code "{JOGO_IMG}"')
         else:  # Linux / macOS
-            os.system(f'code "{TEMP_IMG}" &')
+            os.system(f'code "{JOGO_IMG}" &')
         imagem_aberta_global = True
         time.sleep(0.2)  # Delay para evitar perda de foco do terminal
 
