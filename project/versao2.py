@@ -20,7 +20,6 @@ def main():
     else:
         print(f"Imagem de início não encontrada: {caminho_inicio}")
 
-
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
                 'hogwarts', 'dementor', 'hippogriff', 'horcrux', 'invisibility', 'wand', 'broomstick']
 
