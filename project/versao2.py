@@ -14,6 +14,7 @@ def main():
 
     # Copia inicio.png para jogo.png e abre a aba antes do jogo
     atualiza_imagem("inicio.png")
+    
 
     palavras = ['harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
                 'hogwarts', 'dementor', 'hippogriff', 'horcrux', 'invisibility', 'wand', 'broomstick']
