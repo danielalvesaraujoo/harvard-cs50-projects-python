@@ -92,7 +92,14 @@ def abrir_imagem_jogo():
         else:  # Linux / macOS
             os.system(f'code "{JOGO_IMG}" &')
         imagem_aberta_global = True
-        time.sleep(0.2)  # Delay para evitar perda de foco do terminal
+        time.sleep(0.5)  # Delay para evitar perda de foco do terminal
+        try:
+            if sistema == "Windows":
+                os.system("powershell -command \"& {Add-Type -AssemblyName System.Windows.Forms; [System.Windows.Forms.SendKeys]::SendWait('`n')}\"")
+            else:
+                os.system("xdotool key Return 2>/dev/null")  # Linux com xdotool
+        except:
+            pass
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
