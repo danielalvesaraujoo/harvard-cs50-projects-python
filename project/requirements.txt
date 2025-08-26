@@ -1,1 +1,4 @@
-random
+pip install os
+pip install shutil
+pip install time
+pip install random
