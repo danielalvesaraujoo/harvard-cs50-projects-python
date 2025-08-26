@@ -3,8 +3,10 @@ import os
 import shutil
 import platform
 import time
+import pyautogui
 
 JOGO_IMG = "images/jogo.png"  # Caminho fixo da imagem principal
+imagem_aberta_global = False
 
 def main():
 
