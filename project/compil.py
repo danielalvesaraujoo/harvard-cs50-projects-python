@@ -2,7 +2,6 @@ import random
 import os
 import shutil
 import time
-from PIL import Image
 
 JOGO_IMG = "images/jogo.png"  # Caminho fixo da imagem principal
 
@@ -12,11 +11,11 @@ def main():
     if os.path.exists(JOGO_IMG):
         os.remove(JOGO_IMG)
 
-    # Copia inicio.png para jogo.png e abre a imagem inicial
+    # Copia inicio.png para jogo.png e abre no VS Code
     caminho_inicio = "images/inicio.png"
     if os.path.exists(caminho_inicio):
         shutil.copy(caminho_inicio, JOGO_IMG)
-        abrir_imagem_jogo()  # abre apenas uma vez no início
+        abrir_imagem_jogo()   # abre só uma vez no VS Code
     else:
         print(f"Imagem de início não encontrada: {caminho_inicio}")
 
@@ -66,14 +65,13 @@ def main():
         if palavra_escondida == palavra_sorteada:
             atualiza_imagem("venceu.png")
             print(f'\nCongratulations! 🎉 You guessed the word: "{palavra_sorteada.upper()}"')
-            atualiza_imagem("acertou.png")
             break
         elif erros == max_tentativas:
             atualiza_imagem(f"{erros}.png")  # Último erro
             print(f'\nYou lost. 💀 The word was: "{palavra_sorteada.upper()}"')
             break
 
-# Atualiza jogo.png apenas no disco (sem abrir nova janela)
+# Apenas sobrescreve jogo.png (não reabre a aba no VS Code)
 def atualiza_imagem(imagem_nome):
     caminho_origem = f"images/{imagem_nome}"
     if os.path.exists(caminho_origem):
@@ -82,13 +80,14 @@ def atualiza_imagem(imagem_nome):
         print(f"Imagem não encontrada: {caminho_origem}")
     time.sleep(0.2)
 
-# Abre a imagem inicial (inicio.png) no visualizador padrão usando PIL
+# Abre a primeira vez dentro do VS Code
+imagem_aberta_global = False
 def abrir_imagem_jogo():
-    try:
-        img = Image.open(JOGO_IMG)
-        img.show()
-    except Exception as e:
-        print(f"Erro ao abrir imagem: {e}")
+    global imagem_aberta_global
+    if not imagem_aberta_global:
+        os.system(f'code "{JOGO_IMG}"')
+        imagem_aberta_global = True
+        time.sleep(1)  # tempo pro VS Code abrir a aba
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
