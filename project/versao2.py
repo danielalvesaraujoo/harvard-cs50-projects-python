@@ -83,24 +83,20 @@ def atualiza_imagem(imagem_nome):
     time.sleep(0.2)
 
 # Função para abrir jogo.png mantendo apenas uma aba
-imagem_aberta_global = False
 def abrir_imagem_jogo():
     global imagem_aberta_global
+    sistema = platform.system()
+
     if not imagem_aberta_global:
-        sistema = platform.system()
         if sistema == "Windows":
             os.system(f'start "" code "{JOGO_IMG}"')
-        else:  # Linux / macOS
+            time.sleep(0.7)  # espera VSCode abrir
+            pyautogui.hotkey("alt", "tab")  # volta pro terminal
+        else:  # Linux/macOS
             os.system(f'code "{JOGO_IMG}" &')
+            time.sleep(0.7)
+            os.system("xdotool windowactivate $(xdotool getactivewindow)")  # volta foco pro terminal
         imagem_aberta_global = True
-        time.sleep(0.5)  # Delay para evitar perda de foco do terminal
-        try:
-            if sistema == "Windows":
-                os.system("powershell -command \"& {Add-Type -AssemblyName System.Windows.Forms; [System.Windows.Forms.SendKeys]::SendWait('`n')}\"")
-            else:
-                os.system("xdotool key Return 2>/dev/null")  # Linux com xdotool
-        except:
-            pass
 
 def escolher_palavra(palavras):
     return random.choice(palavras)
