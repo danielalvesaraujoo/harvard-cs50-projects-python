@@ -17,7 +17,8 @@ def main():
         shutil.copy(caminho_inicio, JOGO_IMG)
         abrir_imagem_jogo()   # abre só uma vez no VS Code
     else:
-        print(f"Imagem de início não encontrada: {caminho_inicio}")
+        #Imagem de início não encontrada
+        print(f"Start image not found: {caminho_inicio}")
 
     palavras = [
         'harry', 'hermione', 'ron', 'dumbledore', 'voldemort', 'draco', 'patronum',
@@ -77,7 +78,8 @@ def atualiza_imagem(imagem_nome):
     if os.path.exists(caminho_origem):
         shutil.copy(caminho_origem, JOGO_IMG)
     else:
-        print(f"Imagem não encontrada: {caminho_origem}")
+        #Imagem não encontrada:
+        print(f"Image not found: {caminho_origem}")
     time.sleep(0.2)
 
 # Abre a primeira vez dentro do VS Code
