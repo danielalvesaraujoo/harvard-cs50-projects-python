@@ -1,40 +1,34 @@
-# Word Guess - Harry Potter Edition 🧙‍♂️
+# Harvard CS50 Projects
 
-#### Video Demo:  <URL HERE>
-#### Directory: Is in the "project-final" folder
-#### Description:
-This is the final project for [CS50’s Introduction to Programming with Python](https://cs50.harvard.edu/python/) from Harvard University, developed in Python.  
-The game is a themed version of the classic word-guessing game, set in the magical universe of **Harry Potter**.
+Projetos desenvolvidos durante o curso **CS50’s Introduction to Programming with Python**, oferecido pela **Harvard University**.
 
-## 🎮 About the Game
+## 📚 Sobre o Curso
 
-The player must guess a secret word related to the Harry Potter world, one letter at a time. The goal is to figure out the entire word before running out of attempts.
+**Professor:** David J. Malan  
 
-- Each word is randomly selected from a predefined list.
-- The player has **5 chances** to make incorrect guesses before losing.
-- Already used letters are stored and displayed to avoid repetition.
+🔗 Site oficial:  
+https://cs50.harvard.edu/python/
 
-## 🧠 Words from the Magical Universe
+🔗 Plataforma do curso:  
+https://learning.edx.org/course/course-v1:HarvardX+CS50P+Python/home
 
-Some examples of words used in the game:
-- "harry"
-- "hogwarts"
-- "wand"
-- ... and others!
+O curso aborda fundamentos e boas práticas de programação utilizando Python, com foco em lógica, estrutura de código e desenvolvimento de aplicações.
 
-## 🧾 How the Code Works
+## 🧠 Temas Abordados no Curso
 
-The game is composed of the following main functions:
+- Funções e variáveis  
+- Condicionais  
+- Laços de repetição  
+- Tratamento de exceções  
+- Bibliotecas e módulos  
+- Testes unitários  
+- Entrada e saída de arquivos (I/O)  
+- Expressões regulares  
+- Programação Orientada a Objetos (POO)  
+- Projeto Final
 
-- "main()": Manages the game’s core logic, including user input, remaining attempts, and win/lose conditions.
-- "escolher_palavra(palavras)": Randomly selects a word from the list.
-- "atualizar_palavra_escondida(palavra_sorteada, palavra_escondida, letra)": Updates the hidden word with the correctly guessed letters.
-- "jogada(letras_adivinhadas, letra, palavra_sorteada, palavra_escondida)": Processes a guess and returns the updated state of the word, whether the guess was correct, and if it was a missed attempt.
+## 💻 Estrutura do Repositório
 
-## ▶️ How to Play
+Os projetos estão organizados em pastas, cada uma representando exercícios ou projetos desenvolvidos durante o curso.
 
-1. Run the "project.py" file.  
-2. The game will prompt you to enter a letter — keep typing letters whenever asked until you guess the word.
-
-<img width="494" height="619" alt="image" src="https://github.com/user-attachments/assets/c2f1bd3b-2dbf-4b44-936c-291765419033" />
 
