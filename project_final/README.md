@@ -1,207 +1,110 @@
-🧙‍♂️ Word Guessing Game - Harry Potter Edition
-📽️ Video Demonstration
+🧙‍♂️ Jogo de Adivinhação de Palavras - Edição Harry Potter
 
-(Add the demo link here if available)
+📌 Descrição
 
-📌 Description
+Este projeto foi desenvolvido como trabalho final do curso Introdução à Programação com Python, parte do programa CS50 oferecido pela Universidade de Harvard.
 
-This project was developed as the final assignment for the course Introduction to Programming with Python, part of the CS50 program offered by Harvard University.
+O jogo é uma versão temática do clássico jogo de adivinhação de palavras, ambientada no mundo mágico de Harry Potter. Totalmente desenvolvido em Python, seu objetivo é reforçar os conceitos de programação aprendidos ao longo do curso, como loops, listas, funções e manipulação de strings.
 
-The game is a themed version of the classic word guessing game, set in the magical world of Harry Potter. Fully developed in Python, its purpose is to reinforce programming concepts learned throughout the course, such as loops, lists, functions, and string manipulation.
+Além disso, esta versão introduz feedback visual por meio de imagens que mudam de acordo com o progresso do jogador. Essa melhoria aprimora a experiência de jogo, permitindo que os jogadores não apenas interajam pelo terminal, mas também vejam representações visuais do estado do jogo da forca, palpites corretos e resultados de vitória ou derrota.
 
-Additionally, this version introduces visual feedback using images that change according to the player's progress. This improvement enhances the gameplay experience, allowing players to not only interact via the terminal but also see visual representations of the hangman state, correct guesses, and victory or defeat outcomes.
+O projeto demonstra o uso prático de bibliotecas padrão do Python, incluindo os e shutil para manipulação de arquivos e time para controlar o ritmo do jogo. O jogo também demonstra boas práticas de programação, como modularidade de funções, validação de entrada e rastreamento adequado do estado do jogo.
 
-The project demonstrates practical use of Python standard libraries, including os and shutil for file manipulation, and time for controlling game pacing. It also showcases good coding practices, such as function modularity, input validation, and proper tracking of game state.
+Por meio deste projeto, os jogadores reforçam seus conhecimentos de programação em Python enquanto desfrutam de uma experiência de jogo envolvente e temática, combinando jogabilidade baseada em texto com narrativa visual no universo mágico de Harry Potter.
 
-Through this project, players reinforce their knowledge of Python programming while enjoying an engaging and thematic game experience, combining text-based gameplay with visual storytelling in the magical Harry Potter universe.
+🎮 Sobre o Jogo
 
-🎮 About the Game
+O jogo oferece um desafio simples, porém divertido: adivinhar uma palavra secreta do universo de Harry Potter, uma letra por vez.
 
-The game offers a simple yet fun challenge: guess a secret word from the Harry Potter universe, one letter at a time.
+Regras Básicas:
 
-Basic Rules:
+A palavra é escolhida aleatoriamente de uma lista selecionada de termos mágicos.
 
-The word is randomly chosen from a curated list of magical terms.
+O jogador tem seis chances de errar. Se esse limite for excedido, o jogo termina.
 
-The player has six chances to make mistakes. If this limit is exceeded, the game is lost.
+As letras já usadas são rastreadas e exibidas para evitar repetições.
 
-Already used letters are tracked and displayed to avoid repetition.
+O jogo não diferencia maiúsculas de minúsculas, portanto, letras maiúsculas e minúsculas são tratadas da mesma forma.
 
-The game is case-insensitive, so uppercase and lowercase letters are treated the same.
+O feedback visual é fornecido por meio de imagens armazenadas na pasta "images":
 
-Visual feedback is provided via images stored in the images folder:
+inicio.png – a tela inicial, exibida apenas uma vez no início do jogo.
 
-inicio.png – the initial screen, displayed only once at the start of the game.
 <img width="651" height="751" alt="inicio" src="https://github.com/user-attachments/assets/a8e61ee4-7830-4a3d-aca8-d2693ff05768" />
 
-forca.png – displayed after the first guess to indicate the start of the hangman challenge.
+forca.png – exibido após o primeiro palpite para indicar o início do jogo da forca.
+
 <img width="651" height="751" alt="forca" src="https://github.com/user-attachments/assets/70da3e21-1cee-4753-b023-b15f50d21549" />
 
-1.png to 6.png – updated images that correspond to each incorrect guess.
+1.png a 6.png – imagens atualizadas que correspondem a cada palpite incorreto.
 <img width="1582" height="1219" alt="1a6PNG" src="https://github.com/user-attachments/assets/ed7f9572-43b9-440c-82a7-f29ba5907b1f" />
 
+venceu.png – exibido quando o jogador acerta a palavra.
 
-venceu.png – displayed when the player successfully guesses the word.
 <img width="651" height="751" alt="venceu" src="https://github.com/user-attachments/assets/d1cd6c33-be05-4a14-bd37-483ae671e4bc" />
 
-Players must guess the entire word before running out of incorrect attempts. The combination of terminal-based interaction and dynamic images creates a more immersive experience compared to traditional text-based hangman games.
+Os jogadores devem adivinhar a palavra inteira antes de esgotarem as tentativas incorretas. A combinação da interação via terminal com imagens dinâmicas cria uma experiência mais imersiva em comparação com os jogos de forca tradicionais baseados em texto.
 
-🧠 Words from the Magical Universe
+🧠 Palavras do Universo Mágico
 
-The words are carefully selected from the Harry Potter world. Some examples include:
+As palavras foram cuidadosamente selecionadas do mundo de Harry Potter. Alguns exemplos incluem:
 
-"harry"
+"Harry"
 
-"hermione"
+"Hermione"
 
-"ron"
+"Ron"
 
-"hogwarts"
+"Hogwarts"
 
-"wand"
+"Varinha"
 
-"gryffindor"
+"Grifinória"
 
-"slytherin"
+"Sonserina"
 
-"patronum"
+"Patrono"
 
-"dementor"
+"Dementador"
 
-"hippogriff"
+"Hipogrifo"
 
-"horcrux"
+"Horcrux"
 
-"broomstick"
+"Vassoura mágica"
 
-"dumbledore"
+"Dumbledore"
 
-"voldemort"
+"Voldemort"
 
-"draco"
+"Draco"
 
-"invisibility"
+"Invisibilidade"
 
-These words were chosen to not only make the game entertaining but also to immerse players in the magical universe. The word list is easily extensible, allowing for future additions like new characters, spells, magical objects, or creatures, making the game more challenging and dynamic over time.
+Essas palavras foram escolhidas não apenas para tornar o jogo divertido, mas também para imergir os jogadores no universo mágico. A lista de palavras é facilmente expansível, permitindo adições futuras como novos personagens, feitiços, objetos mágicos ou criaturas, tornando o jogo mais desafiador e dinâmico ao longo do tempo.
 
-🧾 How the Code Works
+🧾 Como o Código Funciona
 
-The project is organized into functions, which keeps the code modular, readable, and reusable. Key components include:
+O projeto é organizado em funções, o que mantém o código modular, legível e reutilizável. Os principais componentes incluem:
 
-main(): Controls the main game loop, manages attempts, validates user input, updates the visible word, and handles image updates. It ensures smooth gameplay by integrating terminal interaction and visual feedback.
+main(): Controla o loop principal do jogo, gerencia as tentativas, valida a entrada do usuário, atualiza a palavra visível e lida com as atualizações de imagem. Garante uma jogabilidade fluida integrando a interação com o terminal e o feedback visual.
 
-choose_word(words): Randomly selects a word from the provided list, guaranteeing a different challenge each time the game is played.
+choose_word(words): Seleciona aleatoriamente uma palavra da lista fornecida, garantindo um desafio diferente a cada partida.
 
-update_hidden_word(chosen_word, hidden_word, letter): Updates the hidden word display whenever a correct letter is guessed.
+update_hidden_word(chosen_word, hidden_word, letter): Atualiza a exibição da palavra oculta sempre que uma letra correta é adivinhada.
 
-make_guess(...): Processes each letter guessed by the player, updating both the word display and the attempt counter.
+make_guess(...): Processa cada letra adivinhada pelo jogador, atualizando tanto a exibição da palavra quanto o contador de tentativas.
 
-atualiza_imagem(imagem_nome): Copies the corresponding image to jogo.png to visually reflect the current game state.
+atualize_imagem(imagem_nome): Copia a imagem correspondente para jogo.png para refletir visualmente o estado atual do jogo.
 
-abrir_imagem_jogo(): Opens the initial image in VS Code only once, ensuring the player sees the starting screen before guessing begins.
+abrir_imagem_jogo(): Abre a imagem inicial no VS Code apenas uma vez, garantindo que o jogador veja a tela inicial antes de começar a adivinhar.
 
-Input validation ensures only single alphabetical characters are accepted. Already guessed letters are tracked to prevent repetition, improving both gameplay flow and user experience.
+A validação de entrada garante que apenas caracteres alfabéticos únicos sejam aceitos. As letras já adivinhadas são rastreadas para evitar repetições, melhorando o fluxo do jogo e a experiência do usuário.
 
-▶️ How to Play
+▶️ Como jogar
 
-Ensure Python 3.x is installed on your computer.
+Certifique-se de que o Python 3.x esteja instalado no seu computador.
 
-Run the project.py file in a terminal or Python editor.
+Execute o arquivo project.py em um terminal ou editor Python.
 
-The hidden word will be displayed as a series of dashes (e.g., --- for a 3-letter word).
-
-Enter one letter at a time.
-
-Invalid entries (numbers, symbols, multiple letters) are rejected.
-
-Previously guessed letters are displayed to avoid repetition.
-
-After each guess, the terminal and jogo.png image will update to reflect progress.
-
-You have six chances to guess incorrectly. Each wrong guess updates the hangman image sequentially:
-
-First incorrect guess → 1.png
-
-Second → 2.png
-…
-Sixth → 6.png (last chance before losing)
-
-Correct guesses reveal letters in the word.
-
-If the word is fully guessed, the victory screen (venceu.png) is displayed, along with the message:
-Congratulations! 🎉 You guessed the word: 'RON'
-
-If all attempts are used, the last hangman image is shown with the message:
-You lost. 💀 The word was: 'RON'
-
-💡 Tip: The game is case-insensitive, so entering H or h produces the same result. Enjoy the combination of terminal gameplay and visual storytelling.
-
-Example Gameplay:
-
-> Example:
-> Suppose the word to guess is ron.
-> The initial message will be: word: ---
-> If you type the letter o, it will display: word: -o-.
-> The game continues until you guess all letters correctly or make 5 mistakes.
-
-<img width="494" height="619" alt="image" src="https://github.com/user-attachments/assets/c2f1bd3b-2dbf-4b44-936c-291765419033" />
-
-
-
-📷 Visual Flow of the Game
-
-The game uses images to make the experience more engaging:
-
-Start of the game: inicio.png
-
-Displays a welcome screen in VS Code with instructions.
-
-First guess: forca.png
-
-Shows the initial hangman state after the player starts guessing.
-
-Incorrect attempts: 1.png → 6.png
-
-Each wrong guess updates the hangman image, visually representing progress toward losing.
-
-Victory: venceu.png
-
-Displayed when the player successfully guesses all letters.
-
-Defeat: 6.png (last attempt)
-
-Shows the final hangman image along with the correct word revealed.
-
-This flow ensures the game is interactive, dynamic, and visually engaging, going beyond the traditional text-only hangman.
-
-💻 Technologies Used
-
-Python 3.x
-
-Terminal/Console for input and output
-
-Native random library for word selection
-
-Native os and shutil libraries for file and image manipulation
-
-time library for delays and pacing
-
-The project demonstrates the integration of multiple Python libraries to enhance gameplay while keeping dependencies minimal.
-
-🎯 Learning Objectives
-
-Apply programming logic, loops, and conditional statements
-
-Work with lists, strings, and functions
-
-Handle file operations for dynamic visual feedback
-
-Implement input validation and state tracking
-
-Create an interactive, terminal-based, and visually engaging project
-
-Practice modularity and good code organization
-
-Enhance problem-solving skills through gameplay logic
-
-This project illustrates how a simple game concept can be expanded with additional features like images, input validation, and gameplay feedback, making it both educational and fun.
+A palavra oculta será exibida como uma série de traços (por exemplo, --- para uma palavra de 3 letras).
