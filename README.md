@@ -1,4 +1,4 @@
-# Harvard CS50 Projects
+# Harvard CS50 Projects Python
 
 Projetos desenvolvidos durante o curso **CS50’s Introduction to Programming with Python**, oferecido pela **Harvard University**.
 
